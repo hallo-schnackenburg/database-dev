@@ -1,6 +1,6 @@
 id: 01m9tqch6edy2wx4d7zd6mchbp
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:01:08"
+title: Verschneite Elbe mit Buhnen von oben
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt die Elbe im Winter. Die Ufer und Felder
+  sind schneebedeckt, am Ufer ragen Buhnen in den Fluss. Vorn rechts sind Häuser
+  mit verschneiten Dächern zu sehen. Die Aufnahme stammt von einer DJI-Drohne
+  vom 5. Januar 2026.
+caption: Die Elbe und ihre Buhnen im Schnee, Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftbild eines Flusses, der sich durch eine verschneite Landschaft zieht.
+  Am Ufer ragen Buhnen ins Wasser, vorn rechts liegen Häuser mit schneebedeckten
+  Dächern.
+tags:
+  - Elbe
+  - Natur
+  - Schnackenburg
+  - _huebsch
