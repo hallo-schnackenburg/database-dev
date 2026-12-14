@@ -1,6 +1,6 @@
 id: 01m9tqchf0bg06bwnn8rrk5hka
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:22:46"
+title: Verschneite Häuser mit Kirche und Elbe
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,18 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Das Luftbild zeigt Häuser mit schneebedeckten Dächern, in der Mitte
+  eine Kirche mit rotem Turm. Links liegt die Elbe, dahinter erstreckt sich eine
+  weite, verschneite Fläche. Die Aufnahme stammt von einer Drohne (DJI) vom 5.
+  Januar 2026 und gehört zu einer Serie von 13 Bildern.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Blick auf verschneite Dächer, die
+  Kirche und die Elbe."
+alt: Luftbild von dicht stehenden Häusern mit schneebedeckten Dächern und einer
+  Kirche mit rotem Turm. Links verläuft der Fluss, dahinter liegt eine weite,
+  verschneite Landschaft unter grauem Himmel.
+tags:
+  - Elbe
+  - Kirche
+  - Natur
+  - Schnackenburg
+  - _huebsch

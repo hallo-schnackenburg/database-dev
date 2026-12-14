@@ -1,6 +1,6 @@
 id: 01m9tqchcd07vjdcdtn3c0bs17
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:22:07"
+title: Verschneite Ortschaft von oben
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt eine Ortschaft mit dicht stehenden Häusern,
+  Gärten und Baumgruppen. Ringsum liegen weite, schneebedeckte Felder bis zum
+  Horizont. Das Bild entstand am 5. Januar 2026 mit einer Drohne (DJI) und
+  gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder im
+  Winterlicht."
+alt: Luftbild einer Ortschaft mit Häusern und Bäumen, umgeben von
+  schneebedeckten Feldern unter blauem Himmel mit leichten Wolken.
+tags:
+  - Natur
+  - Leben im Grünen
+  - _huebsch
