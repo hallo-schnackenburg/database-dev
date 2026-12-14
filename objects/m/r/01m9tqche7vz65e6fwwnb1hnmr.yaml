@@ -1,6 +1,6 @@
 id: 01m9tqche7vz65e6fwwnb1hnmr
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:22:32"
+title: Elbe im Schnee von oben
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt die Elbe im Winter. Das Ufer und die Felder
+  sind verschneit, rechts liegen Häuser mit weißen Dächern. Die Aufnahme stammt
+  von einer Drohne (DJI) vom 5. Januar 2026 und gehört zu einer Serie von 13
+  Bildern.
+caption: Blick aus der Luft auf die verschneite Elbe und ihre Uferlandschaft,
+  Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftbild eines breiten, dunklen Flusses, umgeben von schneebedeckten Wiesen
+  und Feldern. Rechts im Bild liegen Häuser mit schneebedeckten Dächern.
+tags:
+  - Elbe
+  - Natur
+  - _huebsch

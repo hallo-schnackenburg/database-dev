@@ -1,6 +1,6 @@
 id: 01m9tqchfxfhfxk3ayd1bxy49h
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:23:05"
+title: Verschneite Häuser und Gärten von oben
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Drohnenaufnahme zeigt mehrere Häuser mit schneebedeckten
+  Dächern, Nebengebäuden und Gärten von oben. Auf dem Boden liegt Schnee, im
+  Licht der tiefen Sonne entstehen lange Schatten. Das Foto stammt von einer
+  Drohne (DJI) vom 5. Januar 2026.
+caption: Schneebedeckte Wohnhäuser mit Gärten, aus der Luft aufgenommen am 5.
+  Januar 2026.
+alt: Luftbild von Wohnhäusern und Gärten, Dächer und Flächen sind schneebedeckt,
+  lange Schatten fallen über den Schnee.
+tags:
+  - Schnackenburg
+  - Luftaufnahme
+  - Winter
+  - _huebsch

@@ -1,6 +1,6 @@
 id: 01m9tqch7ayzd4ydksdzteax9t
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 14:01:20"
+title: Verschneite Häuser und Felder im Abendlicht
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,17 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Die Luftaufnahme zeigt eine Ansammlung von Häusern und Baumgruppen,
+  rundherum liegen weite, schneebedeckte Felder. Der Himmel ist wolkig, am
+  Horizont scheint die Abendsonne. Das Foto entstand am 5. Januar 2026 mit einer
+  Drohne (DJI) und gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder
+  unter einem Abendhimmel."
+alt: Luftbild einer Siedlung mit Häusern und Bäumen, umgeben von schneebedeckten
+  Feldern. Darüber ein Himmel mit Wolken und tief stehender Sonne.
+tags:
+  - Natur
+  - Luftaufnahme
+  - Winter
+  - Drohne
+  - _huebsch

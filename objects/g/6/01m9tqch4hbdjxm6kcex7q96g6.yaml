@@ -1,6 +1,6 @@
 id: 01m9tqch4hbdjxm6kcex7q96g6
 type: object:image:photo
-title: "Luftaufnahme 05.01.2026, 13:34:25"
+title: Verschneite Uferlandschaft mit Wasserfläche
 parent: 01m9tqbs7hqh460hnmvte75z5a
 date: 2026-01-05
 files:
@@ -43,3 +43,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
+description: Das Foto zeigt eine verschneite Landschaft mit einer breiten
+  Wasserfläche und Baumgruppen am gegenüberliegenden Ufer. Im Schnee im
+  Vordergrund sind Spuren zu sehen. Die Aufnahme stammt von einer Drohne (DJI)
+  und entstand am 5. Januar 2026.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Schneebedeckte Fläche am Wasser
+  unter weiten Wolken."
+alt: Eine weite, schneebedeckte Fläche mit Spuren im Schnee reicht bis zu einer
+  Wasserfläche. Am anderen Ufer stehen Bäume, darüber ein blauer Himmel mit
+  Wolken.
+tags:
+  - Natur
+  - _huebsch
