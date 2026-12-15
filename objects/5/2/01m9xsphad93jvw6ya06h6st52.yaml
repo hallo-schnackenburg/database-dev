@@ -1,6 +1,6 @@
 id: "01m9xsphad93jvw6ya06h6st52"
 type: "object:image"
-title: "WhatsApp Image 2026-11-29 at 17.51.45"
+title: Frohe Weihnachten
 parent: "01m9vewhnhfacrf9wy936zb0ax"
 owner: "01m9xqdttng9a1jjwyc2tqchqk"
 tags:
@@ -9,7 +9,8 @@ tags:
 files:
   - role: "main"
     original_name: "WhatsApp Image 2026-11-29 at 17.51.45.jpeg"
-    path: "files/cf/93/cf931ee8c6910ba5bd9a763bd351c20afc87dec751354b930f09f4ae7bbb00e2/original.jpg"
+    path: "files/cf/93/cf931ee8c6910ba5bd9a763bd351c20afc87dec751354b930f09f4ae7bbb\
+      00e2/original.jpg"
     sha256: "cf931ee8c6910ba5bd9a763bd351c20afc87dec751354b930f09f4ae7bbb00e2"
     mime: "image/jpeg"
     bytes: 535263
@@ -17,7 +18,8 @@ files:
     height: 1066
     variants:
       - kind: "preview"
-        path: "files/cf/93/cf931ee8c6910ba5bd9a763bd351c20afc87dec751354b930f09f4ae7bbb00e2/preview-400.693a56c05563.jpg"
+        path: "files/cf/93/cf931ee8c6910ba5bd9a763bd351c20afc87dec751354b930f09f4ae7bbb\
+          00e2/preview-400.693a56c05563.jpg"
         sha256: "693a56c05563b60639c494d2b11bbaf2033add56a9134e98ea14598a03a1608d"
         mime: "image/jpeg"
         bytes: 60879
