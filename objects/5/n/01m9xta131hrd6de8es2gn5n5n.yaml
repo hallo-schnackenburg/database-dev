@@ -1,6 +1,6 @@
 id: "01m9xta131hrd6de8es2gn5n5n"
 type: "object:image"
-title: "WhatsApp Image 2026-11-29 at 17.51.45 (1)"
+title: WhatsApp Image 2026-11-29 at 17.51.45
 parent: "01m9vewhnhfacrf9wy936zb0ax"
 owner: "01m9xqdttng9a1jjwyc2tqchqk"
 tags:
@@ -9,7 +9,8 @@ tags:
 files:
   - role: "main"
     original_name: "WhatsApp Image 2026-11-29 at 17.51.45 (1).jpeg"
-    path: "files/23/62/2362b116fc9c4e5a2c1d1b0fb8cca8c30fd8a8bad643679bf14af516bd53f944/original.jpg"
+    path: "files/23/62/2362b116fc9c4e5a2c1d1b0fb8cca8c30fd8a8bad643679bf14af516bd53\
+      f944/original.jpg"
     sha256: "2362b116fc9c4e5a2c1d1b0fb8cca8c30fd8a8bad643679bf14af516bd53f944"
     mime: "image/jpeg"
     bytes: 554742
@@ -17,7 +18,8 @@ files:
     height: 1066
     variants:
       - kind: "preview"
-        path: "files/23/62/2362b116fc9c4e5a2c1d1b0fb8cca8c30fd8a8bad643679bf14af516bd53f944/preview-400.06940e5779f1.jpg"
+        path: "files/23/62/2362b116fc9c4e5a2c1d1b0fb8cca8c30fd8a8bad643679bf14af516bd53\
+          f944/preview-400.06940e5779f1.jpg"
         sha256: "06940e5779f1260fa30384025c8c18aa88a54d4265b718dacf07c25776bd0128"
         mime: "image/jpeg"
         bytes: 56929
