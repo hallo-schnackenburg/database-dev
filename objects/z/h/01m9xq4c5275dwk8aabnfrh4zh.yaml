@@ -1,0 +1,28 @@
+id: "01m9xq4c5275dwk8aabnfrh4zh"
+type: "object:image"
+title: "WhatsApp Image 2026-11-29 at 09.33.56 (2)"
+parent: "01m9vewhnhfacrf9wy936zb0ax"
+tags:
+  - "_upload"
+  - "_link:wbh6m8pr"
+  - "_upload:1a66e52fdc44aa1d4ed5bc34a0c8c0cf"
+files:
+  - role: "main"
+    original_name: "WhatsApp Image 2026-11-29 at 09.33.56 (2).jpeg"
+    path: "files/b0/c6/b0c6d4bdadafcdbdba538f5631469217975265b9981c299fa49a2ba7007969aa/original.jpg"
+    sha256: "b0c6d4bdadafcdbdba538f5631469217975265b9981c299fa49a2ba7007969aa"
+    mime: "image/jpeg"
+    bytes: 325093
+    width: 2000
+    height: 1126
+    variants:
+      - kind: "preview"
+        path: "files/b0/c6/b0c6d4bdadafcdbdba538f5631469217975265b9981c299fa49a2ba7007969aa/preview-400.70f51f54267b.jpg"
+        sha256: "70f51f54267b91c438333f36b5a03500512376acef3d226c042d363f6f4dec27"
+        mime: "image/jpeg"
+        bytes: 61169
+        width: 400
+        height: 225
+        generator:
+          name: "browser-canvas"
+          version: "1"
