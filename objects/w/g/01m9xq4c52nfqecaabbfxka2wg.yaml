@@ -9,7 +9,8 @@ tags:
 files:
   - role: "main"
     original_name: "WhatsApp Image 2026-11-29 at 09.33.56 (3).jpeg"
-    path: "files/90/d2/90d2503088c332e95bb31fe788989ae2b133050715424abbfa52746288c424b5/original.jpg"
+    path: "files/90/d2/90d2503088c332e95bb31fe788989ae2b133050715424abbfa52746288c4\
+      24b5/original.jpg"
     sha256: "90d2503088c332e95bb31fe788989ae2b133050715424abbfa52746288c424b5"
     mime: "image/jpeg"
     bytes: 353629
@@ -17,7 +18,8 @@ files:
     height: 1126
     variants:
       - kind: "preview"
-        path: "files/90/d2/90d2503088c332e95bb31fe788989ae2b133050715424abbfa52746288c424b5/preview-400.cf312b62c04f.jpg"
+        path: "files/90/d2/90d2503088c332e95bb31fe788989ae2b133050715424abbfa52746288c4\
+          24b5/preview-400.cf312b62c04f.jpg"
         sha256: "cf312b62c04f91435e73fb44eb6a577127efe6246d3e8891a6a707039781a5b4"
         mime: "image/jpeg"
         bytes: 66856
@@ -26,3 +28,4 @@ files:
         generator:
           name: "browser-canvas"
           version: "1"
+owner: 01m9xqdttng9a1jjwyc2tqchqk
