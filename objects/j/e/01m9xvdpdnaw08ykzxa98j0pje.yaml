@@ -28,5 +28,5 @@ files:
         generator:
           name: "browser-canvas"
           version: "1"
-license: cc_by
+license: cc_by_sa
 caption: Schriftzug über den Zelten des Lichterfestes
