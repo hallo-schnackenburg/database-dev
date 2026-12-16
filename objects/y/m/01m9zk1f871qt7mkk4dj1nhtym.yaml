@@ -1,0 +1,38 @@
+id: "01m9zk1f871qt7mkk4dj1nhtym"
+type: "object:image"
+title: "IMG_1975"
+parent: "01m9vewhnhfacrf9wy936zb0ax"
+owner: "01m9xqdttng9a1jjwyc2tqchqk"
+tags:
+  - "_upload"
+  - "_link:wbh6m8pr"
+files:
+  - role: "main"
+    original_name: "IMG_1975.JPG"
+    path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/original.jpg"
+    sha256: "84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7"
+    mime: "image/jpeg"
+    bytes: 2003896
+    width: 2976
+    height: 1984
+    variants:
+      - kind: "preview"
+        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/preview-400.cacada120c1e.jpg"
+        sha256: "cacada120c1e26890fc84af640ba7a2f62e82d5fffa4c7e2ad830dafb9e6794d"
+        mime: "image/jpeg"
+        bytes: 42737
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "1"
+      - kind: "web"
+        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/web-2000.9f826ed0d3b3.jpg"
+        sha256: "9f826ed0d3b3392929f2867b4378fff9b872c278e45f6a0f1514d89ef9608767"
+        mime: "image/jpeg"
+        bytes: 542499
+        width: 2000
+        height: 1333
+        generator:
+          name: "browser-canvas"
+          version: "1"
