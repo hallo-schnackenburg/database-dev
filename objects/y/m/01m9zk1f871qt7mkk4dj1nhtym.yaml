@@ -9,7 +9,8 @@ tags:
 files:
   - role: "main"
     original_name: "IMG_1975.JPG"
-    path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/original.jpg"
+    path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b776\
+      9aa7/original.jpg"
     sha256: "84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7"
     mime: "image/jpeg"
     bytes: 2003896
@@ -17,7 +18,8 @@ files:
     height: 1984
     variants:
       - kind: "preview"
-        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/preview-400.cacada120c1e.jpg"
+        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b776\
+          9aa7/preview-400.cacada120c1e.jpg"
         sha256: "cacada120c1e26890fc84af640ba7a2f62e82d5fffa4c7e2ad830dafb9e6794d"
         mime: "image/jpeg"
         bytes: 42737
@@ -27,7 +29,8 @@ files:
           name: "browser-canvas"
           version: "1"
       - kind: "web"
-        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b7769aa7/web-2000.9f826ed0d3b3.jpg"
+        path: "files/84/78/84781e6826ad0e2ceee9186334b73a33c32c5e71096703ac4b535bd1b776\
+          9aa7/web-2000.9f826ed0d3b3.jpg"
         sha256: "9f826ed0d3b3392929f2867b4378fff9b872c278e45f6a0f1514d89ef9608767"
         mime: "image/jpeg"
         bytes: 542499
@@ -36,3 +39,4 @@ files:
         generator:
           name: "browser-canvas"
           version: "1"
+license: cc_by
