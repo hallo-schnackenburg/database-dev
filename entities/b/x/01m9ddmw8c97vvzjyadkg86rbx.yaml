@@ -4,7 +4,7 @@ parent: 01m9ddmd9qgnddwpaht92n1j2f
 name: JHV Hallo Schnackenburg
 dates:
   - start: 2027-01-29T17:00
-former_places:
-  - with: 01ma4mh150w4bbqma38ah5sggy
 organizers:
   - 01m8yrf2v9b5vnq98dmzqzntf5
+places:
+  - 01ma4mh150w4bbqma38ah5sggy
