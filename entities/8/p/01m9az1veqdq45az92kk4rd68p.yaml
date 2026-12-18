@@ -1,0 +1,18 @@
+id: 01m9az1veqdq45az92kk4rd68p
+type: event
+name: Osterfeuer Schnackenburg
+schedule: jährlich am Samstag vor Ostern
+tags:
+  - Osterfeuer
+  - Brauchtum
+description: Osterfeuer in Schnackenburg an der Elbe.
+places:
+  - 01m8yrf2vaamnzbwgg7qd9dxkd
+  - 01m9az2s1a598r49hph9ndrr9c
+organizers:
+  - 01m9ayvbex4pfnpnvrcbyhmjej
+recurring: true
+rule:
+  rrule: FREQ=YEARLY;BYEASTER=-1
+  start: 2016-03-26
+parent: 01m9b2qc69t38vv68b1w2ptrny

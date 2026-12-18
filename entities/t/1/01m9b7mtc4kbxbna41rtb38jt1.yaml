@@ -1,0 +1,17 @@
+id: 01m9b7mtc4kbxbna41rtb38jt1
+type: event
+parent: 01m9b0h4t41pxn59axzy9d2w3g
+name: Großer Festball zu Ehren der neuen Majestäten im Festzelt
+within:
+  day: 2
+  start: 20:00
+places:
+  - 01m9b580rhy3cs5gkeddkdmgek
+description: Tanz im Festzelt, Teil des Schützenfests in Schnackenburg am Schützenplatz.
+schedule: Zweiter Tag des Schützenfests, 20:00 Uhr
+organizers:
+  - 01m9b570sj3qaakt093bxjtb1x
+tags:
+  - Schützenfest
+  - Festzelt
+  - Tanz
