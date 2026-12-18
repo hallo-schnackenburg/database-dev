@@ -1,0 +1,9 @@
+id: 01m9e2sar57rqg35h3507frbct
+type: person
+name: "Stephan Prieß"
+gender: male
+relations:
+  - kind: office
+    with: 01m8yrf2v9b5vnq98dmzqzntf5
+    period: 2025/
+    name: Vorsitzender
