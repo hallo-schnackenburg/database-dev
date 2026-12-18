@@ -1,0 +1,20 @@
+id: 01m98wxmb48vw90vzndeern5bn
+type: object:image
+title: Amtshaus
+date: "2020"
+caption: Amtshaus, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30877675/4/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14481-1734271577.jpg
+    path: files/42/05/42054d4d612433652d79419e3791401221ba453b6cbbf3c6edeac46bab453944/original.jpg
+    sha256: 42054d4d612433652d79419e3791401221ba453b6cbbf3c6edeac46bab453944
+    mime: image/jpeg
+    bytes: 1508859
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14481-1734271577.jpg
+tags:
+  - _futurehistory
+  - _import

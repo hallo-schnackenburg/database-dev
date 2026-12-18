@@ -1,0 +1,16 @@
+id: 01m98x2eh8rf4bgyx35pt0bdk7
+type: object:audio
+title: Landwehr bei Kapern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16280-1782385652.mp3
+    path: files/c5/8a/c58a11f809e4df5421620cbded5ae07b6f44fbd6b8f8e916819ad75a6e78132f/original.mp3
+    sha256: c58a11f809e4df5421620cbded5ae07b6f44fbd6b8f8e916819ad75a6e78132f
+    mime: audio/mpeg
+    bytes: 1327195
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16280-1782385652.mp3
+tags:
+  - _futurehistory
+  - _import

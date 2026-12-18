@@ -1,0 +1,18 @@
+id: 01m98wy1mgynrc8yq3j8bewva4
+type: object:image
+title: Alte Schule
+date: "2024"
+caption: Alte Schule, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14531-1734701711.jpg
+    path: files/88/12/8812021bb4483594bdc3da6a7e58d7db47cfc62bfa08c4c63a157b87b1814a26/original.jpg
+    sha256: 8812021bb4483594bdc3da6a7e58d7db47cfc62bfa08c4c63a157b87b1814a26
+    mime: image/jpeg
+    bytes: 270007
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14531-1734701711.jpg
+tags:
+  - _futurehistory
+  - _import

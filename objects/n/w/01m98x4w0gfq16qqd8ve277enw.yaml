@@ -1,0 +1,20 @@
+id: 01m98x4w0gfq16qqd8ve277enw
+type: object:image
+title: SPIEGEL-Artikel
+date: "1976"
+caption: SPIEGEL-Artikel, 1976
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Stra%C3%9Fenzug/53124
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15963-1770568580.jpeg
+    path: files/ea/00/ea00ee06cf7125fee908f15aaf2406a06415ed327a866b72b23c786930b24631/original.jpg
+    sha256: ea00ee06cf7125fee908f15aaf2406a06415ed327a866b72b23c786930b24631
+    mime: image/jpeg
+    bytes: 365564
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15963-1770568580.jpeg
+tags:
+  - _futurehistory
+  - _import

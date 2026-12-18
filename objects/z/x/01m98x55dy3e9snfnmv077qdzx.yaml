@@ -1,0 +1,20 @@
+id: 01m98x55dy3e9snfnmv077qdzx
+type: object:image
+title: Hochwasser
+date: "1954"
+caption: Hochwasser, 1954
+credit: © Kreisarchiv Lüchow-Dannenberg (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Hochwasser%201954/54172
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16331-1783434017.jpeg
+    path: files/bf/70/bf70fde37130d4c787e703f9bc41ad249cdef37c9050317864752f5647635cd5/original.jpg
+    sha256: bf70fde37130d4c787e703f9bc41ad249cdef37c9050317864752f5647635cd5
+    mime: image/jpeg
+    bytes: 487537
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16331-1783434017.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98x0jj88n11dz4msbb1kk75
+type: object:image
+title: Bäckerei Witte
+date: "1979"
+caption: Bäckerei Witte, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe%20Nr.%2028%20-32/46103
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14741-1735737534.jpeg
+    path: files/c3/48/c34842fead3d87d440acd98781b0cfc05d549267d0de676759f048c8ecfc6e52/original.jpg
+    sha256: c34842fead3d87d440acd98781b0cfc05d549267d0de676759f048c8ecfc6e52
+    mime: image/jpeg
+    bytes: 577840
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14741-1735737534.jpeg
+tags:
+  - _futurehistory
+  - _import

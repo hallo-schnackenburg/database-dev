@@ -1,0 +1,18 @@
+id: 01m98x0jxb120bzj3kyc3s60hy
+type: object:image
+title: Bäckerei Witte
+date: "2024"
+caption: Bäckerei Witte, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14752-1735737687.jpeg
+    path: files/09/eb/09ebb9a32a2484e36fb16814a8e9482515f3b19c134f2b18d2a800b68398ae77/original.jpg
+    sha256: 09ebb9a32a2484e36fb16814a8e9482515f3b19c134f2b18d2a800b68398ae77
+    mime: image/jpeg
+    bytes: 2474495
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14752-1735737687.jpeg
+tags:
+  - _futurehistory
+  - _import

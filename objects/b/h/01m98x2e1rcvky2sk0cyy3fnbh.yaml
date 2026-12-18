@@ -1,0 +1,18 @@
+id: 01m98x2e1rcvky2sk0cyy3fnbh
+type: object:image
+title: Landwehr bei Kapern
+date: "1699"
+caption: Landwehr bei Kapern, 1699
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15665-1765122904.jpg
+    path: files/72/8b/728b8efe2096ac565ef9d4fe702c62141d7160a035bf7681a1378caf8099833c/original.jpg
+    sha256: 728b8efe2096ac565ef9d4fe702c62141d7160a035bf7681a1378caf8099833c
+    mime: image/jpeg
+    bytes: 575226
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15665-1765122904.jpg
+tags:
+  - _futurehistory
+  - _import

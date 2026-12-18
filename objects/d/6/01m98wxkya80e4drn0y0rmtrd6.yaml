@@ -1,0 +1,20 @@
+id: 01m98wxkya80e4drn0y0rmtrd6
+type: object:image
+title: Amtshaus
+date: "1930"
+caption: Amtshaus, 1930
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Amtshof/46157
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14482-1734271821.jpeg
+    path: files/20/ac/20accbf36d5ae268a3299bb3341fceb9cf9d50dd5e6efd421d3ff23b83ff3c2c/original.jpg
+    sha256: 20accbf36d5ae268a3299bb3341fceb9cf9d50dd5e6efd421d3ff23b83ff3c2c
+    mime: image/jpeg
+    bytes: 682427
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14482-1734271821.jpeg
+tags:
+  - _futurehistory
+  - _import

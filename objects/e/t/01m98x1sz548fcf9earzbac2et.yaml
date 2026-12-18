@@ -1,0 +1,16 @@
+id: 01m98x1sz548fcf9earzbac2et
+type: object:audio
+title: Stadtwappen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16265-1782382554.mp3
+    path: files/1a/ba/1aba0cfb5e8dd3107d6cd3fad701dcdf185e89719286f8905082872dab9c4a75/original.mp3
+    sha256: 1aba0cfb5e8dd3107d6cd3fad701dcdf185e89719286f8905082872dab9c4a75
+    mime: audio/mpeg
+    bytes: 1213531
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16265-1782382554.mp3
+tags:
+  - _futurehistory
+  - _import

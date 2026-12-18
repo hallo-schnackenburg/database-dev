@@ -1,0 +1,20 @@
+id: 01m98wy2kn79m2g7zwj7b9mtdq
+type: object:image
+title: Niedernstraße
+date: "1903"
+caption: Niedernstraße, 1903
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Stra%C3%9Fenszene/42645
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14532-1734703214.jpeg
+    path: files/dc/d2/dcd2c26df1fad3b5c6c9aa702ab06b9e319df030d74ca56a6e35fa9ef5768bd5/original.jpg
+    sha256: dcd2c26df1fad3b5c6c9aa702ab06b9e319df030d74ca56a6e35fa9ef5768bd5
+    mime: image/jpeg
+    bytes: 377678
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14532-1734703214.jpeg
+tags:
+  - _futurehistory
+  - _import

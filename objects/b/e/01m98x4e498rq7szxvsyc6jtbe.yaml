@@ -1,0 +1,20 @@
+id: 01m98x4e498rq7szxvsyc6jtbe
+type: object:image
+title: Mit U-Boot durch die Elbe
+date: "1976"
+caption: Mit U-Boot durch die Elbe, 1976
+credit: © Bundesarchiv Stasi-Unterlagen (BStU) (Alle Rechte vorbehalten)
+original:
+  uri: https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/mit-dem-u-boot-durch-die-elbe/#c45529
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15819-1767343492.png
+    path: files/90/96/909695fe94d18ec924063ae5e04c22b2e11252dc39765e5b1f5dc7a412f7dff7/original.png
+    sha256: 909695fe94d18ec924063ae5e04c22b2e11252dc39765e5b1f5dc7a412f7dff7
+    mime: image/png
+    bytes: 1128031
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15819-1767343492.png
+tags:
+  - _futurehistory
+  - _import

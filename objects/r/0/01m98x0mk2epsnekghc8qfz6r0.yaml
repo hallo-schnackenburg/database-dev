@@ -1,0 +1,20 @@
+id: 01m98x0mk2epsnekghc8qfz6r0
+type: object:image
+title: Ehemalige Volksschule
+date: "1960"
+caption: Ehemalige Volksschule, 1960
+credit: © Kreisarchiv Lüchow-Dannenberg (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Schule%20Schnackenburg/54688
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14734-1735719708.jpeg
+    path: files/46/5d/465d6ded1426575f71386b093a907ed4b1ced977245373c9dc08f5f573ba67d3/original.jpg
+    sha256: 465d6ded1426575f71386b093a907ed4b1ced977245373c9dc08f5f573ba67d3
+    mime: image/jpeg
+    bytes: 508006
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14734-1735719708.jpeg
+tags:
+  - _futurehistory
+  - _import

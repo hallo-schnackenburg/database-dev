@@ -1,0 +1,20 @@
+id: 01m98x3q8ff090936kdep621q7
+type: object:image
+title: Schifferbrüderschaft
+date: "1940"
+caption: Schifferbrüderschaft, 1940
+credit: © Deutsche Fotothek (Alle Rechte vorbehalten)
+original:
+  uri: https://www.deutschefotothek.de/documents/obj/90131367
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15792-1766746394.jpg
+    path: files/d2/c6/d2c6176522c15a53781e672a20175f8fe4687ca4a80fb1ba54af1e6faccf5ad4/original.jpg
+    sha256: d2c6176522c15a53781e672a20175f8fe4687ca4a80fb1ba54af1e6faccf5ad4
+    mime: image/jpeg
+    bytes: 308165
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15792-1766746394.jpg
+tags:
+  - _futurehistory
+  - _import

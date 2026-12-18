@@ -1,0 +1,16 @@
+id: 01m98x1czj0e0mph76v7hfg2aq
+type: object:audio
+title: Burg Schnackenburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16260-1782381784.mp3
+    path: files/31/79/3179b9a170f4479672510bbd08fed3f1bf5560b8fada7c34c5c8cab16a06028f/original.mp3
+    sha256: 3179b9a170f4479672510bbd08fed3f1bf5560b8fada7c34c5c8cab16a06028f
+    mime: audio/mpeg
+    bytes: 2546995
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16260-1782381784.mp3
+tags:
+  - _futurehistory
+  - _import

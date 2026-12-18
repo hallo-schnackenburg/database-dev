@@ -1,0 +1,20 @@
+id: 01m98wzax4evwczqyj9x83x6be
+type: object:image
+title: Kapern
+date: "1900"
+caption: Kapern, 1900
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Capern/50580
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14655-1735465925.jpeg
+    path: files/9b/4e/9b4eaf157e1320d198a55fd548a4cae1f864fa64dc6444cac5bd709da6ae4441/original.jpg
+    sha256: 9b4eaf157e1320d198a55fd548a4cae1f864fa64dc6444cac5bd709da6ae4441
+    mime: image/jpeg
+    bytes: 105709
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14655-1735465925.jpeg
+tags:
+  - _futurehistory
+  - _import

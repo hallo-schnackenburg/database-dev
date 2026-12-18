@@ -1,0 +1,16 @@
+id: 01m98x0h9x98yg7hszg9s04rb8
+type: object:audio
+title: Ehemalige Böttcherei (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16243-1782377285.mp3
+    path: files/be/ea/beeafeff28c9871de0a563f5bc168c07a34b05a5f16ef0f994e92ca04bb240e9/original.mp3
+    sha256: beeafeff28c9871de0a563f5bc168c07a34b05a5f16ef0f994e92ca04bb240e9
+    mime: audio/mpeg
+    bytes: 374490
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16243-1782377285.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,10 @@
+id: 01m98wx2htj73afdqtfstdagz8
+type: place:building:inn
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Doktorhaus/Café Witte
+location:
+  lat: 53.037292
+  lon: 11.567064
+tags:
+  - _futurehistory
+  - _import

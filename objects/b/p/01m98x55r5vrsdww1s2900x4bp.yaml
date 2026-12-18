@@ -1,0 +1,16 @@
+id: 01m98x55r5vrsdww1s2900x4bp
+type: object:audio
+title: Hochwasser (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16332-1783434876.mp3
+    path: files/95/7a/957a8c911ab9c2f5e17de323acdbf8445752c0df39d0e586ffd39245bfeeb2f7/original.mp3
+    sha256: 957a8c911ab9c2f5e17de323acdbf8445752c0df39d0e586ffd39245bfeeb2f7
+    mime: audio/mpeg
+    bytes: 3102042
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16332-1783434876.mp3
+tags:
+  - _futurehistory
+  - _import

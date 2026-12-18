@@ -1,0 +1,20 @@
+id: 01m98wygwwq2rwr99rkkjvjm37
+type: object:image
+title: Dorfkirche Kapern
+date: "2020"
+caption: Dorfkirche Kapern, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30828687/1/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14562-1735031325.jpg
+    path: files/ec/20/ec205dc2e1297daf9ccec090c6001cd1bbb9b3d2ab747e4cea1c9c83354292f8/original.jpg
+    sha256: ec205dc2e1297daf9ccec090c6001cd1bbb9b3d2ab747e4cea1c9c83354292f8
+    mime: image/jpeg
+    bytes: 1098620
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14562-1735031325.jpg
+tags:
+  - _futurehistory
+  - _import

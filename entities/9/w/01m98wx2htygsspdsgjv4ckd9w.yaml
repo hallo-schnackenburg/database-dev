@@ -1,0 +1,10 @@
+id: 01m98wx2htygsspdsgjv4ckd9w
+type: place:building:shop
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Schuster Grömöller
+location:
+  lat: 53.036693
+  lon: 11.56559
+tags:
+  - _futurehistory
+  - _import

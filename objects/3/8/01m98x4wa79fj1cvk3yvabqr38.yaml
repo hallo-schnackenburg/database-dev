@@ -1,0 +1,16 @@
+id: 01m98x4wa79fj1cvk3yvabqr38
+type: object:audio
+title: SPIEGEL-Artikel (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16313-1782395061.mp3
+    path: files/8b/34/8b34006f14903209c7a33f8e53fd3e3e48f469b1cbf8d3a0eb54ea36f7edc49a/original.mp3
+    sha256: 8b34006f14903209c7a33f8e53fd3e3e48f469b1cbf8d3a0eb54ea36f7edc49a
+    mime: audio/mpeg
+    bytes: 4163035
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16313-1782395061.mp3
+tags:
+  - _futurehistory
+  - _import

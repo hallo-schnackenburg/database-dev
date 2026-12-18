@@ -1,0 +1,20 @@
+id: 01m98x2acb0vxwcgk2hzqmv8qm
+type: object:image
+title: König Georg V.
+date: "1865"
+caption: König Georg V., 1865
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Auf%20dem%20Marktplatz%20in%20Schnackenburg/33938
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15617-1764506505.jpeg
+    path: files/19/78/19780788c9813f3c1b28f8e08fa17c276a85c9ce7f30459a4b0caa5394d27bef/original.jpg
+    sha256: 19780788c9813f3c1b28f8e08fa17c276a85c9ce7f30459a4b0caa5394d27bef
+    mime: image/jpeg
+    bytes: 382723
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15617-1764506505.jpeg
+tags:
+  - _futurehistory
+  - _import

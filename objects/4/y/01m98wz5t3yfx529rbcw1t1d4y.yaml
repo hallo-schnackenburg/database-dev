@@ -1,0 +1,20 @@
+id: 01m98wz5t3yfx529rbcw1t1d4y
+type: object:image
+title: Schuster Grömöller
+date: "1928"
+caption: Schuster Grömöller, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Mittelstra%C3%9Fe/52050
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14645-1735309307.jpeg
+    path: files/c4/28/c4283598466caaf99707020c8b3e4d9d04e171acb7207786db4c1afb109f2784/original.jpg
+    sha256: c4283598466caaf99707020c8b3e4d9d04e171acb7207786db4c1afb109f2784
+    mime: image/jpeg
+    bytes: 746263
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14645-1735309307.jpeg
+tags:
+  - _futurehistory
+  - _import

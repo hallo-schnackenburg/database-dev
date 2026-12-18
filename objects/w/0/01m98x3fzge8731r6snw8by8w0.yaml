@@ -1,0 +1,20 @@
+id: 01m98x3fzge8731r6snw8by8w0
+type: object:image
+title: Die Zollschiffstation
+date: "1965"
+caption: Die Zollschiffstation, 1965
+credit: "© Wendland-Archiv, Foto: Christoph Meyer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Am%20Hafen%20von%20Schnackenburg/39831
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15765-1766474274.jpeg
+    path: files/e9/61/e9617a3b0864c8c03df9fb0ab638ab4abe42a34ae34b385e1f108aba78e040f8/original.jpg
+    sha256: e9617a3b0864c8c03df9fb0ab638ab4abe42a34ae34b385e1f108aba78e040f8
+    mime: image/jpeg
+    bytes: 397388
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15765-1766474274.jpeg
+tags:
+  - _futurehistory
+  - _import

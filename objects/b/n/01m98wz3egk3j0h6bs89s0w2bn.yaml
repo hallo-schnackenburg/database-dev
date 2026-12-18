@@ -1,0 +1,16 @@
+id: 01m98wz3egk3j0h6bs89s0w2bn
+type: object:audio
+title: EDEKA Manske (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16222-1782306519.mp3
+    path: files/18/07/180779a317f6652d31e7790b32c1ba32389287669736b8ec54ba312e58aac75e/original.mp3
+    sha256: 180779a317f6652d31e7790b32c1ba32389287669736b8ec54ba312e58aac75e
+    mime: audio/mpeg
+    bytes: 139044
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16222-1782306519.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x49cqe6y36vea5hhnpr5r
+type: object:image
+title: ELBE-TAG Schnackenburg
+date: "1945"
+caption: ELBE-TAG Schnackenburg, 1945
+credit: "© Stephan Prieß, Foto: National Archives and Records Administration, USA (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16029-1773908485.png
+    path: files/5b/95/5b95ede4b369b49f26c55a1a40670b7e25813b7f209c4371eb3d205fd13409a7/original.png
+    sha256: 5b95ede4b369b49f26c55a1a40670b7e25813b7f209c4371eb3d205fd13409a7
+    mime: image/png
+    bytes: 2110534
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16029-1773908485.png
+tags:
+  - _futurehistory
+  - _import

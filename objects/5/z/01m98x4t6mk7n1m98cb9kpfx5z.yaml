@@ -1,0 +1,16 @@
+id: 01m98x4t6mk7n1m98cb9kpfx5z
+type: object:audio
+title: '"Das stille Ende" (Audioguide)'
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16314-1782395260.mp3
+    path: files/91/37/9137193c4f71f765f4012f80b3964e710eadf6c5e60ff0949c04484c0b74d0f1/original.mp3
+    sha256: 9137193c4f71f765f4012f80b3964e710eadf6c5e60ff0949c04484c0b74d0f1
+    mime: audio/mpeg
+    bytes: 3256027
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16314-1782395260.mp3
+tags:
+  - _futurehistory
+  - _import

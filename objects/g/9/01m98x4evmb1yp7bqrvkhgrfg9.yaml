@@ -1,0 +1,16 @@
+id: 01m98x4evmb1yp7bqrvkhgrfg9
+type: object:audio
+title: Mit U-Boot durch die Elbe (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16310-1782393924.mp3
+    path: files/ba/ec/baec303facb49f32b75f020f813b10b01bd105147169816246fae490c55c31e4/original.mp3
+    sha256: baec303facb49f32b75f020f813b10b01bd105147169816246fae490c55c31e4
+    mime: audio/mpeg
+    bytes: 3376987
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16310-1782393924.mp3
+tags:
+  - _futurehistory
+  - _import

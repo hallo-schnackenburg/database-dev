@@ -1,0 +1,18 @@
+id: 01m98x0dzj7hxvxbsxcwhdsq2b
+type: object:image
+title: Post
+date: "1973"
+caption: Post, 1973
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14725-1735646053.jpg
+    path: files/39/78/3978568979b20e34728a2e622a4ff9f5b2a67a7d8837e8daef3f58e718a5a30d/original.jpg
+    sha256: 3978568979b20e34728a2e622a4ff9f5b2a67a7d8837e8daef3f58e718a5a30d
+    mime: image/jpeg
+    bytes: 189340
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14725-1735646053.jpg
+tags:
+  - _futurehistory
+  - _import

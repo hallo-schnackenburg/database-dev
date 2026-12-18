@@ -1,0 +1,16 @@
+id: 01m98x03d9y9sh6wsxkkc43cnp
+type: object:audio
+title: Der erste Omnibus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16231-1782311358.mp3
+    path: files/2e/80/2e801c3bd1321d39f67fdfb5de3e3ef57fbcafcf284570e70b96e68a965836c7/original.mp3
+    sha256: 2e801c3bd1321d39f67fdfb5de3e3ef57fbcafcf284570e70b96e68a965836c7
+    mime: audio/mpeg
+    bytes: 913243
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16231-1782311358.mp3
+tags:
+  - _futurehistory
+  - _import

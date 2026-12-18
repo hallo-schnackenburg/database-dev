@@ -1,0 +1,20 @@
+id: 01m98wyy4t73m1d40e875s2wqw
+type: object:image
+title: Bäckerei Grömöller
+date: "1905"
+caption: Bäckerei Grömöller, 1905
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Schnackenburg/13770
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14600-1735211260.jpeg
+    path: files/23/c4/23c47dafb7db36bc1fe9164dab39e00620c6799a293a4e130937fbb1990ccd07/original.jpg
+    sha256: 23c47dafb7db36bc1fe9164dab39e00620c6799a293a4e130937fbb1990ccd07
+    mime: image/jpeg
+    bytes: 77704
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14600-1735211260.jpeg
+tags:
+  - _futurehistory
+  - _import

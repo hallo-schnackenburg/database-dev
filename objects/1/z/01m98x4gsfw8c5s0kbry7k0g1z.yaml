@@ -1,0 +1,20 @@
+id: 01m98x4gsfw8c5s0kbry7k0g1z
+type: object:image
+title: Grenzsicherungsboot G 718
+date: "1979"
+caption: Grenzsicherungsboot G 718, 1979
+credit: "© Wikipedia, Foto: Losch (Alle Rechte vorbehalten)"
+original:
+  uri: https://de.wikipedia.org/wiki/Datei:Grenzsicherungsboot_(DDR)_in_Schnackenburg_IMG_1366.jpg
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15825-1767387512.jpg
+    path: files/2f/6d/2f6d098c00240bfa6d6a442deec61d72a049a2c75991b69c1d3c4323247a5b22/original.jpg
+    sha256: 2f6d098c00240bfa6d6a442deec61d72a049a2c75991b69c1d3c4323247a5b22
+    mime: image/jpeg
+    bytes: 1462464
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15825-1767387512.jpg
+tags:
+  - _futurehistory
+  - _import

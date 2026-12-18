@@ -1,0 +1,16 @@
+id: 01m98x4pb00mv5byfd00mawamp
+type: object:audio
+title: Literarisches (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16316-1782395559.mp3
+    path: files/5d/30/5d3060b4d87ccdc9abc9a98befa778aac5f1edc85e2037c4d00b23f300fb6d69/original.mp3
+    sha256: 5d3060b4d87ccdc9abc9a98befa778aac5f1edc85e2037c4d00b23f300fb6d69
+    mime: audio/mpeg
+    bytes: 3186139
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16316-1782395559.mp3
+tags:
+  - _futurehistory
+  - _import

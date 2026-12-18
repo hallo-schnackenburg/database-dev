@@ -1,0 +1,20 @@
+id: 01m98x2gczg70y8q2j89bwzn9d
+type: object:image
+title: Der "Böse Ort"
+date: "1694"
+caption: Der "Böse Ort", 1694
+credit: © Archivinformationssystem Niedersachsen und Bremen (CC BY-NC-SA)
+original:
+  uri: https://www.arcinsys.niedersachsen.de/arcinsys/detailAction.action?detailid=v4543806&icomefrom=search
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15800-1766831010.jpg
+    path: files/b0/77/b077f5a5305cd16df722575073da0cd14f5eef158c258657c5c5b63ce11c21b5/original.jpg
+    sha256: b077f5a5305cd16df722575073da0cd14f5eef158c258657c5c5b63ce11c21b5
+    mime: image/jpeg
+    bytes: 1211932
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15800-1766831010.jpg
+tags:
+  - _futurehistory
+  - _import

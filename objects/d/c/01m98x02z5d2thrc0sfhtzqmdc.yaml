@@ -1,0 +1,20 @@
+id: 01m98x02z5d2thrc0sfhtzqmdc
+type: object:image
+title: Der erste Omnibus
+date: "1900"
+caption: Der erste Omnibus, 1900
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Autobus/31256
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14700-1735495638.jpeg
+    path: files/53/18/5318bbcca9f4b5bbf4185d130eea0204219139b0a6e68a1d351a37ba7cfd6946/original.jpg
+    sha256: 5318bbcca9f4b5bbf4185d130eea0204219139b0a6e68a1d351a37ba7cfd6946
+    mime: image/jpeg
+    bytes: 590235
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14700-1735495638.jpeg
+tags:
+  - _futurehistory
+  - _import

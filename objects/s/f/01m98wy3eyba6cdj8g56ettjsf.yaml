@@ -1,0 +1,16 @@
+id: 01m98wy3eyba6cdj8g56ettjsf
+type: object:video
+title: Niedernstraße (Video)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: av-8354-16361-1788871098.mp4
+    path: files/b4/e5/b4e5d326d07de8ad2b86404fa589fee8c5df16050ae38fda5fcf022c62f004db/original.mp4
+    sha256: b4e5d326d07de8ad2b86404fa589fee8c5df16050ae38fda5fcf022c62f004db
+    mime: video/mp4
+    bytes: 1932719
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-video/av-8354-16361-1788871098.mp4
+tags:
+  - _futurehistory
+  - _import

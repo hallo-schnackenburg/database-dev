@@ -1,0 +1,18 @@
+id: 01m98x4mgwjrk38j4v5wkkvgsr
+type: object:image
+title: Tagesschau 21.05.1982
+credit: © YouTube (Alle Rechte vorbehalten)
+original:
+  uri: https://www.youtube.com/watch?v=CIU98pbM7jY
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15848-1767705648.png
+    path: files/ca/af/caafebb26e8716667492b5778bcdec5add2244ce33260d68228b123c8afdcd82/original.png
+    sha256: caafebb26e8716667492b5778bcdec5add2244ce33260d68228b123c8afdcd82
+    mime: image/png
+    bytes: 1403419
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15848-1767705648.png
+tags:
+  - _futurehistory
+  - _import

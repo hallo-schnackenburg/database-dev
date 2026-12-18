@@ -1,0 +1,18 @@
+id: 01m98x1x3bj5vvs9m0txr46ydr
+type: object:image
+title: Ehemaliges Vogts-Haus
+date: "1979"
+caption: Ehemaliges Vogts-Haus, 1979
+credit: "© Bilder aus dem Wendland, Foto: Alfred Grobe (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15406-1761058437.jpg
+    path: files/f0/da/f0da3171e6817347eb6d59beb56de10e5780dd07b33dc33d3098f89390ecbff9/original.jpg
+    sha256: f0da3171e6817347eb6d59beb56de10e5780dd07b33dc33d3098f89390ecbff9
+    mime: image/jpeg
+    bytes: 2788777
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15406-1761058437.jpg
+tags:
+  - _futurehistory
+  - _import

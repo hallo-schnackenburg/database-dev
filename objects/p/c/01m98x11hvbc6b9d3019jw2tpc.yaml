@@ -1,0 +1,20 @@
+id: 01m98x11hvbc6b9d3019jw2tpc
+type: object:image
+title: Gummern
+date: "1928"
+caption: Gummern, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Gemeinfrei)"
+original:
+  uri: https://www.wendland-archiv.de/details/Bauernhaus%20mit%20Weiden/52036
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14798-1736349450.jpeg
+    path: files/06/4d/064d409e14f67228c99faa895ded3dbacc9b24ffdd13b43d7f4ae2cebf2b8a60/original.jpg
+    sha256: 064d409e14f67228c99faa895ded3dbacc9b24ffdd13b43d7f4ae2cebf2b8a60
+    mime: image/jpeg
+    bytes: 1087323
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14798-1736349450.jpeg
+tags:
+  - _futurehistory
+  - _import

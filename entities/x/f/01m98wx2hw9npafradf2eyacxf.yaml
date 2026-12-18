@@ -1,0 +1,10 @@
+id: 01m98wx2hw9npafradf2eyacxf
+type: place:building:shop
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Schmiede Gernecke
+location:
+  lat: 53.036075
+  lon: 11.563609
+tags:
+  - _futurehistory
+  - _import

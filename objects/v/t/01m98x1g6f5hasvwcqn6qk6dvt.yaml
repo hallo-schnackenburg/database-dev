@@ -1,0 +1,18 @@
+id: 01m98x1g6f5hasvwcqn6qk6dvt
+type: object:image
+title: Encarnacion
+date: "1983"
+caption: Encarnacion, 1983
+credit: (Alle Rechte vorbehalten)
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15271-1758269292.jpg
+    path: files/31/55/315564c73f98fb7cd1f8d90a3b0868e6f8babf3c394915faf91ca38d41ac8cfa/original.jpg
+    sha256: 315564c73f98fb7cd1f8d90a3b0868e6f8babf3c394915faf91ca38d41ac8cfa
+    mime: image/jpeg
+    bytes: 3559186
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15271-1758269292.jpg
+tags:
+  - _futurehistory
+  - _import

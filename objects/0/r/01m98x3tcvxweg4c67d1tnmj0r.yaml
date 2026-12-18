@@ -1,0 +1,16 @@
+id: 01m98x3tcvxweg4c67d1tnmj0r
+type: object:audio
+title: Gandower Grenzturm (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16307-1782393440.mp3
+    path: files/93/8d/938dba87a41af5af2e857f483deaedaf981e55fc7ef3ca5078ee3d5a7fd06afc/original.mp3
+    sha256: 938dba87a41af5af2e857f483deaedaf981e55fc7ef3ca5078ee3d5a7fd06afc
+    mime: audio/mpeg
+    bytes: 1834843
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16307-1782393440.mp3
+tags:
+  - _futurehistory
+  - _import

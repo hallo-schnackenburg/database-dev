@@ -1,0 +1,16 @@
+id: 01m98wz2mpxychgt842c8kcp7z
+type: object:audio
+title: Doktorhaus/Café Witte (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16221-1782306218.mp3
+    path: files/c5/da/c5dac8642a39e74f0f9ce7d6440507265035459aa262e9cd80e2f64bbce7aa58/original.mp3
+    sha256: c5dac8642a39e74f0f9ce7d6440507265035459aa262e9cd80e2f64bbce7aa58
+    mime: audio/mpeg
+    bytes: 685735
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16221-1782306218.mp3
+tags:
+  - _futurehistory
+  - _import

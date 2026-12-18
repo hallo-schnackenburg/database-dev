@@ -1,0 +1,18 @@
+id: 01m98x3yfkexyrsnq3h2qg4465
+type: object:image
+title: Römisches Feldlager
+credit: © Universitätsbibliothek Humboldt-Universität zu Berlin (Alle Rechte vorbehalten)
+original:
+  uri: https://nbn-resolving.org/urn:nbn:de:kobv:11-716209/fragment/page=10
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15805-1766849529.jpg
+    path: files/86/51/8651b93cf4d2a0ed42593633571bd953cc916771bb4dddcdd39702c67539def4/original.jpg
+    sha256: 8651b93cf4d2a0ed42593633571bd953cc916771bb4dddcdd39702c67539def4
+    mime: image/jpeg
+    bytes: 183074
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15805-1766849529.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wzkvyy4384zk4dm4qf66a
+type: object:audio
+title: Alter Postweg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16229-1782308361.mp3
+    path: files/16/ad/16adddc4738e12755510002dd38296176748d1a4af4ee73bb87c846642e6005a/original.mp3
+    sha256: 16adddc4738e12755510002dd38296176748d1a4af4ee73bb87c846642e6005a
+    mime: audio/mpeg
+    bytes: 1159771
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16229-1782308361.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x0ecap6ac2errj33dz2d4
+type: object:image
+title: Kleiderfabrik
+date: "1957"
+caption: Kleiderfabrik, 1957
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14726-1735646812.jpg
+    path: files/e0/ab/e0ab3ce77a91fbbc3f0db9a0646d23c8fddca0c153b8d4bbafed0dc4ce2580c9/original.jpg
+    sha256: e0ab3ce77a91fbbc3f0db9a0646d23c8fddca0c153b8d4bbafed0dc4ce2580c9
+    mime: image/jpeg
+    bytes: 127694
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14726-1735646812.jpg
+tags:
+  - _futurehistory
+  - _import

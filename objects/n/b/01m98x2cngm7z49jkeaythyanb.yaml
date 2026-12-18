@@ -1,0 +1,18 @@
+id: 01m98x2cngm7z49jkeaythyanb
+type: object:image
+title: Landwehr bei Gummern
+date: "1723"
+caption: Landwehr bei Gummern, 1723
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15664-1765116843.jpg
+    path: files/a2/96/a29654906eece1f796a23182f8bfd2aa59826ac4fedd82719f50c613dc67babe/original.jpg
+    sha256: a29654906eece1f796a23182f8bfd2aa59826ac4fedd82719f50c613dc67babe
+    mime: image/jpeg
+    bytes: 593411
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15664-1765116843.jpg
+tags:
+  - _futurehistory
+  - _import

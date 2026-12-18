@@ -1,0 +1,16 @@
+id: 01m98x43n2d0x43c0ap52kwdv3
+type: object:audio
+title: Die letzten Kriegstage (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16242-1782327016.mp3
+    path: files/45/5b/455b502c80ab50f6c641f4d4b87a33fbb0e2b0d493b37ae4f33a27cb456d7a31/original.mp3
+    sha256: 455b502c80ab50f6c641f4d4b87a33fbb0e2b0d493b37ae4f33a27cb456d7a31
+    mime: audio/mpeg
+    bytes: 10740827
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16242-1782327016.mp3
+tags:
+  - _futurehistory
+  - _import

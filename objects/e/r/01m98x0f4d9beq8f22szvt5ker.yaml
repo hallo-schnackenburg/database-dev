@@ -1,0 +1,16 @@
+id: 01m98x0f4d9beq8f22szvt5ker
+type: object:audio
+title: Ziegelei (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16247-1782377916.mp3
+    path: files/fa/f0/faf0622b9fbed3abf61e38efe29a83b9ff8b1a5530b90a11263fbdbcde948987/original.mp3
+    sha256: faf0622b9fbed3abf61e38efe29a83b9ff8b1a5530b90a11263fbdbcde948987
+    mime: audio/mpeg
+    bytes: 1139802
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16247-1782377916.mp3
+tags:
+  - _futurehistory
+  - _import

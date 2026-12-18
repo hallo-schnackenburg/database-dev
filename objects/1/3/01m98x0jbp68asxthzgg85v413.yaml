@@ -1,0 +1,16 @@
+id: 01m98x0jbp68asxthzgg85v413
+type: object:audio
+title: Ehemaliges Fischerhaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16253-1782378802.mp3
+    path: files/07/5c/075c7c407d5c30e706919aa75ffa40688db2699a9baa162868077b6a0d651b7a/original.mp3
+    sha256: 075c7c407d5c30e706919aa75ffa40688db2699a9baa162868077b6a0d651b7a
+    mime: audio/mpeg
+    bytes: 261307
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16253-1782378802.mp3
+tags:
+  - _futurehistory
+  - _import

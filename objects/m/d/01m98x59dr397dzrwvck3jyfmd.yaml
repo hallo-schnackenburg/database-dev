@@ -1,0 +1,16 @@
+id: 01m98x59dr397dzrwvck3jyfmd
+type: object:audio
+title: Sowjetische Parade (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16335-1783533810.mp3
+    path: files/e1/7f/e17fa59f3b4b76a2fb4971f3cbc5241fe87dd67e4aae3b9b8b03c60dcf22bff8/original.mp3
+    sha256: e17fa59f3b4b76a2fb4971f3cbc5241fe87dd67e4aae3b9b8b03c60dcf22bff8
+    mime: audio/mpeg
+    bytes: 2256474
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16335-1783533810.mp3
+tags:
+  - _futurehistory
+  - _import

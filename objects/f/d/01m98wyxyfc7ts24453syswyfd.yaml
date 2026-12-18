@@ -1,0 +1,16 @@
+id: 01m98wyxyfc7ts24453syswyfd
+type: object:audio
+title: Gemüseladen Röber (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16216-1782304259.mp3
+    path: files/e9/da/e9dad5d1f262702e3d73f1656daea59ea6610e5e1c4ccffe8fc1a9ff93f53ae5/original.mp3
+    sha256: e9dad5d1f262702e3d73f1656daea59ea6610e5e1c4ccffe8fc1a9ff93f53ae5
+    mime: audio/mpeg
+    bytes: 160602
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16216-1782304259.mp3
+tags:
+  - _futurehistory
+  - _import

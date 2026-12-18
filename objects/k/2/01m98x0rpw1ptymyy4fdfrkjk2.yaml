@@ -1,0 +1,20 @@
+id: 01m98x0rpw1ptymyy4fdfrkjk2
+type: object:image
+title: Grenzanlage
+date: "1978"
+caption: Grenzanlage, 1978
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Grenzanlagen%20bei%20Schnackenburg/58669
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14755-1735989295.jpeg
+    path: files/6e/d8/6ed8df52a3586b235aa8354873352b6a1d9d91110de9650e1011e2318787bbc0/original.jpg
+    sha256: 6ed8df52a3586b235aa8354873352b6a1d9d91110de9650e1011e2318787bbc0
+    mime: image/jpeg
+    bytes: 322275
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14755-1735989295.jpeg
+tags:
+  - _futurehistory
+  - _import

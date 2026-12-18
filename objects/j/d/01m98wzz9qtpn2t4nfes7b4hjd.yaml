@@ -1,0 +1,16 @@
+id: 01m98wzz9qtpn2t4nfes7b4hjd
+type: object:audio
+title: Alte Poststelle (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16233-1782312067.mp3
+    path: files/4f/c3/4fc3100c27a591a3947ec48888399c3a4c4ec55d2943f2f1831e91a2514a2983/original.mp3
+    sha256: 4fc3100c27a591a3947ec48888399c3a4c4ec55d2943f2f1831e91a2514a2983
+    mime: audio/mpeg
+    bytes: 2216549
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16233-1782312067.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wy62td0gm20pwg5hrdy0s
+type: object:image
+title: Philipp Linkersdörfer
+date: "1928"
+caption: Philipp Linkersdörfer, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Hochwasser/52040
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14545-1734949054.jpeg
+    path: files/6a/12/6a124b96b61629b378b29a1990aa8098c1e3575d4472bd52758166d75cee8978/original.jpg
+    sha256: 6a124b96b61629b378b29a1990aa8098c1e3575d4472bd52758166d75cee8978
+    mime: image/jpeg
+    bytes: 474638
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14545-1734949054.jpeg
+tags:
+  - _futurehistory
+  - _import

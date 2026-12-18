@@ -1,0 +1,18 @@
+id: 01m98x0r32krz81c3f7sb7tksj
+type: object:image
+title: Die zwei Eichen
+date: "1863"
+caption: Die zwei Eichen, 1863
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14753-1735739635.jpg
+    path: files/96/46/96467c3e959e582117a4f253f7f0af2bd7ebf584ec7df173bf430ed14516d92b/original.jpg
+    sha256: 96467c3e959e582117a4f253f7f0af2bd7ebf584ec7df173bf430ed14516d92b
+    mime: image/jpeg
+    bytes: 236698
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14753-1735739635.jpg
+tags:
+  - _futurehistory
+  - _import

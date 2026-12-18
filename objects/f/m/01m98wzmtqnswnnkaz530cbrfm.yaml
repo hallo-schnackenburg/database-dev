@@ -1,0 +1,18 @@
+id: 01m98wzmtqnswnnkaz530cbrfm
+type: object:image
+title: Alandstraße
+date: "2024"
+caption: Alandstraße, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14679-1735484649.jpg
+    path: files/70/2f/702f3c2c38dfaf02d00b4b78bae8f61c3c6a7041e38873fa105b07ee55ec658e/original.jpg
+    sha256: 702f3c2c38dfaf02d00b4b78bae8f61c3c6a7041e38873fa105b07ee55ec658e
+    mime: image/jpeg
+    bytes: 3992778
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14679-1735484649.jpg
+tags:
+  - _futurehistory
+  - _import

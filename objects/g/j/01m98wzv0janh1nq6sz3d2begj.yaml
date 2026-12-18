@@ -1,0 +1,20 @@
+id: 01m98wzv0janh1nq6sz3d2begj
+type: object:image
+title: Bäckerei Oberin
+date: "1979"
+caption: Bäckerei Oberin, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Niedernstra%C3%9Fe%20Nr.%2016%20bis%20Nr.%2022/46030
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14689-1735489891.jpeg
+    path: files/25/7f/257fc5734120917da899c5bcb5ac5ba0563dafa27c7f1c1eb30ef31be80116eb/original.jpg
+    sha256: 257fc5734120917da899c5bcb5ac5ba0563dafa27c7f1c1eb30ef31be80116eb
+    mime: image/jpeg
+    bytes: 200697
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14689-1735489891.jpeg
+tags:
+  - _futurehistory
+  - _import

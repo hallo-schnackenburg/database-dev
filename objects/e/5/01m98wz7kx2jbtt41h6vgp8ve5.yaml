@@ -1,0 +1,18 @@
+id: 01m98wz7kx2jbtt41h6vgp8ve5
+type: object:image
+title: Königsbrücke
+date: "2024"
+caption: Königsbrücke, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14652-1735310881.jpg
+    path: files/32/ee/32eef63df2247620b336bb24785d1019d8e889f5561255f35fda44e7b4fad3b2/original.jpg
+    sha256: 32eef63df2247620b336bb24785d1019d8e889f5561255f35fda44e7b4fad3b2
+    mime: image/jpeg
+    bytes: 3132016
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14652-1735310881.jpg
+tags:
+  - _futurehistory
+  - _import

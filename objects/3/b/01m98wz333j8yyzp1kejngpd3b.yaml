@@ -1,0 +1,20 @@
+id: 01m98wz333j8yyzp1kejngpd3b
+type: object:image
+title: EDEKA Manske
+date: "1979"
+caption: EDEKA Manske, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe%20Nr.%2033-37/46090
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14613-1735229209.jpeg
+    path: files/5e/ba/5ebaeb37ca3ed32b522fdfa5bf1624c684072fecebfc7db487647eaeb93a5e83/original.jpg
+    sha256: 5ebaeb37ca3ed32b522fdfa5bf1624c684072fecebfc7db487647eaeb93a5e83
+    mime: image/jpeg
+    bytes: 363333
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14613-1735229209.jpeg
+tags:
+  - _futurehistory
+  - _import

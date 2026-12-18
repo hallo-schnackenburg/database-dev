@@ -1,0 +1,16 @@
+id: 01m98x08qb2mhqy2enrv6j1f66
+type: object:audio
+title: Alandstraße (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16238-1782325253.mp3
+    path: files/82/d3/82d3d3d7efd000931cb881cb8f3037c3a9b925faeecd00bd56c405255e930aa5/original.mp3
+    sha256: 82d3d3d7efd000931cb881cb8f3037c3a9b925faeecd00bd56c405255e930aa5
+    mime: audio/mpeg
+    bytes: 910427
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16238-1782325253.mp3
+tags:
+  - _futurehistory
+  - _import

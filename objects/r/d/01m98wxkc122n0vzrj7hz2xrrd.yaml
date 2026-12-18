@@ -1,0 +1,16 @@
+id: 01m98wxkc122n0vzrj7hz2xrrd
+type: object:audio
+title: Marktplatz (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16196-1782293344.mp3
+    path: files/87/ed/87ed837a9423e0a1a1d892e559064dd41ac26331f893c35b064f02c90c74d28a/original.mp3
+    sha256: 87ed837a9423e0a1a1d892e559064dd41ac26331f893c35b064f02c90c74d28a
+    mime: audio/mpeg
+    bytes: 859819
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16196-1782293344.mp3
+tags:
+  - _futurehistory
+  - _import

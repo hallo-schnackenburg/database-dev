@@ -1,0 +1,18 @@
+id: 01m98x3kxxw5q1ry3qyjqxaj3x
+type: object:image
+title: Lütkenwisch
+date: "2025"
+caption: Lütkenwisch, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15772-1766497322.jpg
+    path: files/fe/b6/feb6ac20f99ded3f7af6e713dd1c6b1e376c8cb850e0eccf7d53f6012777bb9b/original.jpg
+    sha256: feb6ac20f99ded3f7af6e713dd1c6b1e376c8cb850e0eccf7d53f6012777bb9b
+    mime: image/jpeg
+    bytes: 809187
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15772-1766497322.jpg
+tags:
+  - _futurehistory
+  - _import

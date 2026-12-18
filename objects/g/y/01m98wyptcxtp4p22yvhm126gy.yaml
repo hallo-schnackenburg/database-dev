@@ -1,0 +1,20 @@
+id: 01m98wyptcxtp4p22yvhm126gy
+type: object:image
+title: Ehemaliges Amts-Brauhaus
+date: "1965"
+caption: Ehemaliges Amts-Brauhaus, 1965
+credit: "© Wendland-Archiv, Foto: Karl Tribiahn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Amtshof/56572
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14584-1735136504.jpg
+    path: files/59/08/5908e136f1ce190ec0bcbdb96225965681e81cf75ea56032d5fd0a33efaeff2b/original.jpg
+    sha256: 5908e136f1ce190ec0bcbdb96225965681e81cf75ea56032d5fd0a33efaeff2b
+    mime: image/jpeg
+    bytes: 277335
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14584-1735136504.jpg
+tags:
+  - _futurehistory
+  - _import

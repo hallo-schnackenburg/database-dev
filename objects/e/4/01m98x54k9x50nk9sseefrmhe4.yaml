@@ -1,0 +1,20 @@
+id: 01m98x54k9x50nk9sseefrmhe4
+type: object:image
+title: Das Brauwesen
+date: "1750"
+caption: Das Brauwesen, 1750
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Amtshof/52018
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16325-1782903440.jpeg
+    path: files/68/51/68516ca4f71616f9affa5f02ada03156dcba44a2a218e2417acfb4bcc4e5ac83/original.jpg
+    sha256: 68516ca4f71616f9affa5f02ada03156dcba44a2a218e2417acfb4bcc4e5ac83
+    mime: image/jpeg
+    bytes: 722891
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16325-1782903440.jpeg
+tags:
+  - _futurehistory
+  - _import

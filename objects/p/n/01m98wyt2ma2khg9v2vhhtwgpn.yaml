@@ -1,0 +1,16 @@
+id: 01m98wyt2ma2khg9v2vhhtwgpn
+type: object:audio
+title: Gaststätte Deutsches Haus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16215-1782303981.mp3
+    path: files/2f/75/2f754234d2ad9d6f61102a599dd651239ba19dfc2b899240bbbe373828a7afc5/original.mp3
+    sha256: 2f754234d2ad9d6f61102a599dd651239ba19dfc2b899240bbbe373828a7afc5
+    mime: audio/mpeg
+    bytes: 2688474
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16215-1782303981.mp3
+tags:
+  - _futurehistory
+  - _import

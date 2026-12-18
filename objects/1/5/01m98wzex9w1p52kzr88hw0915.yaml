@@ -1,0 +1,20 @@
+id: 01m98wzex9w1p52kzr88hw0915
+type: object:image
+title: Holtorf
+date: "1912"
+caption: Holtorf, 1912
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Mehrbildkarte/38335
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14667-1735469819.jpeg
+    path: files/a0/01/a00146e01f4da33d57231ddc22f4e9a966dfa059777b26d2fd3ee9d1bbf08639/original.jpg
+    sha256: a00146e01f4da33d57231ddc22f4e9a966dfa059777b26d2fd3ee9d1bbf08639
+    mime: image/jpeg
+    bytes: 162117
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14667-1735469819.jpeg
+tags:
+  - _futurehistory
+  - _import

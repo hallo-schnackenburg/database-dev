@@ -1,0 +1,16 @@
+id: 01m98x2vfpqhqvn3g2ney3yb01
+type: object:audio
+title: Hof auf einer Wurt (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16295-1782391036.mp3
+    path: files/46/8b/468ba4b49d453d5e90086bd86f2a42218e75388f8835855eeb6cca985fa2e637/original.mp3
+    sha256: 468ba4b49d453d5e90086bd86f2a42218e75388f8835855eeb6cca985fa2e637
+    mime: audio/mpeg
+    bytes: 797275
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16295-1782391036.mp3
+tags:
+  - _futurehistory
+  - _import

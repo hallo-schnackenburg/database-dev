@@ -1,0 +1,16 @@
+id: 01m98x1z9jsc5ex3atkeb1p84y
+type: object:audio
+title: Ehemaliges Vogts-Haus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16276-1782385080.mp3
+    path: files/d2/1b/d21b7aa3ce50dbfa55398a250e093ab02147896a67afdc54ec166eda05793e88/original.mp3
+    sha256: d21b7aa3ce50dbfa55398a250e093ab02147896a67afdc54ec166eda05793e88
+    mime: audio/mpeg
+    bytes: 1074907
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16276-1782385080.mp3
+tags:
+  - _futurehistory
+  - _import

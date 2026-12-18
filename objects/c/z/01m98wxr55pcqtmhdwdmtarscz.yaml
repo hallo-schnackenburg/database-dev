@@ -1,0 +1,16 @@
+id: 01m98wxr55pcqtmhdwdmtarscz
+type: object:audio
+title: Tischlerei Schaedel (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16200-1782295513.mp3
+    path: files/4e/ea/4eea1c30ed59d8b883dfc186ffd487f4d0da338b0d825ff0c96f3a0a93e5cf6d/original.mp3
+    sha256: 4eea1c30ed59d8b883dfc186ffd487f4d0da338b0d825ff0c96f3a0a93e5cf6d
+    mime: audio/mpeg
+    bytes: 274723
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16200-1782295513.mp3
+tags:
+  - _futurehistory
+  - _import

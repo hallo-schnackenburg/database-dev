@@ -1,0 +1,20 @@
+id: 01m98x1edm1sp9afajxvftga96
+type: object:image
+title: Der Fall "Kugelbake"
+date: "1966"
+caption: Der Fall "Kugelbake", 1966
+credit: "© Wendland-Archiv, Foto: Christoph Meyer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Peilschiff%20%22Kugelbake%22/43281
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15267-1756832755.jpeg
+    path: files/0c/a5/0ca5161fa7243a1bd2d1a2d6c45e956c03330ffab30b59d8499742fdea08e280/original.jpg
+    sha256: 0ca5161fa7243a1bd2d1a2d6c45e956c03330ffab30b59d8499742fdea08e280
+    mime: image/jpeg
+    bytes: 312878
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15267-1756832755.jpeg
+tags:
+  - _futurehistory
+  - _import

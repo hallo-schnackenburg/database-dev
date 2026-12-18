@@ -1,0 +1,18 @@
+id: 01m98x5b4xx948zrvsg47hmttf
+type: object:image
+title: Fliegeraufnahme
+date: "2026"
+caption: Fliegeraufnahme, 2026
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-16338-1783746194.jpeg
+    path: files/b1/0f/b10f5a47d5a4a505eb2d4295864ffc71134cb66645fb81686ac40c26e47af329/original.jpg
+    sha256: b10f5a47d5a4a505eb2d4295864ffc71134cb66645fb81686ac40c26e47af329
+    mime: image/jpeg
+    bytes: 662025
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-16338-1783746194.jpeg
+tags:
+  - _futurehistory
+  - _import

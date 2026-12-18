@@ -1,0 +1,20 @@
+id: 01m98x3y5jqzcjtwe9eghexdcp
+type: object:image
+title: Hilmar Brinkmann
+date: "1965"
+caption: Hilmar Brinkmann, 1965
+credit: © Bundesarchiv Stasi-Unterlagen (BStU) (Alle Rechte vorbehalten)
+original:
+  uri: https://todesopfer.eiserner-vorhang.de/article/137-hilmar-brinkmann/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15803-1766845264.jpg
+    path: files/da/88/da88623f2e430ed0f99a2f7a0ae3f83705f4618402c7ef7c06bffed9c1511a47/original.jpg
+    sha256: da88623f2e430ed0f99a2f7a0ae3f83705f4618402c7ef7c06bffed9c1511a47
+    mime: image/jpeg
+    bytes: 497183
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15803-1766845264.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x52vk05z2rehw6j5b9khg
+type: object:image
+title: ZEIT-Artikel
+date: "1964"
+caption: ZEIT-Artikel, 1964
+credit: © Stephan Prieß (Alle Rechte vorbehalten)
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16317-1782757991.jpg
+    path: files/a1/05/a105a2b98e5cafd7850ee32b2b9158cd5b87d5fce422cf86c497df3073637e07/original.jpg
+    sha256: a105a2b98e5cafd7850ee32b2b9158cd5b87d5fce422cf86c497df3073637e07
+    mime: image/jpeg
+    bytes: 279421
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16317-1782757991.jpg
+tags:
+  - _futurehistory
+  - _import

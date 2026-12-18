@@ -1,0 +1,20 @@
+id: 01m98wymxs20hwx4c4sg7nydqm
+type: object:image
+title: Kaufhaus Beyer
+date: "1955"
+caption: Kaufhaus Beyer, 1955
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Mehrbildkarte/41042
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14570-1735051649.jpeg
+    path: files/5d/d3/5dd3f3d140d53886a55e9be92e598a173420dbaed0f740692780398793b93a2d/original.jpg
+    sha256: 5dd3f3d140d53886a55e9be92e598a173420dbaed0f740692780398793b93a2d
+    mime: image/jpeg
+    bytes: 145847
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14570-1735051649.jpeg
+tags:
+  - _futurehistory
+  - _import

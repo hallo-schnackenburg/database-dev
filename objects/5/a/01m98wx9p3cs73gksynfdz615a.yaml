@@ -1,0 +1,16 @@
+id: 01m98wx9p3cs73gksynfdz615a
+type: object:video
+title: Windmühle (Video)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: av-8354-16360-1788765412.mp4
+    path: files/98/c0/98c0871456b3d88dc9469ef2cc5dd54ec797884b5d828d2569150890691f20f6/original.mp4
+    sha256: 98c0871456b3d88dc9469ef2cc5dd54ec797884b5d828d2569150890691f20f6
+    mime: video/mp4
+    bytes: 1744258
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-video/av-8354-16360-1788765412.mp4
+tags:
+  - _futurehistory
+  - _import

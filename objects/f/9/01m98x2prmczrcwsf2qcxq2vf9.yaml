@@ -1,0 +1,16 @@
+id: 01m98x2prmczrcwsf2qcxq2vf9
+type: object:audio
+title: Das Hallenhaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16286-1782389671.mp3
+    path: files/61/74/61745c1fc840bd36c0b1ed4b7c7263220b184d422861c2bbee61aaa98af93a52/original.mp3
+    sha256: 61745c1fc840bd36c0b1ed4b7c7263220b184d422861c2bbee61aaa98af93a52
+    mime: audio/mpeg
+    bytes: 1665115
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16286-1782389671.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wxg2ettpmdp0nz65r8z68
+type: object:audio
+title: Alandbrücke (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16195-1782293175.mp3
+    path: files/58/be/58bebe4fbaf96771cf99ecd09887426c5c93b150caac1d39ecb31321b4b8564f/original.mp3
+    sha256: 58bebe4fbaf96771cf99ecd09887426c5c93b150caac1d39ecb31321b4b8564f
+    mime: audio/mpeg
+    bytes: 3002995
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16195-1782293175.mp3
+tags:
+  - _futurehistory
+  - _import

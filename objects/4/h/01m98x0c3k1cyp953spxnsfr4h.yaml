@@ -1,0 +1,20 @@
+id: 01m98x0c3k1cyp953spxnsfr4h
+type: object:image
+title: Alandstraße
+date: "1920"
+caption: Alandstraße, 1920
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Schnackenburg/12644
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14719-1735645008.jpeg
+    path: files/a3/14/a3146f7507c15c498108e340d102517700defe85f2032842d635a8f3594d797d/original.jpg
+    sha256: a3146f7507c15c498108e340d102517700defe85f2032842d635a8f3594d797d
+    mime: image/jpeg
+    bytes: 89550
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14719-1735645008.jpeg
+tags:
+  - _futurehistory
+  - _import

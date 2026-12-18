@@ -1,0 +1,18 @@
+id: 01m98wyjca0f729rwmf385fxae
+type: object:image
+title: Gestrandetes Frachtschiff
+date: "2003"
+caption: Gestrandetes Frachtschiff, 2003
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14563-1735049747.jpg
+    path: files/b7/92/b7922969ec592a3fdebb343c3cc0d2688a161eacb526d26c369274c6217895e1/original.jpg
+    sha256: b7922969ec592a3fdebb343c3cc0d2688a161eacb526d26c369274c6217895e1
+    mime: image/jpeg
+    bytes: 527490
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14563-1735049747.jpg
+tags:
+  - _futurehistory
+  - _import

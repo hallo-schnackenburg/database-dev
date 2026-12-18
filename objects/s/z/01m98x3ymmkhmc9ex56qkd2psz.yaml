@@ -1,0 +1,16 @@
+id: 01m98x3ymmkhmc9ex56qkd2psz
+type: object:audio
+title: Römisches Feldlager (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16309-1782393762.mp3
+    path: files/0c/95/0c95877a7f5b8c3ec3b07f75477035db9bafc24af7c6fae49ba22b8ca8c2b5cc/original.mp3
+    sha256: 0c95877a7f5b8c3ec3b07f75477035db9bafc24af7c6fae49ba22b8ca8c2b5cc
+    mime: audio/mpeg
+    bytes: 2351707
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16309-1782393762.mp3
+tags:
+  - _futurehistory
+  - _import

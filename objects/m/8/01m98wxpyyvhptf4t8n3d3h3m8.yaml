@@ -1,0 +1,16 @@
+id: 01m98wxpyyvhptf4t8n3d3h3m8
+type: object:audio
+title: Tabakhandel Weber (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16198-1782294012.mp3
+    path: files/3b/02/3b023e2472e112c99d39fff236e6a2a947f0725eb89434f0912961681c2473f1/original.mp3
+    sha256: 3b023e2472e112c99d39fff236e6a2a947f0725eb89434f0912961681c2473f1
+    mime: audio/mpeg
+    bytes: 1012195
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16198-1782294012.mp3
+tags:
+  - _futurehistory
+  - _import

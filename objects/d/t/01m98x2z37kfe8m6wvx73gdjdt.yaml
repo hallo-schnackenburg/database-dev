@@ -1,0 +1,16 @@
+id: 01m98x2z37kfe8m6wvx73gdjdt
+type: object:audio
+title: Gütemessstelle (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16293-1782390786.mp3
+    path: files/35/34/3534fd1d58a714022ab2e372f1ec6c2ae8d2f8408c61181b81edcd4b3032f2ab/original.mp3
+    sha256: 3534fd1d58a714022ab2e372f1ec6c2ae8d2f8408c61181b81edcd4b3032f2ab
+    mime: audio/mpeg
+    bytes: 1416667
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16293-1782390786.mp3
+tags:
+  - _futurehistory
+  - _import

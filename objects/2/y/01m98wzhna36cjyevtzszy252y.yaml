@@ -1,0 +1,20 @@
+id: 01m98wzhna36cjyevtzszy252y
+type: object:image
+title: Alter Postweg
+date: "1928"
+caption: Alter Postweg, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Weg%20vom%20Deich/52054
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14669-1735471887.jpeg
+    path: files/05/65/05657e0c10ccdaa9e878dc6a55d2152035e0003e6b8b435c8cb43f2cc40dd855/original.jpg
+    sha256: 05657e0c10ccdaa9e878dc6a55d2152035e0003e6b8b435c8cb43f2cc40dd855
+    mime: image/jpeg
+    bytes: 902193
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14669-1735471887.jpeg
+tags:
+  - _futurehistory
+  - _import

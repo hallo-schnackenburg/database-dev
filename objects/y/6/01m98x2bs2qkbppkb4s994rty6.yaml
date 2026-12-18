@@ -1,0 +1,16 @@
+id: 01m98x2bs2qkbppkb4s994rty6
+type: object:audio
+title: Die Eiche bei Gummern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16281-1782385826.mp3
+    path: files/76/02/760226f99026ee1250215ceeb11ac4080379131a170545bc60e951700508356b/original.mp3
+    sha256: 760226f99026ee1250215ceeb11ac4080379131a170545bc60e951700508356b
+    mime: audio/mpeg
+    bytes: 1505371
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16281-1782385826.mp3
+tags:
+  - _futurehistory
+  - _import

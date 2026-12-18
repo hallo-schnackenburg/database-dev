@@ -1,0 +1,18 @@
+id: 01m98x36h1aq9fbc7sctdcs933
+type: object:image
+title: Hochwasser
+date: "2002"
+caption: Hochwasser, 2002
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15758-1766427681.jpg
+    path: files/25/62/2562b76333f5f139b02dd4a693f6a1c92362932be4f7ef7cbc91fca09922f4ae/original.jpg
+    sha256: 2562b76333f5f139b02dd4a693f6a1c92362932be4f7ef7cbc91fca09922f4ae
+    mime: image/jpeg
+    bytes: 347830
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15758-1766427681.jpg
+tags:
+  - _futurehistory
+  - _import

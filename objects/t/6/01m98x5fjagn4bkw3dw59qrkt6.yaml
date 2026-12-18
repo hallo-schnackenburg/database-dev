@@ -1,0 +1,16 @@
+id: 01m98x5fjagn4bkw3dw59qrkt6
+type: object:audio
+title: Kirchstraße 1 (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16359-1788684268.mp3
+    path: files/fb/12/fb12d45ed9e87fdcb9cec5e574cce1651a83efd5e28d21427f15296c49544544/original.mp3
+    sha256: fb12d45ed9e87fdcb9cec5e574cce1651a83efd5e28d21427f15296c49544544
+    mime: audio/mpeg
+    bytes: 2749531
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16359-1788684268.mp3
+tags:
+  - _futurehistory
+  - _import

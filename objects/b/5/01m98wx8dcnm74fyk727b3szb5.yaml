@@ -1,0 +1,16 @@
+id: 01m98wx8dcnm74fyk727b3szb5
+type: object:audio
+title: Windmühle (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16193-1782292009.mp3
+    path: files/1a/6e/1a6e441ca9f762536493a28ad0684d687ff7e12df869895626949fd133b33db9/original.mp3
+    sha256: 1a6e441ca9f762536493a28ad0684d687ff7e12df869895626949fd133b33db9
+    mime: audio/mpeg
+    bytes: 2334307
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16193-1782292009.mp3
+tags:
+  - _futurehistory
+  - _import

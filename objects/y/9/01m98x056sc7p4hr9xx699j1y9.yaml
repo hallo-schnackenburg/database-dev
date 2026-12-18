@@ -1,0 +1,20 @@
+id: 01m98x056sc7p4hr9xx699j1y9
+type: object:image
+title: 300-jährige Baugeschichte
+date: "1979"
+caption: 300-jährige Baugeschichte, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Niedernstra%C3%9Fe%20Nr.%2021,%2022/46031
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14707-1735624718.jpeg
+    path: files/4d/4e/4d4e100a1b262a2f1fa1ae2dcb71202bbfe4e34a45b3061f8d90afa6461f6aa7/original.jpg
+    sha256: 4d4e100a1b262a2f1fa1ae2dcb71202bbfe4e34a45b3061f8d90afa6461f6aa7
+    mime: image/jpeg
+    bytes: 158767
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14707-1735624718.jpeg
+tags:
+  - _futurehistory
+  - _import

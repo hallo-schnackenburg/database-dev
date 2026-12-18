@@ -1,0 +1,16 @@
+id: 01m98wy7tgdt1bbkmpg7ys81e1
+type: object:audio
+title: Philipp Linkersdörfer (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16207-1782300632.mp3
+    path: files/b2/e6/b2e67ee2e94b6666ed71a64428cfc6cd90755901cef226f018a9ade3912f33a9/original.mp3
+    sha256: b2e67ee2e94b6666ed71a64428cfc6cd90755901cef226f018a9ade3912f33a9
+    mime: audio/mpeg
+    bytes: 1131451
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16207-1782300632.mp3
+tags:
+  - _futurehistory
+  - _import

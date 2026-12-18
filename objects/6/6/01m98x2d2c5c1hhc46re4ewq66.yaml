@@ -1,0 +1,16 @@
+id: 01m98x2d2c5c1hhc46re4ewq66
+type: object:audio
+title: Landwehr bei Gummern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16279-1782385617.mp3
+    path: files/2f/ca/2fcadbc000f4ac933196b1744ff1ad2b83bd7fd422ccbf7f8d171d38341fa950/original.mp3
+    sha256: 2fcadbc000f4ac933196b1744ff1ad2b83bd7fd422ccbf7f8d171d38341fa950
+    mime: audio/mpeg
+    bytes: 1763035
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16279-1782385617.mp3
+tags:
+  - _futurehistory
+  - _import

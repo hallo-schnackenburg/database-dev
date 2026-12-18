@@ -1,0 +1,20 @@
+id: 01m98wxap3dfss6s06cdw95y4m
+type: object:image
+title: St.-Nicolai-Kirche
+date: "1930"
+caption: St.-Nicolai-Kirche, 1930
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/St%20Nicolai%20Kirche/46172
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14467-1734086008.jpeg
+    path: files/22/c4/22c48c2c910c1f0690303951a0711d410a792a8844c62cab24423057730cfbae/original.jpg
+    sha256: 22c48c2c910c1f0690303951a0711d410a792a8844c62cab24423057730cfbae
+    mime: image/jpeg
+    bytes: 489765
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14467-1734086008.jpeg
+tags:
+  - _futurehistory
+  - _import

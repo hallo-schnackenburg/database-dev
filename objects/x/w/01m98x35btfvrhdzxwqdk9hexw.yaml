@@ -1,0 +1,16 @@
+id: 01m98x35btfvrhdzxwqdk9hexw
+type: object:audio
+title: Taufengel (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16299-1782391626.mp3
+    path: files/b9/62/b9623a723d6d1f6a9a2614899ec038f03d73501dc6525f6b3f39b4b54dca39ab/original.mp3
+    sha256: b9623a723d6d1f6a9a2614899ec038f03d73501dc6525f6b3f39b4b54dca39ab
+    mime: audio/mpeg
+    bytes: 2074075
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16299-1782391626.mp3
+tags:
+  - _futurehistory
+  - _import

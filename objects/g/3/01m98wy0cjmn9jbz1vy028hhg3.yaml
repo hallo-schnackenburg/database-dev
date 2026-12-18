@@ -1,0 +1,16 @@
+id: 01m98wy0cjmn9jbz1vy028hhg3
+type: object:audio
+title: Hotel Stadt Hamburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16203-1782296783.mp3
+    path: files/00/8b/008bf6388e5becc2d6262b525f7236cf633de05b12d4a784ea1e49d0fca77bee/original.mp3
+    sha256: 008bf6388e5becc2d6262b525f7236cf633de05b12d4a784ea1e49d0fca77bee
+    mime: audio/mpeg
+    bytes: 1669747
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16203-1782296783.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wzd32fder02q0xbg7qp3d
+type: object:audio
+title: Kapern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16227-1782307726.mp3
+    path: files/02/c4/02c45c7a86cf3cf0d5d415ae9b7696d331a925803e864b2d620238f503621b73/original.mp3
+    sha256: 02c45c7a86cf3cf0d5d415ae9b7696d331a925803e864b2d620238f503621b73
+    mime: audio/mpeg
+    bytes: 3091291
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16227-1782307726.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wyyq6yz0geqtzvfvqhmrk
+type: object:audio
+title: Bäckerei Grömöller (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16217-1782305129.mp3
+    path: files/5a/fd/5afd2ffa234b50e09e13e685d5a124c4413abbcb03669717f495e616400fc348/original.mp3
+    sha256: 5afd2ffa234b50e09e13e685d5a124c4413abbcb03669717f495e616400fc348
+    mime: audio/mpeg
+    bytes: 586074
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16217-1782305129.mp3
+tags:
+  - _futurehistory
+  - _import

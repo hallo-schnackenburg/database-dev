@@ -1,0 +1,18 @@
+id: 01m98x5f6rk65hhpram18yqnmv
+type: object:image
+title: Kirchstraße 1
+date: "1930"
+caption: Kirchstraße 1, 1930
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16356-1786392066.jpg
+    path: files/55/3d/553d8b456a58225ff2c3a3e02654196d22f013f33adf19a88a19650da4553de2/original.jpg
+    sha256: 553d8b456a58225ff2c3a3e02654196d22f013f33adf19a88a19650da4553de2
+    mime: image/jpeg
+    bytes: 475781
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16356-1786392066.jpg
+tags:
+  - _futurehistory
+  - _import

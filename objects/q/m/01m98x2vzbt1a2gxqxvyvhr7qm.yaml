@@ -1,0 +1,18 @@
+id: 01m98x2vzbt1a2gxqxvyvhr7qm
+type: object:image
+title: Fahnenmast am Elbdeich
+date: "1976"
+caption: Fahnenmast am Elbdeich, 1976
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15733-1766236059.jpg
+    path: files/66/9c/669c5f201d616c70e678c9f5062ada41409f6c7d4bd4bbea6b11444d4a4b64f6/original.jpg
+    sha256: 669c5f201d616c70e678c9f5062ada41409f6c7d4bd4bbea6b11444d4a4b64f6
+    mime: image/jpeg
+    bytes: 1392766
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15733-1766236059.jpg
+tags:
+  - _futurehistory
+  - _import

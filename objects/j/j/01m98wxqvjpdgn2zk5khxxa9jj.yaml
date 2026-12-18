@@ -1,0 +1,20 @@
+id: 01m98wxqvjpdgn2zk5khxxa9jj
+type: object:image
+title: Tischlerei Schaedel
+date: "2020"
+caption: Tischlerei Schaedel, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30879567/2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14492-1734365649.jpg
+    path: files/fc/61/fc6150b26db73e72071ac813c4b9b8bd39b3bea0682084eb28a6ff0071fc58cf/original.jpg
+    sha256: fc6150b26db73e72071ac813c4b9b8bd39b3bea0682084eb28a6ff0071fc58cf
+    mime: image/jpeg
+    bytes: 451580
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14492-1734365649.jpg
+tags:
+  - _futurehistory
+  - _import

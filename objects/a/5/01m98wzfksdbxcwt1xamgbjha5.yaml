@@ -1,0 +1,16 @@
+id: 01m98wzfksdbxcwt1xamgbjha5
+type: object:audio
+title: Holtorf (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16228-1782308055.mp3
+    path: files/bd/48/bd48d68a466006c49d0a43c0dd5a7d53a5765e6cb5ae68cd28ae2e32fb42fa22/original.mp3
+    sha256: bd48d68a466006c49d0a43c0dd5a7d53a5765e6cb5ae68cd28ae2e32fb42fa22
+    mime: audio/mpeg
+    bytes: 3706843
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16228-1782308055.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98x0e5xy5a46x4mvsrz4xjt
+type: object:audio
+title: Post (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16248-1782378032.mp3
+    path: files/87/44/8744699314f0f56f6768e49cfb1998906880ffeb02b6edce0d8360763c6b8088/original.mp3
+    sha256: 8744699314f0f56f6768e49cfb1998906880ffeb02b6edce0d8360763c6b8088
+    mime: audio/mpeg
+    bytes: 321498
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16248-1782378032.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98x3hr84wtkjgbyv80t9s4z
+type: object:image
+title: Luftbild
+date: "1931"
+caption: Luftbild, 1931
+credit: "© Deutsche Digitale Bibliothek, Foto: Hansa Luftbild (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.deutsche-digitale-bibliothek.de/item/X77MZE2FXXVL7FV7TLXMD7CRYCBP3LND
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15766-1766478028.jpg
+    path: files/95/2e/952e86d4721f6c8437d174bdf0c3db4d384428ada2602529c5c53b1ca4feeb28/original.jpg
+    sha256: 952e86d4721f6c8437d174bdf0c3db4d384428ada2602529c5c53b1ca4feeb28
+    mime: image/jpeg
+    bytes: 1975219
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15766-1766478028.jpg
+tags:
+  - _futurehistory
+  - _import

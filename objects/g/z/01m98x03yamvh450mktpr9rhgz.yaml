@@ -1,0 +1,20 @@
+id: 01m98x03yamvh450mktpr9rhgz
+type: object:image
+title: Kohlenhandel Heuer
+date: "1979"
+caption: Kohlenhandel Heuer, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe%20Nr.%208-15/46096
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14701-1735622565.jpeg
+    path: files/f4/7a/f47a371f3b7ff24cb85d66406ad9e840953eaeaf440a3777ba8905c8bab96f3e/original.jpg
+    sha256: f47a371f3b7ff24cb85d66406ad9e840953eaeaf440a3777ba8905c8bab96f3e
+    mime: image/jpeg
+    bytes: 512837
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14701-1735622565.jpeg
+tags:
+  - _futurehistory
+  - _import

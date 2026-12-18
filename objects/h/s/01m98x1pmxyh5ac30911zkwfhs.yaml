@@ -1,0 +1,16 @@
+id: 01m98x1pmxyh5ac30911zkwfhs
+type: object:audio
+title: Johann de Snakenburch (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16267-1782382993.mp3
+    path: files/d9/32/d9329b6fef9ab95d80eb4bce06fa2034232b163c84e3f1a85942b25a7be121db/original.mp3
+    sha256: d9329b6fef9ab95d80eb4bce06fa2034232b163c84e3f1a85942b25a7be121db
+    mime: audio/mpeg
+    bytes: 2624347
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16267-1782382993.mp3
+tags:
+  - _futurehistory
+  - _import

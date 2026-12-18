@@ -1,0 +1,16 @@
+id: 01m98x1ndy8st9tnygtsxq72s5
+type: object:audio
+title: Schnackenburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16269-1782383648.mp3
+    path: files/37/49/3749d9fe90d5adea5bb08d195f49d2a5d27be4b1fb6ecb9f69c9a7cc54ec4775/original.mp3
+    sha256: 3749d9fe90d5adea5bb08d195f49d2a5d27be4b1fb6ecb9f69c9a7cc54ec4775
+    mime: audio/mpeg
+    bytes: 1754203
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16269-1782383648.mp3
+tags:
+  - _futurehistory
+  - _import

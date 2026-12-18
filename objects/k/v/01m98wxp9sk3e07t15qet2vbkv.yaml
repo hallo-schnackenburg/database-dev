@@ -1,0 +1,20 @@
+id: 01m98wxp9sk3e07t15qet2vbkv
+type: object:image
+title: Tabakhandel Weber
+date: "2020"
+caption: Tabakhandel Weber, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30878550/3/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14490-1734363092.jpg
+    path: files/1d/d8/1dd8c86ce5c894a92e21557f9a449ab1684c4b2bd5b59dd91cdee55876ad18a8/original.jpg
+    sha256: 1dd8c86ce5c894a92e21557f9a449ab1684c4b2bd5b59dd91cdee55876ad18a8
+    mime: image/jpeg
+    bytes: 1222054
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14490-1734363092.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x58b2wjnb9500hk7va3t1
+type: object:image
+title: Sowjetische Parade
+date: "2026"
+caption: Sowjetische Parade, 2026
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-16334-1783504609.jpg
+    path: files/c1/69/c169b28382340b5d93337d330072fb56424dc8354ffbabff344a6aa7fa6075bd/original.jpg
+    sha256: c169b28382340b5d93337d330072fb56424dc8354ffbabff344a6aa7fa6075bd
+    mime: image/jpeg
+    bytes: 1906465
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-16334-1783504609.jpg
+tags:
+  - _futurehistory
+  - _import

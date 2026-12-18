@@ -1,0 +1,18 @@
+id: 01m98x048f50t53g990bxznp2s
+type: object:image
+title: Kohlenhandel Heuer
+date: "2024"
+caption: Kohlenhandel Heuer, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14706-1735623035.jpg
+    path: files/96/75/96755f6ad77e1fde312871ad46d9dcbd1993048493bc0b1cc671544eb49eca52/original.jpg
+    sha256: 96755f6ad77e1fde312871ad46d9dcbd1993048493bc0b1cc671544eb49eca52
+    mime: image/jpeg
+    bytes: 395852
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14706-1735623035.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x42hcvp7v36245g48x31b
+type: object:image
+title: Die letzten Kriegstage
+date: "1945"
+caption: Die letzten Kriegstage, 1945
+credit: "© Stephan Prieß, Foto: National Archives and Records Administration, USA (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15820-1767372154.png
+    path: files/35/ec/35ec0dae98514ad1f137e3f4489860c49e993e6ccb948183d8105aa39dca3989/original.png
+    sha256: 35ec0dae98514ad1f137e3f4489860c49e993e6ccb948183d8105aa39dca3989
+    mime: image/png
+    bytes: 1998127
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15820-1767372154.png
+tags:
+  - _futurehistory
+  - _import

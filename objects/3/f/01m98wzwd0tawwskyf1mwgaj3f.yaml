@@ -1,0 +1,20 @@
+id: 01m98wzwd0tawwskyf1mwgaj3f
+type: object:image
+title: Alte Poststelle
+date: "1912"
+caption: Alte Poststelle, 1912
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Mehrbildkarte/38335
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14696-1735490797.jpeg
+    path: files/09/e1/09e11de63267cf8920fa1d5ca8080ff69e54ffe004c090dd288e86ac22a73f32/original.jpg
+    sha256: 09e11de63267cf8920fa1d5ca8080ff69e54ffe004c090dd288e86ac22a73f32
+    mime: image/jpeg
+    bytes: 206185
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14696-1735490797.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98x0ywsg7dzwymqg8pk6xh3
+type: object:image
+title: Bockwindmühle
+date: "1928"
+caption: Bockwindmühle, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Bockwindm%C3%BChle/52037
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14780-1736265979.jpeg
+    path: files/87/e6/87e633174e6957b24a95db9abd3745656ef66332a9f88f015d8fb66f9c943e3e/original.jpg
+    sha256: 87e633174e6957b24a95db9abd3745656ef66332a9f88f015d8fb66f9c943e3e
+    mime: image/jpeg
+    bytes: 358986
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14780-1736265979.jpeg
+tags:
+  - _futurehistory
+  - _import

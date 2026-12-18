@@ -1,0 +1,16 @@
+id: 01m98x3by6s6cpacmvdvegasfk
+type: object:audio
+title: Anti-Atom-Protest (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16296-1782391193.mp3
+    path: files/19/52/1952d74338ed04784eef40a3d97469324bbef905486b7b66b3bddf703c3eded5/original.mp3
+    sha256: 1952d74338ed04784eef40a3d97469324bbef905486b7b66b3bddf703c3eded5
+    mime: audio/mpeg
+    bytes: 2897371
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16296-1782391193.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wy54mmdsa4f4mm4rfd04w
+type: object:audio
+title: Hafen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16206-1782300324.mp3
+    path: files/33/4b/334bdac1ec610c69511d1bf7ad8506d80297403643849da2ce02e89a7701df5b/original.mp3
+    sha256: 334bdac1ec610c69511d1bf7ad8506d80297403643849da2ce02e89a7701df5b
+    mime: audio/mpeg
+    bytes: 1679011
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16206-1782300324.mp3
+tags:
+  - _futurehistory
+  - _import

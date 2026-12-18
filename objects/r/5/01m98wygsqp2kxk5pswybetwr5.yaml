@@ -1,0 +1,20 @@
+id: 01m98wygsqp2kxk5pswybetwr5
+type: object:image
+title: Dorfkirche Kapern
+date: "1906"
+caption: Dorfkirche Kapern, 1906
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Capern/38316
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14561-1735031325.jpeg
+    path: files/fd/d1/fdd1a5549dc7cd3f59c346afb2ac9b8d2e3ab8732361aa3dce08a33f755e1791/original.jpg
+    sha256: fdd1a5549dc7cd3f59c346afb2ac9b8d2e3ab8732361aa3dce08a33f755e1791
+    mime: image/jpeg
+    bytes: 79032
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14561-1735031325.jpeg
+tags:
+  - _futurehistory
+  - _import

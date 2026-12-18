@@ -1,0 +1,20 @@
+id: 01m98x28r9kx3pk3mmp5bh22y6
+type: object:image
+title: Drehfunkfeuer
+date: "1985"
+caption: Drehfunkfeuer, 1985
+credit: © Elbe-Jeetzel-Zeitung (Alle Rechte vorbehalten)
+original:
+  uri: https://www.ejz.de/lokales/schnackenburg-kein-ufo-kornfeld-id243385.html
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15580-1763038472.jpg
+    path: files/c2/4f/c24f99d58b1fa289d3103e49660160aad10bd5f798cf3f388d50334aa5cf040b/original.jpg
+    sha256: c24f99d58b1fa289d3103e49660160aad10bd5f798cf3f388d50334aa5cf040b
+    mime: image/jpeg
+    bytes: 108576
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15580-1763038472.jpg
+tags:
+  - _futurehistory
+  - _import

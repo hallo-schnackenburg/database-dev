@@ -1,0 +1,16 @@
+id: 01m98x1s60vq3nwrwnma2w95n9
+type: object:audio
+title: Speichergebäude Dornblüth (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16266-1782382750.mp3
+    path: files/62/9f/629fa86d9031dfe8e222c794395da0308ad33a3848ba3e216123e0d85b15566c/original.mp3
+    sha256: 629fa86d9031dfe8e222c794395da0308ad33a3848ba3e216123e0d85b15566c
+    mime: audio/mpeg
+    bytes: 360283
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16266-1782382750.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wz9c7fqag43jktnq0ts3a
+type: object:audio
+title: Königsbrücke (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16225-1782307254.mp3
+    path: files/97/65/976545692f83dec6306affd518f8093d121e658a057dd8cb9c16bf8e9450560f/original.mp3
+    sha256: 976545692f83dec6306affd518f8093d121e658a057dd8cb9c16bf8e9450560f
+    mime: audio/mpeg
+    bytes: 1615963
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16225-1782307254.mp3
+tags:
+  - _futurehistory
+  - _import

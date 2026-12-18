@@ -1,0 +1,20 @@
+id: 01m98wx5httmhwdfk6gxpsv83w
+type: object:image
+title: Grabenstraße
+date: "1928"
+caption: Grabenstraße, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Grabenstra%C3%9Fe/52046
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14465-1734085112.jpg
+    path: files/70/64/70645857f2ef9267b78a71f6d7a724fd56fb1a43c9b8ac05bc7672aadc38390c/original.jpg
+    sha256: 70645857f2ef9267b78a71f6d7a724fd56fb1a43c9b8ac05bc7672aadc38390c
+    mime: image/jpeg
+    bytes: 389143
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14465-1734085112.jpg
+tags:
+  - _futurehistory
+  - _import

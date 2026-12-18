@@ -1,0 +1,10 @@
+id: 01m98wx2hsvgcbenn1c52vdpzr
+type: place:building:inn
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Gastwirtschaft Zur Krone
+location:
+  lat: 53.036509
+  lon: 11.566906
+tags:
+  - _futurehistory
+  - _import

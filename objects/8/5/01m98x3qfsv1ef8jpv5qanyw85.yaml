@@ -1,0 +1,16 @@
+id: 01m98x3qfsv1ef8jpv5qanyw85
+type: object:audio
+title: Schifferbrüderschaft (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16306-1782393293.mp3
+    path: files/0d/2c/0d2c713ca42507f0fcf7dc62bc370864de58c73c050dd9799f252cb0eceab372/original.mp3
+    sha256: 0d2c713ca42507f0fcf7dc62bc370864de58c73c050dd9799f252cb0eceab372
+    mime: audio/mpeg
+    bytes: 1879771
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16306-1782393293.mp3
+tags:
+  - _futurehistory
+  - _import

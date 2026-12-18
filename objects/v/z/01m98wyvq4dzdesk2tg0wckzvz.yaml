@@ -1,0 +1,18 @@
+id: 01m98wyvq4dzdesk2tg0wckzvz
+type: object:image
+title: Gemüseladen Röber
+date: "2024"
+caption: Gemüseladen Röber, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14594-1735201324.jpg
+    path: files/e8/6b/e86b36beedc3c320a58ecf3e1e69b1598f7a072bf06049d9aa5aeec3c8560b40/original.jpg
+    sha256: e86b36beedc3c320a58ecf3e1e69b1598f7a072bf06049d9aa5aeec3c8560b40
+    mime: image/jpeg
+    bytes: 4064320
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14594-1735201324.jpg
+tags:
+  - _futurehistory
+  - _import

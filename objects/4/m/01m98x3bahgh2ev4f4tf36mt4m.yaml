@@ -1,0 +1,20 @@
+id: 01m98x3bahgh2ev4f4tf36mt4m
+type: object:image
+title: Anti-Atom-Protest
+date: "1982"
+caption: Anti-Atom-Protest, 1982
+credit: "© Gorleben-Archiv, Foto: Günter Zint (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.gorleben-archiv.de/chronik/1982-2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15763-1766469791.jpg
+    path: files/ee/0d/ee0dfa133365afad4addf936377eabe02b6d6d4ace8f1ddbaf8f4cdb03245ca1/original.jpg
+    sha256: ee0dfa133365afad4addf936377eabe02b6d6d4ace8f1ddbaf8f4cdb03245ca1
+    mime: image/jpeg
+    bytes: 947639
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15763-1766469791.jpg
+tags:
+  - _futurehistory
+  - _import

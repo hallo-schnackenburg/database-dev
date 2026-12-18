@@ -1,0 +1,16 @@
+id: 01m98wyd0v3wtsng48g9asm0vh
+type: object:audio
+title: Handelshaus Dornblüth (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16209-1782301426.mp3
+    path: files/97/04/9704f7e649b8f6dd7d65c31089c1206f709f2b6932cc8639e24008a687cc0658/original.mp3
+    sha256: 9704f7e649b8f6dd7d65c31089c1206f709f2b6932cc8639e24008a687cc0658
+    mime: audio/mpeg
+    bytes: 1586131
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16209-1782301426.mp3
+tags:
+  - _futurehistory
+  - _import

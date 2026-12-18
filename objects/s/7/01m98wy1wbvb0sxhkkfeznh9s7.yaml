@@ -1,0 +1,16 @@
+id: 01m98wy1wbvb0sxhkkfeznh9s7
+type: object:audio
+title: Alte Schule (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16204-1782297001.mp3
+    path: files/a7/af/a7af96fb3ef2288f85351a516d8c54bfbd800370aa592ea505a72e1f8c622de1/original.mp3
+    sha256: a7af96fb3ef2288f85351a516d8c54bfbd800370aa592ea505a72e1f8c622de1
+    mime: audio/mpeg
+    bytes: 1358587
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16204-1782297001.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98wyz32tbs91xg26htf1yb5
+type: object:image
+title: Gastwirtschaft Schrader
+date: "1960"
+caption: Gastwirtschaft Schrader, 1960
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14606-1735217605.jpg
+    path: files/70/29/7029a7fc38edc0a8e29de8a257b96c45005b8c03b53a1c7724b077f6bfab5ae7/original.jpg
+    sha256: 7029a7fc38edc0a8e29de8a257b96c45005b8c03b53a1c7724b077f6bfab5ae7
+    mime: image/jpeg
+    bytes: 87618
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14606-1735217605.jpg
+tags:
+  - _futurehistory
+  - _import

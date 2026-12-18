@@ -1,0 +1,16 @@
+id: 01m98wx6eq1ezrgcb7jayxskcs
+type: object:audio
+title: Grabenstraße (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16192-1782291603.mp3
+    path: files/cc/39/cc39c765cfc688b3f6e5ed2aa287d31bdd480cff0d148c388dd8eb24b857255f/original.mp3
+    sha256: cc39c765cfc688b3f6e5ed2aa287d31bdd480cff0d148c388dd8eb24b857255f
+    mime: audio/mpeg
+    bytes: 1648939
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16192-1782291603.mp3
+tags:
+  - _futurehistory
+  - _import

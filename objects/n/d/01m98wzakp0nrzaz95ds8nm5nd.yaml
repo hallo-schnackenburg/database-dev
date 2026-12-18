@@ -1,0 +1,16 @@
+id: 01m98wzakp0nrzaz95ds8nm5nd
+type: object:audio
+title: Bauernhaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16226-1782307468.mp3
+    path: files/fb/f2/fbf2a7c2a1016a0383ffed12b787df3cbcc05163e764df13419c711fec00189e/original.mp3
+    sha256: fbf2a7c2a1016a0383ffed12b787df3cbcc05163e764df13419c711fec00189e
+    mime: audio/mpeg
+    bytes: 424411
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16226-1782307468.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x2bmak34cdxr0na8hh457
+type: object:image
+title: Die Eiche bei Gummern
+date: "1997"
+caption: Die Eiche bei Gummern, 1997
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15621-1764521981.jpg
+    path: files/d0/70/d0704f23320521ffc1fb9cb8aaa00a6445b9a1067ceec921ade90eddd2df0cca/original.jpg
+    sha256: d0704f23320521ffc1fb9cb8aaa00a6445b9a1067ceec921ade90eddd2df0cca
+    mime: image/jpeg
+    bytes: 97807
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15621-1764521981.jpg
+tags:
+  - _futurehistory
+  - _import

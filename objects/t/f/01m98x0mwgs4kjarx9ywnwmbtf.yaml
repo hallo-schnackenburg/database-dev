@@ -1,0 +1,16 @@
+id: 01m98x0mwgs4kjarx9ywnwmbtf
+type: object:audio
+title: Ehemalige Volksschule (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16322-1782889025.mp3
+    path: files/60/f8/60f8137429775301acf0408ea1843f2c23df9623cf78991233fce988ea172f83/original.mp3
+    sha256: 60f8137429775301acf0408ea1843f2c23df9623cf78991233fce988ea172f83
+    mime: audio/mpeg
+    bytes: 561883
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16322-1782889025.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,51 @@
+id: 01m98x2acbff0vwwfdyrys4n0s
+type: content
+title: Drehfunkfeuer
+parent: 01m98wx2hmaks3asycfyb9azf6
+authors:
+  - 01m98wx2hqwcc7ak0yehk1v59f
+about:
+  - 01m98wx2hxy4f0rjnv0z3vdwqe
+objects:
+  - 01m98x28r9kx3pk3mmp5bh22y6
+  - 01m98x28yksskf7s6v5x3xq6hz
+published_at: 2025-11-13T00:00:00+01:00
+text:
+  body: |-
+    ![](object:01m98x28r9kx3pk3mmp5bh22y6)
+
+    **Orientierung in der Luft – das Drehfunkfeuer in Schnackenburg**
+
+    Wer zwischen Schnackenburg, Kapern und Holtorf unterwegs ist, kann diese auf den ersten Blick merkwürdig anmutende Anlage auf einem umzäunten Feld entdecken: mehrere Antennen, kreisförmig angeordnet, auf einer Metallfläche montiert. Was aussieht wie eine futuristische Installation, ist tatsächlich ein unscheinbarer, aber wichtiger Bestandteil der zivilen Luftfahrtnavigation – das Drehfunkfeuer mit der Kennung DVOR/DME BKD.
+
+    **Ein „Leuchtturm“ für Flugzeuge**
+
+    Das Drehfunkfeuer sendet UKW-Funksignale aus, die von Flugzeugen empfangen werden. Diese Signale helfen den Piloten, ihre genaue Position zu bestimmen und sicher Kurs zu halten – ganz ähnlich, wie sich Schiffe früher an Leuchttürmen orientierten.
+
+    Das System funktioniert so: Das Funkfeuer sendet gleichzeitig ein Referenzsignal und ein rotierendes Richtungssignal. Aus dem Zeitunterschied zwischen beiden berechnet das Flugzeug, aus welcher Richtung es das Signal empfängt. So kann der Pilot feststellen, ob er sich z. B. genau nördlich oder südöstlich der Station befindet.
+
+    **Was bedeutet DVOR/DME?**
+
+    Das Drehfunkfeuer in Schnackenburg ist ein sogenanntes DVOR/DME:
+
+    -   DVOR steht für *Doppler Very High Frequency Omnidirectional Range* und ist ein Funkortungsverfahren. Diese modernere Variante des klassischen VOR nutzt den sogenannten Doppler-Effekt, was sie präziser macht und mögliche Richtungsfehler weitestgehend reduziert.
+    -   DME bedeutet *Distance Measuring Equipment* – also ein Entfernungsmesssystem. Es zeigt dem Piloten an, wie weit das Flugzeug in schräger Linie von der Bodenstation entfernt ist.
+
+    Kombiniert liefern beide Systeme also Richtung und Entfernung – die Grundlage für eine genaue Positionsbestimmung, auch ohne GPS.
+
+    **Technische Daten und Standort**
+
+    Die Station trägt das internationale Rufzeichen BKD und sendet auf der Frequenz 117,70 MHz. Das Gelände ist etwa 40 × 40 Meter groß, und der Antennenkranz mit rund 13,5 Metern Durchmesser ist auf einer metallischen Fläche installiert. Diese Konstruktion sorgt dafür, dass das Signal stabil und präzise ausgestrahlt wird.
+
+    **Warum solche Anlagen noch wichtig sind**
+
+    Obwohl heute viele Flugzeuge mit Satellitennavigation (GPS) fliegen, bleibt das Netz aus VOR- und DVOR-Stationen weiterhin wichtig. Es dient als Backup-System, falls die Satellitennavigation einmal ausfallen sollte.
+
+    Das Drehfunkfeuer in Schnackenburg trägt somit seit den 1980er Jahren zur Sicherheit des Luftverkehrs bei. In Deutschland gibt es noch ein Grundnetz aus rund 50 Stationen.
+
+    © 2026 Stephan Prieß
+  teaser: Flugnavigation aus Schnackenburg
+tags:
+  - _futurehistory
+  - _import
+  - _fh-5341

@@ -1,0 +1,10 @@
+id: 01m98wx2hvtswr97j909rtr23p
+type: place:building:other_building
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Kleiderfabrik
+location:
+  lat: 53.035541
+  lon: 11.561641
+tags:
+  - _futurehistory
+  - _import

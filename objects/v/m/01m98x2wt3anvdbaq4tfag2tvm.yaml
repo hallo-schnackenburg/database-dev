@@ -1,0 +1,16 @@
+id: 01m98x2wt3anvdbaq4tfag2tvm
+type: object:audio
+title: Fahnenmast am Elbdeich (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16294-1782390909.mp3
+    path: files/d7/8c/d78c66c37df1306fda11a8d006b35fec83a40b5e6c369030b2968c5c98d8343b/original.mp3
+    sha256: d78c66c37df1306fda11a8d006b35fec83a40b5e6c369030b2968c5c98d8343b
+    mime: audio/mpeg
+    bytes: 825691
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16294-1782390909.mp3
+tags:
+  - _futurehistory
+  - _import

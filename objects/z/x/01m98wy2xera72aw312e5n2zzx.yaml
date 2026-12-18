@@ -1,0 +1,18 @@
+id: 01m98wy2xera72aw312e5n2zzx
+type: object:image
+title: Niedernstraße
+date: "2024"
+caption: Niedernstraße, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14538-1734703214.jpg
+    path: files/dd/39/dd3937ab1ea9c28dba87b23fa407ab7378352e102b7b09d2508edc138ab09d82/original.jpg
+    sha256: dd3937ab1ea9c28dba87b23fa407ab7378352e102b7b09d2508edc138ab09d82
+    mime: image/jpeg
+    bytes: 199372
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14538-1734703214.jpg
+tags:
+  - _futurehistory
+  - _import

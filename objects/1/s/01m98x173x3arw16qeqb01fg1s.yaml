@@ -1,0 +1,20 @@
+id: 01m98x173x3arw16qeqb01fg1s
+type: object:image
+title: Schnackenburg
+date: "2024"
+caption: Schnackenburg, 2024
+credit: © © GeoBasis-DE/LGLN 2024 (Alle Rechte vorbehalten)
+original:
+  uri: https://ni-lgln-opengeodata.hub.arcgis.com/apps/lgln-opengeodata::digitales-orthophoto-dop/explore
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15050-1742711260.jpg
+    path: files/97/21/972141f81056026832436acdd4f58ad48055431073d3c1fbe0e6a4ef41d50478/original.jpg
+    sha256: 972141f81056026832436acdd4f58ad48055431073d3c1fbe0e6a4ef41d50478
+    mime: image/jpeg
+    bytes: 1517362
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15050-1742711260.jpg
+tags:
+  - _futurehistory
+  - _import

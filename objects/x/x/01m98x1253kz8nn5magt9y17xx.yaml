@@ -1,0 +1,16 @@
+id: 01m98x1253kz8nn5magt9y17xx
+type: object:audio
+title: Gummern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16254-1782379376.mp3
+    path: files/30/ee/30ee6152a622a5fe78c9d5174c56a1a81fed46e1602ff68595ec80d05363de51/original.mp3
+    sha256: 30ee6152a622a5fe78c9d5174c56a1a81fed46e1602ff68595ec80d05363de51
+    mime: audio/mpeg
+    bytes: 2717875
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16254-1782379376.mp3
+tags:
+  - _futurehistory
+  - _import

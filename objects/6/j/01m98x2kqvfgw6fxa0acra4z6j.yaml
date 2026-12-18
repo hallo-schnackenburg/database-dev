@@ -1,0 +1,18 @@
+id: 01m98x2kqvfgw6fxa0acra4z6j
+type: object:image
+title: Das Amt Schnackenburg
+date: "1840"
+caption: Das Amt Schnackenburg, 1840
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15704-1765822723.jpg
+    path: files/6e/78/6e78d0dfe9d78142d1334aaa65fad7c4263732beccac900dd3016ee9248e6024/original.jpg
+    sha256: 6e78d0dfe9d78142d1334aaa65fad7c4263732beccac900dd3016ee9248e6024
+    mime: image/jpeg
+    bytes: 485574
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15704-1765822723.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98x2qrej8kyakz8amjrer14
+type: object:image
+title: Das Querdielenhaus
+date: "1842"
+caption: Das Querdielenhaus, 1842
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Querdielenhaus/15336
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15727-1765990543.jpeg
+    path: files/57/03/5703d8b48807416ef442474fa498122436ada3c46b9d35d63f1bfba0de62e315/original.jpg
+    sha256: 5703d8b48807416ef442474fa498122436ada3c46b9d35d63f1bfba0de62e315
+    mime: image/jpeg
+    bytes: 313010
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15727-1765990543.jpeg
+tags:
+  - _futurehistory
+  - _import

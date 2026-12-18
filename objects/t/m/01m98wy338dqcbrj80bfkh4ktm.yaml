@@ -1,0 +1,16 @@
+id: 01m98wy338dqcbrj80bfkh4ktm
+type: object:audio
+title: Niedernstraße (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16205-1782299954.mp3
+    path: files/43/33/433349a16bddec9fa4a171df7537d53276fa75de480421ec667844e23caa4711/original.mp3
+    sha256: 433349a16bddec9fa4a171df7537d53276fa75de480421ec667844e23caa4711
+    mime: audio/mpeg
+    bytes: 602947
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16205-1782299954.mp3
+tags:
+  - _futurehistory
+  - _import

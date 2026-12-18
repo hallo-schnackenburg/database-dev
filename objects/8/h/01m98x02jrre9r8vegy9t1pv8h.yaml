@@ -1,0 +1,16 @@
+id: 01m98x02jrre9r8vegy9t1pv8h
+type: object:audio
+title: Grenzsicherungsanlagen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16232-1782311842.mp3
+    path: files/4c/4a/4c4af824ae85bcc8d3aed75640c3a1e48c29de737e40091d59bbc86777039e08/original.mp3
+    sha256: 4c4af824ae85bcc8d3aed75640c3a1e48c29de737e40091d59bbc86777039e08
+    mime: audio/mpeg
+    bytes: 527994
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16232-1782311842.mp3
+tags:
+  - _futurehistory
+  - _import

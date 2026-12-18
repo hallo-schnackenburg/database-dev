@@ -1,0 +1,16 @@
+id: 01m98x534ntcq28rqjy5v7fyyy
+type: object:audio
+title: ZEIT-Artikel (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16318-1782758368.mp3
+    path: files/df/71/df716c9170748ca622240a2afa62a00b73ba8d7809fd3f5576f005318c2edec9/original.mp3
+    sha256: df716c9170748ca622240a2afa62a00b73ba8d7809fd3f5576f005318c2edec9
+    mime: audio/mpeg
+    bytes: 2665051
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16318-1782758368.mp3
+tags:
+  - _futurehistory
+  - _import

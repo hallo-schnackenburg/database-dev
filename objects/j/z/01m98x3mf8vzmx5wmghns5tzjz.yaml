@@ -1,0 +1,16 @@
+id: 01m98x3mf8vzmx5wmghns5tzjz
+type: object:audio
+title: Lütkenwisch (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16302-1782392725.mp3
+    path: files/1b/ab/1babc297e7c60d03cc9f886a27bf6f445ada54a5d8dc67fe00415c4b9aea1a12/original.mp3
+    sha256: 1babc297e7c60d03cc9f886a27bf6f445ada54a5d8dc67fe00415c4b9aea1a12
+    mime: audio/mpeg
+    bytes: 3412315
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16302-1782392725.mp3
+tags:
+  - _futurehistory
+  - _import

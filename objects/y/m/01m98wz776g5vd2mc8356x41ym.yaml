@@ -1,0 +1,20 @@
+id: 01m98wz776g5vd2mc8356x41ym
+type: object:image
+title: Königsbrücke
+date: "1989"
+caption: Königsbrücke, 1989
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Die%20K%C3%B6nigsbr%C3%BCcke%20an%20der%20Grenze%20zwischen%20Kapern%20und%20B%C3%B6menzien/50644
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14647-1735310881.jpeg
+    path: files/e1/cf/e1cf748027a884f46d42ee1afe9ca30e02cec80df43b66595256cbbb7a585932/original.jpg
+    sha256: e1cf748027a884f46d42ee1afe9ca30e02cec80df43b66595256cbbb7a585932
+    mime: image/jpeg
+    bytes: 641258
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14647-1735310881.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x09nrdrv37yjmp38fc3fe
+type: object:image
+title: Milchgeschäft Behrns
+date: "2024"
+caption: Milchgeschäft Behrns, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14717-1735640536.jpg
+    path: files/bb/57/bb5728e576cedc35adb14f182c5dc89a710a67a6e1eaf24c9288a41e7aab6202/original.jpg
+    sha256: bb5728e576cedc35adb14f182c5dc89a710a67a6e1eaf24c9288a41e7aab6202
+    mime: image/jpeg
+    bytes: 3853786
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14717-1735640536.jpg
+tags:
+  - _futurehistory
+  - _import

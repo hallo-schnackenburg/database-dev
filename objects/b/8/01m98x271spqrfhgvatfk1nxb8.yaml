@@ -1,0 +1,16 @@
+id: 01m98x271spqrfhgvatfk1nxb8
+type: object:audio
+title: Bundespräsident (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16271-1782384055.mp3
+    path: files/97/1c/971c0b085005f94780086c76e0fa7ea1bf0cb3576b00fbfc55871a09b0754789/original.mp3
+    sha256: 971c0b085005f94780086c76e0fa7ea1bf0cb3576b00fbfc55871a09b0754789
+    mime: audio/mpeg
+    bytes: 3112795
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16271-1782384055.mp3
+tags:
+  - _futurehistory
+  - _import

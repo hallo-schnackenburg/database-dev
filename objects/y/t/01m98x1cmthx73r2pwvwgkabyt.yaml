@@ -1,0 +1,20 @@
+id: 01m98x1cmthx73r2pwvwgkabyt
+type: object:image
+title: Burg Schnackenburg
+date: "1754"
+caption: Burg Schnackenburg, 1754
+credit: © Archivinformationssystem Niedersachsen und Bremen (Alle Rechte vorbehalten)
+original:
+  uri: https://www.arcinsys.niedersachsen.de/arcinsys/digitalisatViewer.action?detailid=v4543002&selectId=12754158
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15266-1756802727.jpg
+    path: files/7b/0d/7b0d2db3c37d843d90090e105fa641a919ee4815e6890e2d9c65d517fae909df/original.jpg
+    sha256: 7b0d2db3c37d843d90090e105fa641a919ee4815e6890e2d9c65d517fae909df
+    mime: image/jpeg
+    bytes: 503965
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15266-1756802727.jpg
+tags:
+  - _futurehistory
+  - _import

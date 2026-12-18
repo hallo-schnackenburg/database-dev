@@ -1,0 +1,20 @@
+id: 01m98x099r0etk5b9wmvsmht97
+type: object:image
+title: Milchgeschäft Behrns
+date: "1979"
+caption: Milchgeschäft Behrns, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe%20Nr.%2038/46104
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14715-1735640536.jpeg
+    path: files/6f/df/6fdf523a86234d7f0edeb3780215b4a2a4f1c3ee5d0bb84f5bce14975032d68d/original.jpg
+    sha256: 6fdf523a86234d7f0edeb3780215b4a2a4f1c3ee5d0bb84f5bce14975032d68d
+    mime: image/jpeg
+    bytes: 550022
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14715-1735640536.jpeg
+tags:
+  - _futurehistory
+  - _import

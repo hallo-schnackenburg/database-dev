@@ -1,0 +1,18 @@
+id: 01m98x1r1a2nww7pk8t540my6z
+type: object:image
+title: Speichergebäude Dornblüth
+date: "1960"
+caption: Speichergebäude Dornblüth, 1960
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15326-1759686954.jpg
+    path: files/67/66/6766be5a5f1b5664885ca1196674a1f5c378821153400f483b06646ee10dab5d/original.jpg
+    sha256: 6766be5a5f1b5664885ca1196674a1f5c378821153400f483b06646ee10dab5d
+    mime: image/jpeg
+    bytes: 1282774
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15326-1759686954.jpg
+tags:
+  - _futurehistory
+  - _import

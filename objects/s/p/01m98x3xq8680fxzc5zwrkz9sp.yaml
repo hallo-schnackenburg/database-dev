@@ -1,0 +1,20 @@
+id: 01m98x3xq8680fxzc5zwrkz9sp
+type: object:image
+title: Wolfgang Zill
+date: "1969"
+caption: Wolfgang Zill, 1969
+credit: © Bundesarchiv Stasi-Unterlagen (BStU) (Alle Rechte vorbehalten)
+original:
+  uri: https://todesopfer.eiserner-vorhang.de/article/166-wolfgang-zill/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15802-1766839863.jpg
+    path: files/b6/e4/b6e4f989894e0398fb6e545f4f2e6fe8d75a2b5da0d1df10dbc02e6643b45f22/original.jpg
+    sha256: b6e4f989894e0398fb6e545f4f2e6fe8d75a2b5da0d1df10dbc02e6643b45f22
+    mime: image/jpeg
+    bytes: 736395
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15802-1766839863.jpg
+tags:
+  - _futurehistory
+  - _import

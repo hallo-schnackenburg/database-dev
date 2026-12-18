@@ -1,0 +1,18 @@
+id: 01m98wyn5k89bexyd74t9vcmgz
+type: object:image
+title: Kaufhaus Beyer
+date: "2024"
+caption: Kaufhaus Beyer, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14572-1735051649.jpg
+    path: files/5e/60/5e60e1406d20af7cbb1d100407a8fd1b7ee3916b02f962f87ebf6f8534b646e0/original.jpg
+    sha256: 5e60e1406d20af7cbb1d100407a8fd1b7ee3916b02f962f87ebf6f8534b646e0
+    mime: image/jpeg
+    bytes: 2128682
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14572-1735051649.jpg
+tags:
+  - _futurehistory
+  - _import

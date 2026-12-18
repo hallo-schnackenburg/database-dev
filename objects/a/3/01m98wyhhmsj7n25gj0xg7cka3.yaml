@@ -1,0 +1,16 @@
+id: 01m98wyhhmsj7n25gj0xg7cka3
+type: object:audio
+title: Dorfkirche Kapern (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16211-1782302452.mp3
+    path: files/6d/41/6d41872514f5de9c5ea089872914272452a1c8f0a3fef8d14e9bf7e351285105/original.mp3
+    sha256: 6d41872514f5de9c5ea089872914272452a1c8f0a3fef8d14e9bf7e351285105
+    mime: audio/mpeg
+    bytes: 1509210
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16211-1782302452.mp3
+tags:
+  - _futurehistory
+  - _import

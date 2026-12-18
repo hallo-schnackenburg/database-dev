@@ -1,0 +1,20 @@
+id: 01m98x3zxfskt02sea9ftw1k37
+type: object:image
+title: Hans-Peter Mielau
+date: "1962"
+caption: Hans-Peter Mielau, 1962
+credit: © Bundesarchiv Stasi-Unterlagen (BStU) (Alle Rechte vorbehalten)
+original:
+  uri: https://todesopfer.eiserner-vorhang.de/article/99-hans-peter-mielau/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15806-1766851722.jpg
+    path: files/8d/73/8d7329e0acc4913f76e2a1e4ef0fb7feb5f6302212d04eb55871ab8fe976b14c/original.jpg
+    sha256: 8d7329e0acc4913f76e2a1e4ef0fb7feb5f6302212d04eb55871ab8fe976b14c
+    mime: image/jpeg
+    bytes: 1192561
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15806-1766851722.jpg
+tags:
+  - _futurehistory
+  - _import

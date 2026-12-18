@@ -1,0 +1,16 @@
+id: 01m98wyf7ewxsbpzjdxaqsjzs4
+type: object:audio
+title: Elbfähre (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16210-1782301685.mp3
+    path: files/9b/42/9b4240a9e2673853a19db0e564cc0a9baab3b2ed126ceaaf88b4ccd5394175c2/original.mp3
+    sha256: 9b4240a9e2673853a19db0e564cc0a9baab3b2ed126ceaaf88b4ccd5394175c2
+    mime: audio/mpeg
+    bytes: 1752139
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16210-1782301685.mp3
+tags:
+  - _futurehistory
+  - _import

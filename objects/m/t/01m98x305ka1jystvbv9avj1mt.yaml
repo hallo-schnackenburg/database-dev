@@ -1,0 +1,18 @@
+id: 01m98x305ka1jystvbv9avj1mt
+type: object:image
+title: Alandstraße auf dem Deich
+date: "2025"
+caption: Alandstraße auf dem Deich, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15737-1766322964.jpg
+    path: files/98/bb/98bb29180d0b416e5465fa26086386f724f1d56e4e387c66adb3a03e6e0e4fd3/original.jpg
+    sha256: 98bb29180d0b416e5465fa26086386f724f1d56e4e387c66adb3a03e6e0e4fd3
+    mime: image/jpeg
+    bytes: 312857
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15737-1766322964.jpg
+tags:
+  - _futurehistory
+  - _import

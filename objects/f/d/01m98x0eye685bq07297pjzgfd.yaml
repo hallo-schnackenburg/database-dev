@@ -1,0 +1,20 @@
+id: 01m98x0eye685bq07297pjzgfd
+type: object:image
+title: Ziegelei
+date: "1931"
+caption: Ziegelei, 1931
+credit: © Deutsche Digitale Bibliothek (Alle Rechte vorbehalten)
+original:
+  uri: https://www.deutsche-digitale-bibliothek.de/item/SDPN6WYC34RFMPPM2NZXF6UIB6EKDU35
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15791-1766744884.jpg
+    path: files/8f/00/8f00953316d5fcb173a623acc0c0458d3867dd0798439a361505bbc57658b7cf/original.jpg
+    sha256: 8f00953316d5fcb173a623acc0c0458d3867dd0798439a361505bbc57658b7cf
+    mime: image/jpeg
+    bytes: 220347
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15791-1766744884.jpg
+tags:
+  - _futurehistory
+  - _import

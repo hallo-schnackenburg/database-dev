@@ -1,0 +1,16 @@
+id: 01m98x2fgjjaahnedz2jtx895p
+type: object:audio
+title: "[ˈʃnaːkənˌbʊʁk] (Audioguide)"
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16291-1782390489.mp3
+    path: files/4f/c8/4fc8731824795e64be6017bbe5d6e8eb4477a8d224bdf90ec087e799395c024d/original.mp3
+    sha256: 4fc8731824795e64be6017bbe5d6e8eb4477a8d224bdf90ec087e799395c024d
+    mime: audio/mpeg
+    bytes: 1631707
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16291-1782390489.mp3
+tags:
+  - _futurehistory
+  - _import

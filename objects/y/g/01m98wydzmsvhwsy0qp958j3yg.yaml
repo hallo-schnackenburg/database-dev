@@ -1,0 +1,20 @@
+id: 01m98wydzmsvhwsy0qp958j3yg
+type: object:image
+title: Elbfähre
+date: "1928"
+caption: Elbfähre, 1928
+credit: "© Wendland-Archiv, Foto: Philipp Linkersdörfer (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/F%C3%A4hrboot/52065
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14555-1734967861.jpeg
+    path: files/93/cd/93cd023591b557a78d1b73c1da477558d19b8e48416c3ba446bee8ab76bf5fe1/original.jpg
+    sha256: 93cd023591b557a78d1b73c1da477558d19b8e48416c3ba446bee8ab76bf5fe1
+    mime: image/jpeg
+    bytes: 436414
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14555-1734967861.jpeg
+tags:
+  - _futurehistory
+  - _import

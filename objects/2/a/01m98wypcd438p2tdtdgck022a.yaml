@@ -1,0 +1,16 @@
+id: 01m98wypcd438p2tdtdgck022a
+type: object:audio
+title: Kaufhaus Beyer (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16213-1782303115.mp3
+    path: files/fa/77/fa778d8a0edcd20973a252dd9c5ec1bf06f73b5d051eab1461520e00d65c90cb/original.mp3
+    sha256: fa778d8a0edcd20973a252dd9c5ec1bf06f73b5d051eab1461520e00d65c90cb
+    mime: audio/mpeg
+    bytes: 596442
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16213-1782303115.mp3
+tags:
+  - _futurehistory
+  - _import

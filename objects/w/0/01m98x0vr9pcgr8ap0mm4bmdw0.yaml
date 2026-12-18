@@ -1,0 +1,16 @@
+id: 01m98x0vr9pcgr8ap0mm4bmdw0
+type: object:audio
+title: Grenzanlage (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16258-1782380381.mp3
+    path: files/60/b6/60b69150458507ba571232a3c531fbdd7533ec134b9787352c655cbf312e3de2/original.mp3
+    sha256: 60b69150458507ba571232a3c531fbdd7533ec134b9787352c655cbf312e3de2
+    mime: audio/mpeg
+    bytes: 1220779
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16258-1782380381.mp3
+tags:
+  - _futurehistory
+  - _import

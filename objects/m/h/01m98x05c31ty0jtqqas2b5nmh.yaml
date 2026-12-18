@@ -1,0 +1,20 @@
+id: 01m98x05c31ty0jtqqas2b5nmh
+type: object:image
+title: 300-jährige Baugeschichte
+date: "2020"
+caption: 300-jährige Baugeschichte, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30878398/2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14710-1735624976.jpg
+    path: files/1d/6e/1d6ee759cde9c94c6b01ef68bb52f8a202735302af9c03ad86d20f484e24a6a1/original.jpg
+    sha256: 1d6ee759cde9c94c6b01ef68bb52f8a202735302af9c03ad86d20f484e24a6a1
+    mime: image/jpeg
+    bytes: 1039362
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14710-1735624976.jpg
+tags:
+  - _futurehistory
+  - _import

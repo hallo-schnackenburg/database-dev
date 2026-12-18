@@ -1,0 +1,18 @@
+id: 01m98x1ynbnf32a4nde9f7484j
+type: object:image
+title: Ehemaliges Vogts-Haus
+date: "2025"
+caption: Ehemaliges Vogts-Haus, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15410-1761058437.jpg
+    path: files/e0/56/e0560a881fd38c3b142bb632ffa2e4ab5f46d28c89952ab6b5b842ef07efb701/original.jpg
+    sha256: e0560a881fd38c3b142bb632ffa2e4ab5f46d28c89952ab6b5b842ef07efb701
+    mime: image/jpeg
+    bytes: 940524
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15410-1761058437.jpg
+tags:
+  - _futurehistory
+  - _import

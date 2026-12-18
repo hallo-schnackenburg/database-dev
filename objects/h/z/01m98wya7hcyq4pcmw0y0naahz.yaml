@@ -1,0 +1,16 @@
+id: 01m98wya7hcyq4pcmw0y0naahz
+type: object:audio
+title: Gastwirtschaft Zur Krone (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16208-1782300898.mp3
+    path: files/2c/c0/2cc013f85eebb9386028f2079d6c285045e3a1be28210abb1a4909c6b8f21cb4/original.mp3
+    sha256: 2cc013f85eebb9386028f2079d6c285045e3a1be28210abb1a4909c6b8f21cb4
+    mime: audio/mpeg
+    bytes: 225667
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16208-1782300898.mp3
+tags:
+  - _futurehistory
+  - _import

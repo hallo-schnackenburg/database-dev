@@ -1,0 +1,18 @@
+id: 01m98wzv61ybb7qd5vxs9hdx7k
+type: object:image
+title: Bäckerei Oberin
+date: "2024"
+caption: Bäckerei Oberin, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14693-1735489891.jpg
+    path: files/c0/72/c072b564a93bc2636d985ba3e68a21607cfee0663015e64735d4d80dae0e6464/original.jpg
+    sha256: c072b564a93bc2636d985ba3e68a21607cfee0663015e64735d4d80dae0e6464
+    mime: image/jpeg
+    bytes: 1433697
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14693-1735489891.jpg
+tags:
+  - _futurehistory
+  - _import

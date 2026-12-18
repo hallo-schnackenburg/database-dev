@@ -1,0 +1,20 @@
+id: 01m98x15297b8qqvsgthm5d7a6
+type: object:image
+title: Stresow
+date: "1754"
+caption: Stresow, 1754
+credit: © Archivinformationssystem Niedersachsen und Bremen (CC BY-NC-SA)
+original:
+  uri: https://www.arcinsys.niedersachsen.de/arcinsys/digitalisatViewer.action?detailid=v4543002&selectId=12754158
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15047-1742710762.jpg
+    path: files/8e/f3/8ef3fbd8b5ba20953a00996b8db7cd4905507b4ca110d7e254d7678aed3fb84b/original.jpg
+    sha256: 8ef3fbd8b5ba20953a00996b8db7cd4905507b4ca110d7e254d7678aed3fb84b
+    mime: image/jpeg
+    bytes: 449594
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15047-1742710762.jpg
+tags:
+  - _futurehistory
+  - _import

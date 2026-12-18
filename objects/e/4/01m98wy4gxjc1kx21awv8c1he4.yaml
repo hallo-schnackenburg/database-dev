@@ -1,0 +1,20 @@
+id: 01m98wy4gxjc1kx21awv8c1he4
+type: object:image
+title: Hafen
+date: "1960"
+caption: Hafen, 1960
+credit: © Kreis-Medien-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Der%20Aland%20vor%20dem%20Ausbau%20zum%20Schutzhafen/30128
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14541-1734708580.jpeg
+    path: files/eb/d7/ebd7da463fba8f0073a6d84642d8e668e1b84ff3d7451851810793a7e5606177/original.jpg
+    sha256: ebd7da463fba8f0073a6d84642d8e668e1b84ff3d7451851810793a7e5606177
+    mime: image/jpeg
+    bytes: 443656
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14541-1734708580.jpeg
+tags:
+  - _futurehistory
+  - _import

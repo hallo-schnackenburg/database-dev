@@ -1,0 +1,16 @@
+id: 01m98x0eg506h6fa8pgprg6nhg
+type: object:audio
+title: Kleiderfabrik (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16246-1782377770.mp3
+    path: files/0a/bb/0abb541870636919e511bfb6f09976ef400f568a148e2d77c58c9a2e029a79b9/original.mp3
+    sha256: 0abb541870636919e511bfb6f09976ef400f568a148e2d77c58c9a2e029a79b9
+    mime: audio/mpeg
+    bytes: 703194
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16246-1782377770.mp3
+tags:
+  - _futurehistory
+  - _import

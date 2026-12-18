@@ -1,0 +1,18 @@
+id: 01m98wyea4p85d19t3f4msbxp6
+type: object:image
+title: Elbfähre
+date: "2024"
+caption: Elbfähre, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14556-1734967861.jpg
+    path: files/50/d8/50d85d2e94362c6496d9a4ef9274fa1bb365a9c51f1dc2c8d09656a27521bf36/original.jpg
+    sha256: 50d85d2e94362c6496d9a4ef9274fa1bb365a9c51f1dc2c8d09656a27521bf36
+    mime: image/jpeg
+    bytes: 1611691
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14556-1734967861.jpg
+tags:
+  - _futurehistory
+  - _import

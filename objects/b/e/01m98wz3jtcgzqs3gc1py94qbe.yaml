@@ -1,0 +1,20 @@
+id: 01m98wz3jtcgzqs3gc1py94qbe
+type: object:image
+title: Künstlerhaus
+date: "1979"
+caption: Künstlerhaus, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Elbstra%C3%9Fe%20Nr.%2011/46075
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14643-1735308174.jpg
+    path: files/98/9a/989ac6cb4eab25f7a469739131d2a69b894309290920269550a2879976ddfc72/original.jpg
+    sha256: 989ac6cb4eab25f7a469739131d2a69b894309290920269550a2879976ddfc72
+    mime: image/jpeg
+    bytes: 307929
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14643-1735308174.jpg
+tags:
+  - _futurehistory
+  - _import

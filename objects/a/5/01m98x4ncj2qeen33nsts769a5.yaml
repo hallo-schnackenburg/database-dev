@@ -1,0 +1,16 @@
+id: 01m98x4ncj2qeen33nsts769a5
+type: object:audio
+title: Tagesschau 21.05.1982 (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-15849-1767705648.mp3
+    path: files/b3/8e/b38ed81c08906dcd1625fdb41e8cc61d3f0b4239b2c7824607e1dc2f5c9e4113/original.mp3
+    sha256: b38ed81c08906dcd1625fdb41e8cc61d3f0b4239b2c7824607e1dc2f5c9e4113
+    mime: audio/mpeg
+    bytes: 786907
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-15849-1767705648.mp3
+tags:
+  - _futurehistory
+  - _import

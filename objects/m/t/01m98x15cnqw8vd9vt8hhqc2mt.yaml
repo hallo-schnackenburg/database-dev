@@ -1,0 +1,20 @@
+id: 01m98x15cnqw8vd9vt8hhqc2mt
+type: object:image
+title: Stresow
+date: "2024"
+caption: Stresow, 2024
+credit: © © GeoBasis-DE/LGLN 2024 (Alle Rechte vorbehalten)
+original:
+  uri: https://ni-lgln-opengeodata.hub.arcgis.com/apps/lgln-opengeodata::digitales-orthophoto-dop/explore
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15048-1742710762.jpg
+    path: files/dd/25/dd25db4490c72bad910f1614a1415777f6068674f4439270ef3e683ba357988c/original.jpg
+    sha256: dd25db4490c72bad910f1614a1415777f6068674f4439270ef3e683ba357988c
+    mime: image/jpeg
+    bytes: 653914
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15048-1742710762.jpg
+tags:
+  - _futurehistory
+  - _import

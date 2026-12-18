@@ -1,0 +1,16 @@
+id: 01m98wz1az38s55v8aanxxg6ss
+type: object:audio
+title: Schlachterei/Lädchen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16220-1782305856.mp3
+    path: files/b3/84/b384eae541faa69fb577b29f229b775d33409baf7d245a6e8e49316a494fefce/original.mp3
+    sha256: b384eae541faa69fb577b29f229b775d33409baf7d245a6e8e49316a494fefce
+    mime: audio/mpeg
+    bytes: 537690
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16220-1782305856.mp3
+tags:
+  - _futurehistory
+  - _import

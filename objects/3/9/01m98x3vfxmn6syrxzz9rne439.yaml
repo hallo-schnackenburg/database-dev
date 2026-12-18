@@ -1,0 +1,20 @@
+id: 01m98x3vfxmn6syrxzz9rne439
+type: object:image
+title: Alandwerder
+date: "1930"
+caption: Alandwerder, 1930
+credit: "© Deutsche Fotothek, Foto: Johannes Mühler (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.deutschefotothek.de/documents/obj/90113858
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15796-1766763070.jpg
+    path: files/91/d2/91d25835b18f2e54d4b1c87b214bba002d180e33941c413322182372c1c0553f/original.jpg
+    sha256: 91d25835b18f2e54d4b1c87b214bba002d180e33941c413322182372c1c0553f
+    mime: image/jpeg
+    bytes: 322535
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15796-1766763070.jpg
+tags:
+  - _futurehistory
+  - _import

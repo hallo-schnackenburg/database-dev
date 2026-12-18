@@ -1,0 +1,20 @@
+id: 01m98wzskn8p1w6tqyv5t88950
+type: object:image
+title: Schmiede Burchard
+date: "1979"
+caption: Schmiede Burchard, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Niedernstra%C3%9Fe%20Nr.%2015%20bis%20Nr.%2012/46043
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14685-1735485910.jpeg
+    path: files/82/49/82490da11a3330db4f88d034f59a224edad35d011a8d3818b192c783d2c11eb5/original.jpg
+    sha256: 82490da11a3330db4f88d034f59a224edad35d011a8d3818b192c783d2c11eb5
+    mime: image/jpeg
+    bytes: 265482
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14685-1735485910.jpeg
+tags:
+  - _futurehistory
+  - _import

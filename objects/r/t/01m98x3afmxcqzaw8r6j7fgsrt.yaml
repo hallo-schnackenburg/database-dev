@@ -1,0 +1,16 @@
+id: 01m98x3afmxcqzaw8r6j7fgsrt
+type: object:audio
+title: Zonenrandförderung (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16297-1782391332.mp3
+    path: files/1a/83/1a83c85fe0a7b71787b32bbd055877f9e034ec7ec992da30c4f94e5353d11793/original.mp3
+    sha256: 1a83c85fe0a7b71787b32bbd055877f9e034ec7ec992da30c4f94e5353d11793
+    mime: audio/mpeg
+    bytes: 1423195
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16297-1782391332.mp3
+tags:
+  - _futurehistory
+  - _import

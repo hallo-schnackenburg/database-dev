@@ -1,0 +1,20 @@
+id: 01m98wyaev49b75xxt24h3emgh
+type: object:image
+title: Handelshaus Dornblüth
+date: "1900"
+caption: Handelshaus Dornblüth, 1900
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandsstra%C3%9Fe/41049
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14551-1734961738.jpeg
+    path: files/41/ba/41ba42469a37190cf32209c5876401d166dd7b193d79afd8df9ba3dc7dcae4cd/original.jpg
+    sha256: 41ba42469a37190cf32209c5876401d166dd7b193d79afd8df9ba3dc7dcae4cd
+    mime: image/jpeg
+    bytes: 858047
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14551-1734961738.jpeg
+tags:
+  - _futurehistory
+  - _import

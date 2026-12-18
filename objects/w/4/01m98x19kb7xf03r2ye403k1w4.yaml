@@ -1,0 +1,18 @@
+id: 01m98x19kb7xf03r2ye403k1w4
+type: object:image
+title: Gewertsweg
+date: "1900"
+caption: Gewertsweg, 1900
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15265-1756797783.jpg
+    path: files/4f/9d/4f9d74b87fa8d16145317d0bc6974a079c3a2a0c1c7e17ef92f14754661bab69/original.jpg
+    sha256: 4f9d74b87fa8d16145317d0bc6974a079c3a2a0c1c7e17ef92f14754661bab69
+    mime: image/jpeg
+    bytes: 4505598
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15265-1756797783.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98x30cvad7yhcfwbkdg74cg
+type: object:audio
+title: Alandstraße auf dem Deich (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16292-1782390635.mp3
+    path: files/b2/9f/b29fd0da5a8216a5026a828f7de89ae4ce5726087754cd9c51b2d4d926f157d9/original.mp3
+    sha256: b29fd0da5a8216a5026a828f7de89ae4ce5726087754cd9c51b2d4d926f157d9
+    mime: audio/mpeg
+    bytes: 959323
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16292-1782390635.mp3
+tags:
+  - _futurehistory
+  - _import

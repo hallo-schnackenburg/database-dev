@@ -1,0 +1,20 @@
+id: 01m98x0hhkp0mwarhjxv4c228v
+type: object:image
+title: Ehemaliges Fischerhaus
+date: "2020"
+caption: Ehemaliges Fischerhaus, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30879168/2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14731-1735718830.jpg
+    path: files/e5/64/e564959de902b2c7fd425c744daad1f305d1040a79fb196a69902b83e0b4fffb/original.jpg
+    sha256: e564959de902b2c7fd425c744daad1f305d1040a79fb196a69902b83e0b4fffb
+    mime: image/jpeg
+    bytes: 1493361
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14731-1735718830.jpg
+tags:
+  - _futurehistory
+  - _import

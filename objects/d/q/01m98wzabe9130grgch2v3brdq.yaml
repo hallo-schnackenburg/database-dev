@@ -1,0 +1,18 @@
+id: 01m98wzabe9130grgch2v3brdq
+type: object:image
+title: Bauernhaus
+date: "1900"
+caption: Bauernhaus, 1900
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14653-1735315255.jpg
+    path: files/4e/2b/4e2b5fa511a201ebb994c9af9ae40603f0d8a504bce8b511a79436539fccf99c/original.jpg
+    sha256: 4e2b5fa511a201ebb994c9af9ae40603f0d8a504bce8b511a79436539fccf99c
+    mime: image/jpeg
+    bytes: 230738
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14653-1735315255.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wxwpyk0rfk8ms3n5nkfb5
+type: object:image
+title: Holtorfer Kirche
+date: "2020"
+caption: Holtorfer Kirche, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30880038/3/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14510-1734521507.jpg
+    path: files/6c/9b/6c9b8e19d0b11927607d1584da35c421ee4fc50dfde8de43876d0ae27ab34f99/original.jpg
+    sha256: 6c9b8e19d0b11927607d1584da35c421ee4fc50dfde8de43876d0ae27ab34f99
+    mime: image/jpeg
+    bytes: 1563954
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14510-1734521507.jpg
+tags:
+  - _futurehistory
+  - _import

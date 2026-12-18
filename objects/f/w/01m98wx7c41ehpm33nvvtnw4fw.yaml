@@ -1,0 +1,20 @@
+id: 01m98wx7c41ehpm33nvvtnw4fw
+type: object:image
+title: Windmühle
+date: "1920"
+caption: Windmühle, 1920
+credit: © Rundlingsverein Wendland (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Windm%C3%BChle%20auf%20dem%20Deich/39389
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14444-1734079223.jpg
+    path: files/c3/a7/c3a70b59d0cda10b0cda68dad1d6fc5bb5fb2adc01247ccddcf85a7ab0a384f8/original.jpg
+    sha256: c3a70b59d0cda10b0cda68dad1d6fc5bb5fb2adc01247ccddcf85a7ab0a384f8
+    mime: image/jpeg
+    bytes: 303943
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14444-1734079223.jpg
+tags:
+  - _futurehistory
+  - _import

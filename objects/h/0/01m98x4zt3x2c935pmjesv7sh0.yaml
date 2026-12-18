@@ -1,0 +1,16 @@
+id: 01m98x4zt3x2c935pmjesv7sh0
+type: object:audio
+title: Bohrprofil (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16312-1782394900.mp3
+    path: files/ab/63/ab637ab1763c280e36597c73aca1b8133b58381f11813db868750c42bd427747/original.mp3
+    sha256: ab637ab1763c280e36597c73aca1b8133b58381f11813db868750c42bd427747
+    mime: audio/mpeg
+    bytes: 5216731
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16312-1782394900.mp3
+tags:
+  - _futurehistory
+  - _import

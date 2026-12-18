@@ -1,0 +1,20 @@
+id: 01m98x346t6a7hswptgtb1h1et
+type: object:image
+title: Taufengel
+date: "1727"
+caption: Taufengel, 1727
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/St%20Nicolai%20Kirche/46145
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15754-1766412933.jpeg
+    path: files/15/e8/15e8ef609a2be288648e2e14212e5af7c9dc829a5eb81087d357e57f037e729b/original.jpg
+    sha256: 15e8ef609a2be288648e2e14212e5af7c9dc829a5eb81087d357e57f037e729b
+    mime: image/jpeg
+    bytes: 434124
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15754-1766412933.jpeg
+tags:
+  - _futurehistory
+  - _import

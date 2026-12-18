@@ -1,0 +1,16 @@
+id: 01m98x1enbncgf1bnccn9a3zg5
+type: object:audio
+title: Der Fall "Kugelbake" (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16259-1782381613.mp3
+    path: files/29/56/2956d527f5a9c4c7a7a7180bea282bf0c76481735892b2c3cfc54d24708a65bf/original.mp3
+    sha256: 2956d527f5a9c4c7a7a7180bea282bf0c76481735892b2c3cfc54d24708a65bf
+    mime: audio/mpeg
+    bytes: 2780803
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16259-1782381613.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wz08eybcc3xtjshqjemv9
+type: object:image
+title: Schlachterei/Lädchen
+date: "1979"
+caption: Schlachterei/Lädchen, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Elbstra%C3%9Fe%20Nr.%2010/46076
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14608-1735219587.jpeg
+    path: files/57/70/5770dc5960b47f08100d2620e0ec558656c3b0fe25f6978aecdc3b574915e0b8/original.jpg
+    sha256: 5770dc5960b47f08100d2620e0ec558656c3b0fe25f6978aecdc3b574915e0b8
+    mime: image/jpeg
+    bytes: 495940
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14608-1735219587.jpeg
+tags:
+  - _futurehistory
+  - _import

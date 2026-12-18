@@ -1,0 +1,16 @@
+id: 01m98x04het25n7ca7x347qc8c
+type: object:audio
+title: Kohlenhandel Heuer (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16240-1782325776.mp3
+    path: files/ad/fb/adfb7fc823595f4b8b0a28982c9c2a9c6a10847a515b16626759fdbd365e0a4d/original.mp3
+    sha256: adfb7fc823595f4b8b0a28982c9c2a9c6a10847a515b16626759fdbd365e0a4d
+    mime: audio/mpeg
+    bytes: 1123586
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16240-1782325776.mp3
+tags:
+  - _futurehistory
+  - _import

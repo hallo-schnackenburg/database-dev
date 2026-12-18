@@ -1,0 +1,20 @@
+id: 01m98x42bhw9h3awyf7f8ztw6g
+type: object:image
+title: Bärbel Richter
+date: "1967"
+caption: Bärbel Richter, 1967
+credit: "© Wendland-Archiv, Foto: Torsten Schoepe (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Grenzanlagen%20bei%20Schnackenburg/58664
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15809-1766855140.jpeg
+    path: files/bb/d6/bbd69867b483de964068be47532e92ff268b417a50da746f60bc49674701e27f/original.jpg
+    sha256: bbd69867b483de964068be47532e92ff268b417a50da746f60bc49674701e27f
+    mime: image/jpeg
+    bytes: 226397
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15809-1766855140.jpeg
+tags:
+  - _futurehistory
+  - _import

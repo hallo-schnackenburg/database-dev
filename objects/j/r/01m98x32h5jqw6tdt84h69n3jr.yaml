@@ -1,0 +1,16 @@
+id: 01m98x32h5jqw6tdt84h69n3jr
+type: object:audio
+title: Jüdischer Friedhof (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16290-1782390306.mp3
+    path: files/87/13/8713681a57ce03a40728dccbc2e6f4086abbbb88debaced6eaa96995995585f7/original.mp3
+    sha256: 8713681a57ce03a40728dccbc2e6f4086abbbb88debaced6eaa96995995585f7
+    mime: audio/mpeg
+    bytes: 1065307
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16290-1782390306.mp3
+tags:
+  - _futurehistory
+  - _import

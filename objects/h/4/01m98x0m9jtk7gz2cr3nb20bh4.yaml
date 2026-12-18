@@ -1,0 +1,16 @@
+id: 01m98x0m9jtk7gz2cr3nb20bh4
+type: object:audio
+title: Bäckerei Witte (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16326-1782922796.mp3
+    path: files/bc/3b/bc3bff35ed3b1ac817eadbc27125f5165c054f6049368385035c8b63921b4400/original.mp3
+    sha256: bc3bff35ed3b1ac817eadbc27125f5165c054f6049368385035c8b63921b4400
+    mime: audio/mpeg
+    bytes: 351067
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16326-1782922796.mp3
+tags:
+  - _futurehistory
+  - _import

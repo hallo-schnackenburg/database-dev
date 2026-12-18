@@ -1,0 +1,18 @@
+id: 01m98x4nwcz2wa46bpdx82591p
+type: object:image
+title: Literarisches
+date: "1792"
+caption: Literarisches, 1792
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15851-1767712824.jpg
+    path: files/3f/0b/3f0b5589f4bed73c87ebb18fba7f2934b1c7b2c6025dfc0d3d019357f7d15453/original.jpg
+    sha256: 3f0b5589f4bed73c87ebb18fba7f2934b1c7b2c6025dfc0d3d019357f7d15453
+    mime: image/jpeg
+    bytes: 753357
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15851-1767712824.jpg
+tags:
+  - _futurehistory
+  - _import

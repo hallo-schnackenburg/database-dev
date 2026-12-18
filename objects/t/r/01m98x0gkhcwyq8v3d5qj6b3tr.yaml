@@ -1,0 +1,16 @@
+id: 01m98x0gkhcwyq8v3d5qj6b3tr
+type: object:audio
+title: Ehemalige Sparkasse (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16244-1782377430.mp3
+    path: files/9d/9a/9d9a4c6693caa24e0add1c9920b28b1a5d84f44f38c232cf3e3e0fd1bf5de607/original.mp3
+    sha256: 9d9a4c6693caa24e0add1c9920b28b1a5d84f44f38c232cf3e3e0fd1bf5de607
+    mime: audio/mpeg
+    bytes: 816474
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16244-1782377430.mp3
+tags:
+  - _futurehistory
+  - _import

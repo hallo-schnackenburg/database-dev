@@ -1,0 +1,16 @@
+id: 01m98wzw0ceg7azrsymjyv55f5
+type: object:audio
+title: Bäckerei Oberin (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16234-1782312307.mp3
+    path: files/21/4d/214d120eec941c1d86e7993d44bf7517d93ddb3e0f5067437cd70fecd70cd5d3/original.mp3
+    sha256: 214d120eec941c1d86e7993d44bf7517d93ddb3e0f5067437cd70fecd70cd5d3
+    mime: audio/mpeg
+    bytes: 600092
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16234-1782312307.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wyz79je7rmvxrqfwgyerj
+type: object:image
+title: Gastwirtschaft Schrader
+date: "2020"
+caption: Gastwirtschaft Schrader, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30878780/1/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14607-1735217605.jpg
+    path: files/03/dc/03dc05b36dc3ff1d2e11aa59af6dacb30b4069cc4c1b168486fc119de392166c/original.jpg
+    sha256: 03dc05b36dc3ff1d2e11aa59af6dacb30b4069cc4c1b168486fc119de392166c
+    mime: image/jpeg
+    bytes: 1206467
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14607-1735217605.jpg
+tags:
+  - _futurehistory
+  - _import

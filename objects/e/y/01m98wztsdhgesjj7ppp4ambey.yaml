@@ -1,0 +1,16 @@
+id: 01m98wztsdhgesjj7ppp4ambey
+type: object:audio
+title: Schmiede Burchard (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16235-1782312493.mp3
+    path: files/f1/8b/f18b53303df30bc0e85f014567aa1b4c5fdd458fa7fb2ee4d2af767acedaacd9/original.mp3
+    sha256: f18b53303df30bc0e85f014567aa1b4c5fdd458fa7fb2ee4d2af767acedaacd9
+    mime: audio/mpeg
+    bytes: 167504
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16235-1782312493.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98x3wt4mm2hmzabvbv300dy
+type: object:audio
+title: Alandwerder (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16308-1782393570.mp3
+    path: files/99/17/9917e325f8c878eed49b69faf8e60880d5ad9d8f58b4b94ca417ff075f517d90/original.mp3
+    sha256: 9917e325f8c878eed49b69faf8e60880d5ad9d8f58b4b94ca417ff075f517d90
+    mime: audio/mpeg
+    bytes: 1602523
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16308-1782393570.mp3
+tags:
+  - _futurehistory
+  - _import

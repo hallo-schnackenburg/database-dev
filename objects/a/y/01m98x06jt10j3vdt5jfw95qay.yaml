@@ -1,0 +1,20 @@
+id: 01m98x06jt10j3vdt5jfw95qay
+type: object:image
+title: Alandstraße
+date: "1979"
+caption: Alandstraße, 1979
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe/46102
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14713-1735639442.jpeg
+    path: files/c7/a2/c7a21835550bd8ca5d7fe0699be7b6366f54ab83667fa4412eb69c6295e8dd7d/original.jpg
+    sha256: c7a21835550bd8ca5d7fe0699be7b6366f54ab83667fa4412eb69c6295e8dd7d
+    mime: image/jpeg
+    bytes: 511672
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14713-1735639442.jpeg
+tags:
+  - _futurehistory
+  - _import

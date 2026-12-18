@@ -1,0 +1,20 @@
+id: 01m98x2h4054cbmgq09nwvjcbd
+type: object:image
+title: Der "Böse Ort"
+date: "2024"
+caption: Der "Böse Ort", 2024
+credit: © © GeoBasis-DE/LGLN 2024 (Alle Rechte vorbehalten)
+original:
+  uri: https://ni-lgln-opengeodata.hub.arcgis.com/apps/lgln-opengeodata::digitales-orthophoto-dop/explore
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15801-1766831010.jpg
+    path: files/cb/18/cb18cdee90041730a16ca69a6a2f83ac72218d85b576cccb2cb21c81590ef538/original.jpg
+    sha256: cb18cdee90041730a16ca69a6a2f83ac72218d85b576cccb2cb21c81590ef538
+    mime: image/jpeg
+    bytes: 2255745
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15801-1766831010.jpg
+tags:
+  - _futurehistory
+  - _import

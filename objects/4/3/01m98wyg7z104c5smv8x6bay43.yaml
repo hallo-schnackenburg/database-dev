@@ -1,0 +1,16 @@
+id: 01m98wyg7z104c5smv8x6bay43
+type: object:video
+title: Elbfähre (Video)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: av-8354-15351-1760343435.mp4
+    path: files/36/af/36afb3eca18acd24337fa9999e8dd8c235d233e15a9bef59b6b1071997231d7d/original.mp4
+    sha256: 36afb3eca18acd24337fa9999e8dd8c235d233e15a9bef59b6b1071997231d7d
+    mime: video/mp4
+    bytes: 606174
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-video/av-8354-15351-1760343435.mp4
+tags:
+  - _futurehistory
+  - _import

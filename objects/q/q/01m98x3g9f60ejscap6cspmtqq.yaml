@@ -1,0 +1,16 @@
+id: 01m98x3g9f60ejscap6cspmtqq
+type: object:audio
+title: Die Zollschiffstation (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16304-1782393006.mp3
+    path: files/bf/ed/bfedf082e2f6bed95773a462294431f06112956b03199ab76afaea6cf02d52a5/original.mp3
+    sha256: bfedf082e2f6bed95773a462294431f06112956b03199ab76afaea6cf02d52a5
+    mime: audio/mpeg
+    bytes: 2622043
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16304-1782393006.mp3
+tags:
+  - _futurehistory
+  - _import

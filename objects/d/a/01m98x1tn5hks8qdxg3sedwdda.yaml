@@ -1,0 +1,18 @@
+id: 01m98x1tn5hks8qdxg3sedwdda
+type: object:image
+title: Riesiger Schaukelstuhl
+date: "1985"
+caption: Riesiger Schaukelstuhl, 1985
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15379-1760972141.jpg
+    path: files/3c/c1/3cc19d1ebfdd78f13f0fa7f4a88864048313623eac332054746688343d220b30/original.jpg
+    sha256: 3cc19d1ebfdd78f13f0fa7f4a88864048313623eac332054746688343d220b30
+    mime: image/jpeg
+    bytes: 171391
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15379-1760972141.jpg
+tags:
+  - _futurehistory
+  - _import

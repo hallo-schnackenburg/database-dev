@@ -1,0 +1,18 @@
+id: 01m98wy4txwtg45s1zabttes04
+type: object:image
+title: Hafen
+date: "2024"
+caption: Hafen, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14542-1734708580.jpg
+    path: files/3a/2d/3a2db417aa5d3bbde0fbedb97ef63e82799217cbfd68370f1bb4580658b06368/original.jpg
+    sha256: 3a2db417aa5d3bbde0fbedb97ef63e82799217cbfd68370f1bb4580658b06368
+    mime: image/jpeg
+    bytes: 524545
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14542-1734708580.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wyk39b0rgt9y4h6j2tebp
+type: object:audio
+title: Gestrandetes Frachtschiff (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16212-1782302835.mp3
+    path: files/b2/f5/b2f54f3294ee99efc562a955aada9ec2bcc7b152c9c53a8783161d747eea6237/original.mp3
+    sha256: b2f54f3294ee99efc562a955aada9ec2bcc7b152c9c53a8783161d747eea6237
+    mime: audio/mpeg
+    bytes: 3370842
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16212-1782302835.mp3
+tags:
+  - _futurehistory
+  - _import

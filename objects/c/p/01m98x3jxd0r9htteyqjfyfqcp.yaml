@@ -1,0 +1,16 @@
+id: 01m98x3jxd0r9htteyqjfyfqcp
+type: object:audio
+title: Luftbild (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16303-1782392865.mp3
+    path: files/5a/ab/5aab8f2d5cd7abfc3b51960e4b4c5622b21550bfad723113cd02664f4a93c963/original.mp3
+    sha256: 5aab8f2d5cd7abfc3b51960e4b4c5622b21550bfad723113cd02664f4a93c963
+    mime: audio/mpeg
+    bytes: 731995
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16303-1782392865.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wyr0fhfhfcr84bqh4afdh
+type: object:audio
+title: Ehemaliges Amts-Brauhaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16214-1782303593.mp3
+    path: files/31/ef/31efc4101c8e248570af4d71b175e9038a40e65206faac6ee162dcdd24f33826/original.mp3
+    sha256: 31efc4101c8e248570af4d71b175e9038a40e65206faac6ee162dcdd24f33826
+    mime: audio/mpeg
+    bytes: 1616730
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16214-1782303593.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98x1vb9ty12ftckks7w49c9
+type: object:audio
+title: Riesiger Schaukelstuhl (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16327-1782924503.mp3
+    path: files/a1/58/a158e9c5f4e5c2e6cdf3120deb85bc3868491c360b86c9fc0525822e87c785d1/original.mp3
+    sha256: a158e9c5f4e5c2e6cdf3120deb85bc3868491c360b86c9fc0525822e87c785d1
+    mime: audio/mpeg
+    bytes: 3208795
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16327-1782924503.mp3
+tags:
+  - _futurehistory
+  - _import

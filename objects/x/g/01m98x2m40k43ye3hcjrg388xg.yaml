@@ -1,0 +1,16 @@
+id: 01m98x2m40k43ye3hcjrg388xg
+type: object:audio
+title: Das Amt Schnackenburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16287-1782389827.mp3
+    path: files/63/db/63dbc6597f30f154b2c86ac45457b33e20b247f010019e162cb8444456466faa/original.mp3
+    sha256: 63dbc6597f30f154b2c86ac45457b33e20b247f010019e162cb8444456466faa
+    mime: audio/mpeg
+    bytes: 2504155
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16287-1782389827.mp3
+tags:
+  - _futurehistory
+  - _import

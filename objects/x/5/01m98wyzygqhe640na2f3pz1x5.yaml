@@ -1,0 +1,16 @@
+id: 01m98wyzygqhe640na2f3pz1x5
+type: object:audio
+title: Gastwirtschaft Schrader (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16219-1782305659.mp3
+    path: files/6e/ac/6eac180df1b1ffeb839b6f42d2b3d2c59e0b982f071ed7c19621951a28457268/original.mp3
+    sha256: 6eac180df1b1ffeb839b6f42d2b3d2c59e0b982f071ed7c19621951a28457268
+    mime: audio/mpeg
+    bytes: 394074
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16219-1782305659.mp3
+tags:
+  - _futurehistory
+  - _import

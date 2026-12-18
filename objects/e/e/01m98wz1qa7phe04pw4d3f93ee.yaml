@@ -1,0 +1,20 @@
+id: 01m98wz1qa7phe04pw4d3f93ee
+type: object:image
+title: Doktorhaus/Café Witte
+date: "1910"
+caption: Doktorhaus/Café Witte, 1910
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gru%C3%9F%20aus%20Schnackenburg/11894
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14610-1735225556.jpeg
+    path: files/ff/3e/ff3e1232e6b484340ff51cdcd2f1d08c9d7655104e9f978ca18ecdb7b4d9338b/original.jpg
+    sha256: ff3e1232e6b484340ff51cdcd2f1d08c9d7655104e9f978ca18ecdb7b4d9338b
+    mime: image/jpeg
+    bytes: 159499
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14610-1735225556.jpeg
+tags:
+  - _futurehistory
+  - _import

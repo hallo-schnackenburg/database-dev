@@ -1,0 +1,16 @@
+id: 01m98wz5gr8nygy45gcava6eqb
+type: object:audio
+title: Künstlerhaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16223-1782306770.mp3
+    path: files/68/5a/685ab801728290603d75377e7cd552e1dd57a16944f852b619800238288cea52/original.mp3
+    sha256: 685ab801728290603d75377e7cd552e1dd57a16944f852b619800238288cea52
+    mime: audio/mpeg
+    bytes: 298459
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16223-1782306770.mp3
+tags:
+  - _futurehistory
+  - _import

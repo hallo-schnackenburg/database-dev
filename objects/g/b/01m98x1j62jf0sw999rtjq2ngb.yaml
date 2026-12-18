@@ -1,0 +1,16 @@
+id: 01m98x1j62jf0sw999rtjq2ngb
+type: object:audio
+title: Encarnacion (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16270-1782383907.mp3
+    path: files/39/22/3922f2e625747860c8efe24466c3467695a4921b4a76b80323f65935580e9af2/original.mp3
+    sha256: 3922f2e625747860c8efe24466c3467695a4921b4a76b80323f65935580e9af2
+    mime: audio/mpeg
+    bytes: 3269467
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16270-1782383907.mp3
+tags:
+  - _futurehistory
+  - _import

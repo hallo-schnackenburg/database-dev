@@ -1,0 +1,20 @@
+id: 01m98x22n5dezvf1zadperkwmm
+type: object:image
+title: Königsbrücke
+date: "1990"
+caption: Königsbrücke, 1990
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Offizielle%20Er%C3%B6ffnung%20der%20neuen%20Stra%C3%9Fe%20noch%20B%C3%B6hmenzien/50791
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15431-1761144255.jpeg
+    path: files/3b/de/3bde65e6199ea168f07ae7a426f462a128651429b5a285152d48d99ea1f66d80/original.jpg
+    sha256: 3bde65e6199ea168f07ae7a426f462a128651429b5a285152d48d99ea1f66d80
+    mime: image/jpeg
+    bytes: 572074
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15431-1761144255.jpeg
+tags:
+  - _futurehistory
+  - _import

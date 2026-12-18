@@ -1,0 +1,18 @@
+id: 01m98x57g0b052tkf82dmb9dez
+type: object:image
+title: Sowjetische Parade
+date: "1945"
+caption: Sowjetische Parade, 1945
+credit: "© akg-images / SNA, Foto: Pjotr Bernstein (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16333-1783504609.jpg
+    path: files/a9/78/a9783eae5c94c1fc4fe57e6925be772cce84b9c50ed026210e7358ce982ff3c8/original.jpg
+    sha256: a9783eae5c94c1fc4fe57e6925be772cce84b9c50ed026210e7358ce982ff3c8
+    mime: image/jpeg
+    bytes: 1419587
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16333-1783504609.jpg
+tags:
+  - _futurehistory
+  - _import

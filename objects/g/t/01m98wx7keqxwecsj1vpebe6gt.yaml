@@ -1,0 +1,18 @@
+id: 01m98wx7keqxwecsj1vpebe6gt
+type: object:image
+title: Windmühle
+date: "2025"
+caption: Windmühle, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15386-1760974508.jpg
+    path: files/b7/05/b705ff43baa61e932c45bce0c5be4cb9180a748a3b7774302780806191a84bae/original.jpg
+    sha256: b705ff43baa61e932c45bce0c5be4cb9180a748a3b7774302780806191a84bae
+    mime: image/jpeg
+    bytes: 1445136
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15386-1760974508.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wx4pyskjdhmq5e97nmkaj
+type: object:audio
+title: Apotheke (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16191-1782234331.mp3
+    path: files/f2/59/f2598162890a44d07f070cc4fe563a5af9306d2744bcd7dbaa2821ef6cafd462/original.mp3
+    sha256: f2598162890a44d07f070cc4fe563a5af9306d2744bcd7dbaa2821ef6cafd462
+    mime: audio/mpeg
+    bytes: 1366795
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16191-1782234331.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wy8qjg7a1s19gk2236hgv
+type: object:image
+title: Gastwirtschaft Zur Krone
+date: "1910"
+caption: Gastwirtschaft Zur Krone, 1910
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Schnackenburg%20a.%20Elbe/41047
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14548-1734950213.jpeg
+    path: files/a8/cc/a8cc4e4e080e0cc45cb955581e24d87534ed29188c27c97acabcfbdf24a7abb6/original.jpg
+    sha256: a8cc4e4e080e0cc45cb955581e24d87534ed29188c27c97acabcfbdf24a7abb6
+    mime: image/jpeg
+    bytes: 526047
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14548-1734950213.jpeg
+tags:
+  - _futurehistory
+  - _import

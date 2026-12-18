@@ -1,0 +1,20 @@
+id: 01m98wyy8mjm7j5pk8bhpyg0dw
+type: object:image
+title: Bäckerei Grömöller
+date: "2020"
+caption: Bäckerei Grömöller, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30828656/1/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14601-1735211260.jpg
+    path: files/aa/7e/aa7ee455738c3764590d7f0896f7828ff95a83296dd88151e773a741dd655e22/original.jpg
+    sha256: aa7ee455738c3764590d7f0896f7828ff95a83296dd88151e773a741dd655e22
+    mime: image/jpeg
+    bytes: 765250
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14601-1735211260.jpg
+tags:
+  - _futurehistory
+  - _import

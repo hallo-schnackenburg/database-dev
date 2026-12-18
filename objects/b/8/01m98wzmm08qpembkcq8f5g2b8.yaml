@@ -1,0 +1,20 @@
+id: 01m98wzmm08qpembkcq8f5g2b8
+type: object:image
+title: Alandstraße
+date: "1975"
+caption: Alandstraße, 1975
+credit: "© Rundlingsmuseum Wendlandhof, Foto: Hans Georg Koll (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Alandstra%C3%9Fe,%20Richtung%20NO/14167
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14678-1735484649.jpeg
+    path: files/b6/91/b6915b38a87f4691148931a5e44cffc80b09a51e67e9e20208ace403279d1e7a/original.jpg
+    sha256: b6915b38a87f4691148931a5e44cffc80b09a51e67e9e20208ace403279d1e7a
+    mime: image/jpeg
+    bytes: 228281
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14678-1735484649.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98wyvj18vt9nma8byj6e0ym
+type: object:image
+title: Gemüseladen Röber
+date: "1960"
+caption: Gemüseladen Röber, 1960
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14593-1735201324.jpg
+    path: files/6e/ab/6eabec4d59c81be50dab7177b5a591f3e762d8eca7a7ff0a1f22ce80133551b7/original.jpg
+    sha256: 6eabec4d59c81be50dab7177b5a591f3e762d8eca7a7ff0a1f22ce80133551b7
+    mime: image/jpeg
+    bytes: 96483
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14593-1735201324.jpg
+tags:
+  - _futurehistory
+  - _import

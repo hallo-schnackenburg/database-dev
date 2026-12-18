@@ -1,0 +1,20 @@
+id: 01m98wxp4sp404efygm90w9dcp
+type: object:image
+title: Tabakhandel Weber
+date: "1950"
+caption: Tabakhandel Weber, 1950
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Schnackenburg/12655
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14484-1734362918.jpeg
+    path: files/85/8c/858c4f7feb9c1dce74c64341bd536d4142273c7b729c46efce81f07fda157ca5/original.jpg
+    sha256: 858c4f7feb9c1dce74c64341bd536d4142273c7b729c46efce81f07fda157ca5
+    mime: image/jpeg
+    bytes: 153040
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14484-1734362918.jpeg
+tags:
+  - _futurehistory
+  - _import

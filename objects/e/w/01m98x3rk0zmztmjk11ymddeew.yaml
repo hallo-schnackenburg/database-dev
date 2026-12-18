@@ -1,0 +1,18 @@
+id: 01m98x3rk0zmztmjk11ymddeew
+type: object:image
+title: Gandower Grenzturm
+date: "1980"
+caption: Gandower Grenzturm, 1980
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15795-1766759537.jpg
+    path: files/77/4e/774ee1c998e3e46f04de253ac765c2cb1b4145e84fb6f51cfea3af01d29be518/original.jpg
+    sha256: 774ee1c998e3e46f04de253ac765c2cb1b4145e84fb6f51cfea3af01d29be518
+    mime: image/jpeg
+    bytes: 3095487
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15795-1766759537.jpg
+tags:
+  - _futurehistory
+  - _import

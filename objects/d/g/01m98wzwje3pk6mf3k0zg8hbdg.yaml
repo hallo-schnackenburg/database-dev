@@ -1,0 +1,18 @@
+id: 01m98wzwje3pk6mf3k0zg8hbdg
+type: object:image
+title: Alte Poststelle
+date: "2024"
+caption: Alte Poststelle, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14697-1735490797.jpg
+    path: files/2a/7c/2a7c0df5be28147f3e5eecdf5e49edc5998c1bdbef4243904a592b13725dd5bb/original.jpg
+    sha256: 2a7c0df5be28147f3e5eecdf5e49edc5998c1bdbef4243904a592b13725dd5bb
+    mime: image/jpeg
+    bytes: 5113302
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14697-1735490797.jpg
+tags:
+  - _futurehistory
+  - _import

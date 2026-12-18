@@ -1,0 +1,18 @@
+id: 01m98x0whc4dgkr42q2bf7ch1c
+type: object:image
+title: Raddampfer Schnackenburg
+date: "1900"
+caption: Raddampfer Schnackenburg, 1900
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14758-1735991527.jpg
+    path: files/53/e8/53e816464982c0bcb529541f93ce1b4ac9b902a18f135ab0ef54c14c30be894a/original.jpg
+    sha256: 53e816464982c0bcb529541f93ce1b4ac9b902a18f135ab0ef54c14c30be894a
+    mime: image/jpeg
+    bytes: 2993380
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14758-1735991527.jpg
+tags:
+  - _futurehistory
+  - _import

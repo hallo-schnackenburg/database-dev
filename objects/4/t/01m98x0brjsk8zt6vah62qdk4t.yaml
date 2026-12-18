@@ -1,0 +1,16 @@
+id: 01m98x0brjsk8zt6vah62qdk4t
+type: object:audio
+title: Milchgeschäft Behrns (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16236-1782324718.mp3
+    path: files/51/e3/51e3ab26bad9366b8aa44c3e8cf8e6e15bdb54795b208cedc397b6621fbddd9e/original.mp3
+    sha256: 51e3ab26bad9366b8aa44c3e8cf8e6e15bdb54795b208cedc397b6621fbddd9e
+    mime: audio/mpeg
+    bytes: 428729
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16236-1782324718.mp3
+tags:
+  - _futurehistory
+  - _import

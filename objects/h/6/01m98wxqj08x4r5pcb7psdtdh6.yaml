@@ -1,0 +1,20 @@
+id: 01m98wxqj08x4r5pcb7psdtdh6
+type: object:image
+title: Tischlerei Schaedel
+date: "1974"
+caption: Tischlerei Schaedel, 1974
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Tichlerei%20Schaedel/21454
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14491-1734365649.jpeg
+    path: files/d9/7f/d97f4b63b038cb3f670c1520ce4224bff96de5df55e1331eaf0dc11e770f083f/original.jpg
+    sha256: d97f4b63b038cb3f670c1520ce4224bff96de5df55e1331eaf0dc11e770f083f
+    mime: image/jpeg
+    bytes: 513971
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14491-1734365649.jpeg
+tags:
+  - _futurehistory
+  - _import

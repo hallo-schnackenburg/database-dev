@@ -1,0 +1,18 @@
+id: 01m98wz3sn9pkkh7qk92zypm9v
+type: object:image
+title: Künstlerhaus
+date: "2024"
+caption: Künstlerhaus, 2024
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14644-1735308174.jpg
+    path: files/c5/26/c526b8b5424c9c8a99e21950bbbdf3c485bd4e5c16f879ebc701da24d790ed3e/original.jpg
+    sha256: c526b8b5424c9c8a99e21950bbbdf3c485bd4e5c16f879ebc701da24d790ed3e
+    mime: image/jpeg
+    bytes: 3160332
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14644-1735308174.jpg
+tags:
+  - _futurehistory
+  - _import

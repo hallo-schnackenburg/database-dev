@@ -1,0 +1,20 @@
+id: 01m98wxrbwjxqtvak73amrvpkx
+type: object:image
+title: Gasthaus Porath
+date: "1906"
+caption: Gasthaus Porath, 1906
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Capern/38316
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14496-1734448740.jpeg
+    path: files/14/31/1431a563b3cdb375fe0e187e754fbc15e7fcce9803a19b0851ec2a3b3e4d878f/original.jpg
+    sha256: 1431a563b3cdb375fe0e187e754fbc15e7fcce9803a19b0851ec2a3b3e4d878f
+    mime: image/jpeg
+    bytes: 88632
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14496-1734448740.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98wyry0w6jajnb6kjzefj4k
+type: object:image
+title: Gaststätte Deutsches Haus
+date: "1915"
+caption: Gaststätte Deutsches Haus, 1915
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gastwirtschaft%20Rudolf%20Evert/42644
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14588-1735139108.jpeg
+    path: files/9d/cd/9dcddd5d1822aa8096fd6776b70988ff3d15148c35eff4c1e51725adc919e0b3/original.jpg
+    sha256: 9dcddd5d1822aa8096fd6776b70988ff3d15148c35eff4c1e51725adc919e0b3
+    mime: image/jpeg
+    bytes: 536566
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14588-1735139108.jpeg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wxc2br1ycqx3m4xsdme3n
+type: object:audio
+title: St.-Nicolai-Kirche (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16194-1782292371.mp3
+    path: files/59/61/5961ededb4ffb528b9386a2be04d2ac3600364b7dae620d8eb336ef8d3b170c4/original.mp3
+    sha256: 5961ededb4ffb528b9386a2be04d2ac3600364b7dae620d8eb336ef8d3b170c4
+    mime: audio/mpeg
+    bytes: 3306499
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16194-1782292371.mp3
+tags:
+  - _futurehistory
+  - _import

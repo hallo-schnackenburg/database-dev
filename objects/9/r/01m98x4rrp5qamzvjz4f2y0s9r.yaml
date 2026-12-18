@@ -1,0 +1,16 @@
+id: 01m98x4rrp5qamzvjz4f2y0s9r
+type: object:audio
+title: Elbüberfahrt 25.12.1989 (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16315-1782395396.mp3
+    path: files/bb/c0/bbc0b69a63c39d17244b3beab3659f00af868cf018b6a741f10cb70008a487cd/original.mp3
+    sha256: bbc0b69a63c39d17244b3beab3659f00af868cf018b6a741f10cb70008a487cd
+    mime: audio/mpeg
+    bytes: 1872859
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16315-1782395396.mp3
+tags:
+  - _futurehistory
+  - _import

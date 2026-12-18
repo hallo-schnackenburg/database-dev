@@ -1,0 +1,16 @@
+id: 01m98wxxm8qpvf6e2jzq3kc9zc
+type: object:audio
+title: Holtorfer Kirche (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16202-1782296345.mp3
+    path: files/e5/3f/e53fa8e19aab38bc1f59a452af26356bd6ba763f67e6ae5b80a752d62a1ec57a/original.mp3
+    sha256: e53fa8e19aab38bc1f59a452af26356bd6ba763f67e6ae5b80a752d62a1ec57a
+    mime: audio/mpeg
+    bytes: 3326395
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16202-1782296345.mp3
+tags:
+  - _futurehistory
+  - _import

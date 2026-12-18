@@ -1,0 +1,20 @@
+id: 01m98wxzd7kp6psv1dkky72pg6
+type: object:image
+title: Hotel Stadt Hamburg
+date: "1905"
+caption: Hotel Stadt Hamburg, 1905
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Gruss%20aus%20Schnackenburg%20an%20der%20Elbe/41044
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14516-1734620986.jpeg
+    path: files/2d/e7/2de703c1fc23016759d0b3267c56d9c440f4b177925e4971c570a803b715f731/original.jpg
+    sha256: 2de703c1fc23016759d0b3267c56d9c440f4b177925e4971c570a803b715f731
+    mime: image/jpeg
+    bytes: 95470
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14516-1734620986.jpeg
+tags:
+  - _futurehistory
+  - _import

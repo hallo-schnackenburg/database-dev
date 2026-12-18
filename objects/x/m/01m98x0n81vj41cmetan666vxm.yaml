@@ -1,0 +1,20 @@
+id: 01m98x0n81vj41cmetan666vxm
+type: object:image
+title: Schmiede Gernecke
+date: "1975"
+caption: Schmiede Gernecke, 1975
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Schnackenburg%20im%20September%201975/53193
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14736-1735736199.jpeg
+    path: files/e3/50/e350fdb344679db9b8192260ae98ec70d11995e20570af1e1cc487dbabf6820e/original.jpg
+    sha256: e350fdb344679db9b8192260ae98ec70d11995e20570af1e1cc487dbabf6820e
+    mime: image/jpeg
+    bytes: 502450
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14736-1735736199.jpeg
+tags:
+  - _futurehistory
+  - _import

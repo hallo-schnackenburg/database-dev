@@ -1,0 +1,16 @@
+id: 01m98x5dpf1gvp1z9htd34jn65
+type: object:audio
+title: Zeuge der Teilung (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16340-1783962482.mp3
+    path: files/c3/4c/c34c39cd5b0ceedcbad56eb669af11c28ba27aa07cf4b7ef68c3b8bfb0e8e1c5/original.mp3
+    sha256: c34c39cd5b0ceedcbad56eb669af11c28ba27aa07cf4b7ef68c3b8bfb0e8e1c5
+    mime: audio/mpeg
+    bytes: 2656986
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16340-1783962482.mp3
+tags:
+  - _futurehistory
+  - _import

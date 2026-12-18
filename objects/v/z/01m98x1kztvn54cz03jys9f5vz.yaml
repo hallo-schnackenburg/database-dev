@@ -1,0 +1,18 @@
+id: 01m98x1kztvn54cz03jys9f5vz
+type: object:image
+title: Schnackenburg
+date: "1654"
+caption: Schnackenburg, 1654
+credit: "Foto: Matthäus Merian (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15272-1758475085.jpg
+    path: files/27/d7/27d772cd77959ae1b838e334c42f92f7ca6c2af0a8642363891d156eca0ca155/original.jpg
+    sha256: 27d772cd77959ae1b838e334c42f92f7ca6c2af0a8642363891d156eca0ca155
+    mime: image/jpeg
+    bytes: 2502092
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15272-1758475085.jpg
+tags:
+  - _futurehistory
+  - _import

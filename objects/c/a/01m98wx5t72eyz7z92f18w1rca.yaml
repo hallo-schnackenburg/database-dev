@@ -1,0 +1,18 @@
+id: 01m98wx5t72eyz7z92f18w1rca
+type: object:image
+title: Grabenstraße
+date: "2024"
+caption: Grabenstraße, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14483-1734360318.jpg
+    path: files/2e/6e/2e6e238f60adb40aa608538bb316a9e9f6f7fd1ecbe6d8471e651d288c3d5a34/original.jpg
+    sha256: 2e6e238f60adb40aa608538bb316a9e9f6f7fd1ecbe6d8471e651d288c3d5a34
+    mime: image/jpeg
+    bytes: 1064325
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14483-1734360318.jpg
+tags:
+  - _futurehistory
+  - _import

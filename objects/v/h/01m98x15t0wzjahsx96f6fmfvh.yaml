@@ -1,0 +1,16 @@
+id: 01m98x15t0wzjahsx96f6fmfvh
+type: object:audio
+title: Stresow (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16264-1782382389.mp3
+    path: files/55/3e/553e7bc84352b5271cb8e16d485de08c581ea7ede127372469e54f9f3dfde840/original.mp3
+    sha256: 553e7bc84352b5271cb8e16d485de08c581ea7ede127372469e54f9f3dfde840
+    mime: audio/mpeg
+    bytes: 1205851
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16264-1782382389.mp3
+tags:
+  - _futurehistory
+  - _import

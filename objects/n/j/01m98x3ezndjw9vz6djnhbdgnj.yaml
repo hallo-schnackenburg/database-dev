@@ -1,0 +1,16 @@
+id: 01m98x3ezndjw9vz6djnhbdgnj
+type: object:audio
+title: Der Aland (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16305-1782393144.mp3
+    path: files/da/40/da405c62ee21068b0e286232d61c08714241155753d0ccae3fc4590cc0721edc/original.mp3
+    sha256: da405c62ee21068b0e286232d61c08714241155753d0ccae3fc4590cc0721edc
+    mime: audio/mpeg
+    bytes: 1676251
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16305-1782393144.mp3
+tags:
+  - _futurehistory
+  - _import

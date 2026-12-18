@@ -1,0 +1,16 @@
+id: 01m98x3pm11m4d306srhzmdbwv
+type: object:audio
+title: Ehemaliges Busunternehmen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16301-1782392559.mp3
+    path: files/25/6a/256a856f30f3372344c332a4463539d8df232f239962dd30653547efbc065a92/original.mp3
+    sha256: 256a856f30f3372344c332a4463539d8df232f239962dd30653547efbc065a92
+    mime: audio/mpeg
+    bytes: 1035355
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16301-1782392559.mp3
+tags:
+  - _futurehistory
+  - _import

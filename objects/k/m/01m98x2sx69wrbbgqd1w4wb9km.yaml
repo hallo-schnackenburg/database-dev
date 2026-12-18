@@ -1,0 +1,20 @@
+id: 01m98x2sx69wrbbgqd1w4wb9km
+type: object:image
+title: Hof auf einer Wurt
+date: "1887"
+caption: Hof auf einer Wurt, 1887
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Hof%20Nr.%201/45961
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15732-1765996099.jpeg
+    path: files/8a/ca/8aca976c0e75f887765e84b2e9399629aa94ea77a5a92a132cccc7cc6426f49f/original.jpg
+    sha256: 8aca976c0e75f887765e84b2e9399629aa94ea77a5a92a132cccc7cc6426f49f
+    mime: image/jpeg
+    bytes: 306431
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15732-1765996099.jpeg
+tags:
+  - _futurehistory
+  - _import

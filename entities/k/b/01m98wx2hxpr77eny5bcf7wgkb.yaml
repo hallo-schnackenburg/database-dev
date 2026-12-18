@@ -1,0 +1,10 @@
+id: 01m98wx2hxpr77eny5bcf7wgkb
+type: place:other
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Böser Ort
+location:
+  lat: 53.046885
+  lon: 11.548071
+tags:
+  - _futurehistory
+  - _import

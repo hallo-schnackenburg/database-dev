@@ -1,0 +1,16 @@
+id: 01m98x0r8jv2m65ddyaaazak08
+type: object:audio
+title: Die zwei Eichen (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16249-1782378193.mp3
+    path: files/b7/1d/b71da88b9065237b83741790efd4b8a16c929312bed65cddeff6f3a76b874491/original.mp3
+    sha256: b71da88b9065237b83741790efd4b8a16c929312bed65cddeff6f3a76b874491
+    mime: audio/mpeg
+    bytes: 786138
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16249-1782378193.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x0rz5hpe8zaktzkz270wz
+type: object:image
+title: Grenzanlage
+date: "2024"
+caption: Grenzanlage, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14756-1735989295.jpg
+    path: files/af/80/af808b25b3ecd371b7f1e1be877120e199944c234c1ff5d782f6be2e32508f37/original.jpg
+    sha256: af808b25b3ecd371b7f1e1be877120e199944c234c1ff5d782f6be2e32508f37
+    mime: image/jpeg
+    bytes: 5097979
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14756-1735989295.jpg
+tags:
+  - _futurehistory
+  - _import

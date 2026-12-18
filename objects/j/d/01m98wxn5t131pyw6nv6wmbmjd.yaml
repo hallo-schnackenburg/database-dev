@@ -1,0 +1,16 @@
+id: 01m98wxn5t131pyw6nv6wmbmjd
+type: object:audio
+title: Amtshaus (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16197-1782293651.mp3
+    path: files/f4/30/f430bffc872585c68c249debfd1a0947d6f16094ba3fa4474b92713261de1d54/original.mp3
+    sha256: f430bffc872585c68c249debfd1a0947d6f16094ba3fa4474b92713261de1d54
+    mime: audio/mpeg
+    bytes: 1711579
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16197-1782293651.mp3
+tags:
+  - _futurehistory
+  - _import

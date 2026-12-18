@@ -1,0 +1,16 @@
+id: 01m98x4akgp8hcy2n6y20j0rwr
+type: object:audio
+title: ELBE-TAG Schnackenburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16241-1782326637.mp3
+    path: files/fb/09/fb09c76c1b036e5d23cff43a52ab5de968875499167f5375a296e27eadeadbde/original.mp3
+    sha256: fb09c76c1b036e5d23cff43a52ab5de968875499167f5375a296e27eadeadbde
+    mime: audio/mpeg
+    bytes: 6603031
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16241-1782326637.mp3
+tags:
+  - _futurehistory
+  - _import

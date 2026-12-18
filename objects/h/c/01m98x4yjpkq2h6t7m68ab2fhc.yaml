@@ -1,0 +1,20 @@
+id: 01m98x4yjpkq2h6t7m68ab2fhc
+type: object:image
+title: Bohrprofil
+date: "1970"
+caption: Bohrprofil, 1970
+credit: © Landesamt für Bergbau, Energie und Geologie Niedersachsen (Alle Rechte vorbehalten)
+original:
+  uri: https://nibis.lbeg.de/DetailSeitenKartenserver/DetailseitenBohrsaeulenGeodin/Bohrungsseite.aspx?BID=2935HY0032&Seite=1&ART=BDN
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15965-1770575835.png
+    path: files/f8/37/f8377e5615cfc0a76b49a0daa4e5224aeea782c3754fc456ffe74b209f19ee7d/original.png
+    sha256: f8377e5615cfc0a76b49a0daa4e5224aeea782c3754fc456ffe74b209f19ee7d
+    mime: image/png
+    bytes: 2137080
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15965-1770575835.png
+tags:
+  - _futurehistory
+  - _import

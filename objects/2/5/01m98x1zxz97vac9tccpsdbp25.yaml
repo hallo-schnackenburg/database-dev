@@ -1,0 +1,18 @@
+id: 01m98x1zxz97vac9tccpsdbp25
+type: object:image
+title: Schnackenburg
+date: "1845"
+caption: Schnackenburg, 1845
+credit: "© Der Elbstrom in 156 Tafeln, Foto: Robert Bürger (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15423-1761136209.jpg
+    path: files/44/f2/44f25ad7e816f8e3cce041e1231979c3a360e3509daddcb2d5e4ce1d9561bc8e/original.jpg
+    sha256: 44f25ad7e816f8e3cce041e1231979c3a360e3509daddcb2d5e4ce1d9561bc8e
+    mime: image/jpeg
+    bytes: 2949640
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15423-1761136209.jpg
+tags:
+  - _futurehistory
+  - _import

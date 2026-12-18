@@ -1,0 +1,20 @@
+id: 01m98x0fsbkppq4n67sy12zr9v
+type: object:image
+title: Ehemalige Sparkasse
+date: "2020"
+caption: Ehemalige Sparkasse, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30879282/4/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14729-1735717612.jpg
+    path: files/a2/7c/a27c2f08e79aa8079dcdf6d34da5f96f4d79ef4537b0045a8152dc87849c702a/original.jpg
+    sha256: a27c2f08e79aa8079dcdf6d34da5f96f4d79ef4537b0045a8152dc87849c702a
+    mime: image/jpeg
+    bytes: 1399244
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14729-1735717612.jpg
+tags:
+  - _futurehistory
+  - _import

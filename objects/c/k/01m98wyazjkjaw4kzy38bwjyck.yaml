@@ -1,0 +1,18 @@
+id: 01m98wyazjkjaw4kzy38bwjyck
+type: object:image
+title: Handelshaus Dornblüth
+date: "2024"
+caption: Handelshaus Dornblüth, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14553-1734963094.jpg
+    path: files/5b/b1/5bb1b38984761dbebcda23ed2e706969f661c5bf9f0ebda03b9de3fc98f24d71/original.jpg
+    sha256: 5bb1b38984761dbebcda23ed2e706969f661c5bf9f0ebda03b9de3fc98f24d71
+    mime: image/jpeg
+    bytes: 3654767
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14553-1734963094.jpg
+tags:
+  - _futurehistory
+  - _import

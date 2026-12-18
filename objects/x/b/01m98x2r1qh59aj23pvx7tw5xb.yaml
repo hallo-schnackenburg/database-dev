@@ -1,0 +1,20 @@
+id: 01m98x2r1qh59aj23pvx7tw5xb
+type: object:image
+title: Das Querdielenhaus
+date: "2020"
+caption: Das Querdielenhaus, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (Alle Rechte vorbehalten)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30879817/2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15726-1765990543.jpg
+    path: files/c1/56/c15678df44992bdb28a0f72970bc5477907e2e8e87b1235d0de348f6c2f1811a/original.jpg
+    sha256: c15678df44992bdb28a0f72970bc5477907e2e8e87b1235d0de348f6c2f1811a
+    mime: image/jpeg
+    bytes: 1668376
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15726-1765990543.jpg
+tags:
+  - _futurehistory
+  - _import

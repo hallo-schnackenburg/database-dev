@@ -1,0 +1,18 @@
+id: 01m98x3dsr1ed3v768s8re0205
+type: object:image
+title: Der Aland
+date: "2025"
+caption: Der Aland, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15794-1766757522.jpg
+    path: files/04/15/0415ac51235af2b8f19310dabc857b9895f113dbadd0bca97937421d252b69a5/original.jpg
+    sha256: 0415ac51235af2b8f19310dabc857b9895f113dbadd0bca97937421d252b69a5
+    mime: image/jpeg
+    bytes: 2176842
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15794-1766757522.jpg
+tags:
+  - _futurehistory
+  - _import

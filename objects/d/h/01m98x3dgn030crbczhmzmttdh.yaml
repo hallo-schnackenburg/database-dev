@@ -1,0 +1,20 @@
+id: 01m98x3dgn030crbczhmzmttdh
+type: object:image
+title: Der Aland
+date: "1940"
+caption: Der Aland, 1940
+credit: "© Deutsche Digitale Bibliothek, Foto: Johannes Mühler (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.deutsche-digitale-bibliothek.de/item/U55V6KWHAMYVWI3NK3KS22IMQGUEPP7U
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15764-1766472113.jpg
+    path: files/fc/08/fc08a58d680e96bf7e43fd1947f0899a586ae6c73e4640dd9a342568acc12cc3/original.jpg
+    sha256: fc08a58d680e96bf7e43fd1947f0899a586ae6c73e4640dd9a342568acc12cc3
+    mime: image/jpeg
+    bytes: 329580
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15764-1766472113.jpg
+tags:
+  - _futurehistory
+  - _import

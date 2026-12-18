@@ -1,0 +1,18 @@
+id: 01m98x33e517a7pmsz8yy92s67
+type: object:image
+title: Aussichtsturm
+date: "2025"
+caption: Aussichtsturm, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15747-1766410733.jpg
+    path: files/40/da/40da6e6d5714bbcdf62a7bc0c2a7ff2520f83a361a0aba29cc51a16798b48e23/original.jpg
+    sha256: 40da6e6d5714bbcdf62a7bc0c2a7ff2520f83a361a0aba29cc51a16798b48e23
+    mime: image/jpeg
+    bytes: 227102
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15747-1766410733.jpg
+tags:
+  - _futurehistory
+  - _import

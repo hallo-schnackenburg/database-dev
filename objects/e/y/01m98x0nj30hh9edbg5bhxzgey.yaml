@@ -1,0 +1,18 @@
+id: 01m98x0nj30hh9edbg5bhxzgey
+type: object:image
+title: Schmiede Gernecke
+date: "2024"
+caption: Schmiede Gernecke, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14754-1735831263.jpg
+    path: files/fe/04/fe04f2673c72548c431b1a5f4c2654de00eadb8b63760f2b1166f5114cc6118b/original.jpg
+    sha256: fe04f2673c72548c431b1a5f4c2654de00eadb8b63760f2b1166f5114cc6118b
+    mime: image/jpeg
+    bytes: 3200070
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14754-1735831263.jpg
+tags:
+  - _futurehistory
+  - _import

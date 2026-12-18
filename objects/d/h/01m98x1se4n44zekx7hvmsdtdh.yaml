@@ -1,0 +1,18 @@
+id: 01m98x1se4n44zekx7hvmsdtdh
+type: object:image
+title: Stadtwappen
+date: "1929"
+caption: Stadtwappen, 1929
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15334-1759778292.jpg
+    path: files/ad/ee/adee8fc2bb5833fbd371a703cbb3308f70a552dfb66fa8e16722295855c4cdec/original.jpg
+    sha256: adee8fc2bb5833fbd371a703cbb3308f70a552dfb66fa8e16722295855c4cdec
+    mime: image/jpeg
+    bytes: 812789
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15334-1759778292.jpg
+tags:
+  - _futurehistory
+  - _import

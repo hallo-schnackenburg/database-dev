@@ -1,0 +1,20 @@
+id: 01m98x2ng5bf6da9547ca75xfb
+type: object:image
+title: Das Hallenhaus
+date: "1752"
+caption: Das Hallenhaus, 1752
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Niederdeutsches%20Hallenhaus/26527
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15717-1765985591.jpeg
+    path: files/5d/01/5d01d0d847e9da0dea39f9daa3af8613fb8797e40bbb01721567edc55508ebc9/original.jpg
+    sha256: 5d01d0d847e9da0dea39f9daa3af8613fb8797e40bbb01721567edc55508ebc9
+    mime: image/jpeg
+    bytes: 501805
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15717-1765985591.jpeg
+tags:
+  - _futurehistory
+  - _import

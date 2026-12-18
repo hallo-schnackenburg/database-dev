@@ -1,0 +1,18 @@
+id: 01m98x1pf1hsyywm683jsakv8r
+type: object:image
+title: Johann de Snakenburch
+date: "1218"
+caption: Johann de Snakenburch, 1218
+credit: (Alle Rechte vorbehalten)
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15314-1758819672.jpg
+    path: files/e7/04/e7047ed5494353ad5f7ae41a1f6037dee51c170ecfa2c67b3e6c3b90245979da/original.jpg
+    sha256: e7047ed5494353ad5f7ae41a1f6037dee51c170ecfa2c67b3e6c3b90245979da
+    mime: image/jpeg
+    bytes: 166099
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15314-1758819672.jpg
+tags:
+  - _futurehistory
+  - _import

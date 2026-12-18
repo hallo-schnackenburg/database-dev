@@ -1,0 +1,18 @@
+id: 01m98x559stmd4fzsneyq3t18h
+type: object:image
+title: Somogyfajsz
+date: "1993"
+caption: Somogyfajsz, 1993
+credit: "Foto: unbekannt (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-16329-1783017874.jpg
+    path: files/ef/14/ef1460c02aca5b43f6cb1478f278b44a4d2e1869e74f5e421d485e8dc39d3c40/original.jpg
+    sha256: ef1460c02aca5b43f6cb1478f278b44a4d2e1869e74f5e421d485e8dc39d3c40
+    mime: image/jpeg
+    bytes: 129189
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-16329-1783017874.jpg
+tags:
+  - _futurehistory
+  - _import

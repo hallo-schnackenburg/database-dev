@@ -1,0 +1,16 @@
+id: 01m98x2jdk2vf9yenmrp5eb260
+type: object:audio
+title: Der "Böse Ort" (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16288-1782389979.mp3
+    path: files/81/fd/81fd0bf95102bb9e651bf0e195226e18c491aae5dd00eec9fb03328a03ecab1d/original.mp3
+    sha256: 81fd0bf95102bb9e651bf0e195226e18c491aae5dd00eec9fb03328a03ecab1d
+    mime: audio/mpeg
+    bytes: 2294107
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16288-1782389979.mp3
+tags:
+  - _futurehistory
+  - _import

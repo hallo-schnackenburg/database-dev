@@ -1,0 +1,16 @@
+id: 01m98x4htn24hbnykf8tfcw1a2
+type: object:audio
+title: Grenzsicherungsboot G 718 (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16311-1782394152.mp3
+    path: files/27/c8/27c80e5b3b261d714b875e08cffbb1604c198007b6b65c7fa265d3ac2192c164/original.mp3
+    sha256: 27c80e5b3b261d714b875e08cffbb1604c198007b6b65c7fa265d3ac2192c164
+    mime: audio/mpeg
+    bytes: 4809691
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16311-1782394152.mp3
+tags:
+  - _futurehistory
+  - _import

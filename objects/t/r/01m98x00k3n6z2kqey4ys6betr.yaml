@@ -1,0 +1,20 @@
+id: 01m98x00k3n6z2kqey4ys6betr
+type: object:image
+title: Grenzsicherungsanlagen
+date: "1980"
+caption: Grenzsicherungsanlagen, 1980
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/DDR-Grenzbefestigungen%20im%20Raum%20Gummern%20B%C3%B6hmenzien/53485
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14698-1735493448.jpeg
+    path: files/34/f9/34f96c54926f03f41172c2ca8183a116ea409532478ca0bdf814e6313824105e/original.jpg
+    sha256: 34f96c54926f03f41172c2ca8183a116ea409532478ca0bdf814e6313824105e
+    mime: image/jpeg
+    bytes: 589841
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14698-1735493448.jpeg
+tags:
+  - _futurehistory
+  - _import

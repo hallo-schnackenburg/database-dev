@@ -1,0 +1,20 @@
+id: 01m98x4stjx7w34tygjbzyda6j
+type: object:image
+title: '"Das stille Ende"'
+date: "1982"
+caption: '"Das stille Ende", 1982'
+credit: © Niedersächsisches Landesamt für Denkmalpflege (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Hof%20Nr.%204/47433
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15962-1770237086.jpeg
+    path: files/74/7c/747cc1940f7b078e19cd9497773e5c9a4db5aacd1507fdbe1b0469ff1d6f8852/original.jpg
+    sha256: 747cc1940f7b078e19cd9497773e5c9a4db5aacd1507fdbe1b0469ff1d6f8852
+    mime: image/jpeg
+    bytes: 515909
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15962-1770237086.jpeg
+tags:
+  - _futurehistory
+  - _import

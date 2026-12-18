@@ -1,0 +1,20 @@
+id: 01m98x0h3nbft0syjsbdybvae1
+type: object:image
+title: Ehemalige Böttcherei
+date: "2020"
+caption: Ehemalige Böttcherei, 2020
+credit: "© Denkmalatlas Niedersachsen, Foto: Jakob Kayser (CC BY-SA)"
+original:
+  uri: https://denkmalatlas.niedersachsen.de/viewer/metadata/30878607/2/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14759-1736089561.jpg
+    path: files/b4/44/b4441a76182d978371cc647b90982c7c402933b424d335cfc4f7433e7d135a8c/original.jpg
+    sha256: b4441a76182d978371cc647b90982c7c402933b424d335cfc4f7433e7d135a8c
+    mime: image/jpeg
+    bytes: 226832
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14759-1736089561.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98x117375mb9hzemar73be9
+type: object:audio
+title: Bockwindmühle (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16255-1782379513.mp3
+    path: files/21/c8/21c84f7dcb78bc9561e253dfe8bd0e417fbf21537f03acab48a129c265198b47/original.mp3
+    sha256: 21c84f7dcb78bc9561e253dfe8bd0e417fbf21537f03acab48a129c265198b47
+    mime: audio/mpeg
+    bytes: 433867
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16255-1782379513.mp3
+tags:
+  - _futurehistory
+  - _import

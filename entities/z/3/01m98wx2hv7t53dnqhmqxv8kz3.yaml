@@ -1,0 +1,10 @@
+id: 01m98wx2hv7t53dnqhmqxv8kz3
+type: place:building:other_building
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Ziegelei
+location:
+  lat: 53.0404
+  lon: 11.54828
+tags:
+  - _futurehistory
+  - _import

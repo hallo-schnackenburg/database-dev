@@ -1,0 +1,16 @@
+id: 01m98x0y67fzpbffed5tga34tb
+type: object:audio
+title: Raddampfer Schnackenburg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16257-1782380185.mp3
+    path: files/54/f7/54f70ee63109c5c0a62a8df1978638b8c9237e5b8cc4a78647df3c3085bf2a2a/original.mp3
+    sha256: 54f70ee63109c5c0a62a8df1978638b8c9237e5b8cc4a78647df3c3085bf2a2a
+    mime: audio/mpeg
+    bytes: 1099963
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16257-1782380185.mp3
+tags:
+  - _futurehistory
+  - _import

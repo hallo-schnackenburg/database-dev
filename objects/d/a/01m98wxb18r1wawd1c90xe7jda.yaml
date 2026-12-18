@@ -1,0 +1,18 @@
+id: 01m98wxb18r1wawd1c90xe7jda
+type: object:image
+title: St.-Nicolai-Kirche
+date: "2024"
+caption: St.-Nicolai-Kirche, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14472-1734089765.jpg
+    path: files/3f/4e/3f4e2adf0d90774b82322302df5556a4348d3c6c04cfedebd5a3a7dfff7630b6/original.jpg
+    sha256: 3f4e2adf0d90774b82322302df5556a4348d3c6c04cfedebd5a3a7dfff7630b6
+    mime: image/jpeg
+    bytes: 1846823
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14472-1734089765.jpg
+tags:
+  - _futurehistory
+  - _import

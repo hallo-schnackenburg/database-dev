@@ -1,0 +1,18 @@
+id: 01m98x4r3x11d2c6152xvfsngv
+type: object:image
+title: Elbüberfahrt 25.12.1989
+credit: "© Herzogtum Lauenburg, Foto: Carina Jahnke (CC BY-SA)"
+original:
+  uri: https://www.herzogtum-lauenburg.de/poi/fahrgastschiff-lueneburger-heide
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15853-1767715696.jpg
+    path: files/83/f8/83f8a87afa84ffdad42714709e578d0701aec7ff46054084a7382a5316a9f3cc/original.jpg
+    sha256: 83f8a87afa84ffdad42714709e578d0701aec7ff46054084a7382a5316a9f3cc
+    mime: image/jpeg
+    bytes: 988289
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15853-1767715696.jpg
+tags:
+  - _futurehistory
+  - _import

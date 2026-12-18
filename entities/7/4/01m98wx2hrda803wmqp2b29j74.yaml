@@ -1,0 +1,10 @@
+id: 01m98wx2hrda803wmqp2b29j74
+type: place:building:shop
+parent: 01m8yrf2vaamnzbwgg7qd9dxkd
+name: Tabakhandel Weber
+location:
+  lat: 53.036511
+  lon: 11.565492
+tags:
+  - _futurehistory
+  - _import

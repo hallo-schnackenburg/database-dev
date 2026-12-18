@@ -1,0 +1,18 @@
+id: 01m98x3pc8mb8pkax7fqvpn86s
+type: object:image
+title: Ehemaliges Busunternehmen
+date: "1998"
+caption: Ehemaliges Busunternehmen, 1998
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15790-1766743408.jpg
+    path: files/2a/da/2adacb4e7c1e435ceb8aded1a335de2209787d8f3df5dc54e260231044e59dbb/original.jpg
+    sha256: 2adacb4e7c1e435ceb8aded1a335de2209787d8f3df5dc54e260231044e59dbb
+    mime: image/jpeg
+    bytes: 209350
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15790-1766743408.jpg
+tags:
+  - _futurehistory
+  - _import

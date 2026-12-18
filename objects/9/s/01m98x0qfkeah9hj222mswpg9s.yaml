@@ -1,0 +1,16 @@
+id: 01m98x0qfkeah9hj222mswpg9s
+type: object:audio
+title: Schmiede Gernecke (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16250-1782378369.mp3
+    path: files/c2/8b/c28b7a5b8f549c866e8f0a1ad780aec1dc514664a7708c8aed85e2ade54efc9f/original.mp3
+    sha256: c28b7a5b8f549c866e8f0a1ad780aec1dc514664a7708c8aed85e2ade54efc9f
+    mime: audio/mpeg
+    bytes: 955866
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16250-1782378369.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,16 @@
+id: 01m98wxtkkvfy4he5c5yj8867v
+type: object:audio
+title: Gasthaus Porath (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16201-1782295815.mp3
+    path: files/f9/68/f968634b7a1eb141ca43bfd351955592ab05ad8aafc5e966e6b81915838dc361/original.mp3
+    sha256: f968634b7a1eb141ca43bfd351955592ab05ad8aafc5e966e6b81915838dc361
+    mime: audio/mpeg
+    bytes: 1359571
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16201-1782295815.mp3
+tags:
+  - _futurehistory
+  - _import

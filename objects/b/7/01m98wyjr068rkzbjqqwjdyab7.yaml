@@ -1,0 +1,18 @@
+id: 01m98wyjr068rkzbjqqwjdyab7
+type: object:image
+title: Gestrandetes Frachtschiff
+date: "2024"
+caption: Gestrandetes Frachtschiff, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14565-1735050198.jpg
+    path: files/a5/c9/a5c97debc7364e2d34a097a8f85c985c9e15f3966c7580542f4baff9b25cecd2/original.jpg
+    sha256: a5c97debc7364e2d34a097a8f85c985c9e15f3966c7580542f4baff9b25cecd2
+    mime: image/jpeg
+    bytes: 511496
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14565-1735050198.jpg
+tags:
+  - _futurehistory
+  - _import

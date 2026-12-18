@@ -1,0 +1,20 @@
+id: 01m98x40mp4z43wx2ryvjd9ywq
+type: object:image
+title: Hans-Georg Lemme
+date: "1974"
+caption: Hans-Georg Lemme, 1974
+credit: © Privat (Alle Rechte vorbehalten)
+original:
+  uri: https://todesopfer.eiserner-vorhang.de/article/201-hans-georg-lemme/
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15807-1766852648.jpg
+    path: files/c0/ce/c0ce55147e56fd8cf4dc101fe6f19fbdd6945016ecf530c22b2513c081cfe1fc/original.jpg
+    sha256: c0ce55147e56fd8cf4dc101fe6f19fbdd6945016ecf530c22b2513c081cfe1fc
+    mime: image/jpeg
+    bytes: 2467877
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15807-1766852648.jpg
+tags:
+  - _futurehistory
+  - _import

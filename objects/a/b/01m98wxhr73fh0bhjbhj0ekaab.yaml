@@ -1,0 +1,20 @@
+id: 01m98wxhr73fh0bhjbhj0ekaab
+type: object:image
+title: Marktplatz
+date: "1920"
+caption: Marktplatz, 1920
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendland-archiv.de/details/Marktplatz/41048
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14478-1734252780.jpeg
+    path: files/86/ab/86ab1317d3811aaf2cc0114f27b4bd93763a6e239be5947ecab0a7d195a5358b/original.jpg
+    sha256: 86ab1317d3811aaf2cc0114f27b4bd93763a6e239be5947ecab0a7d195a5358b
+    mime: image/jpeg
+    bytes: 607834
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14478-1734252780.jpeg
+tags:
+  - _futurehistory
+  - _import

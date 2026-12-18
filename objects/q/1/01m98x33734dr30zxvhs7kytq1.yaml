@@ -1,0 +1,20 @@
+id: 01m98x33734dr30zxvhs7kytq1
+type: object:image
+title: Aussichtsturm
+date: "1978"
+caption: Aussichtsturm, 1978
+credit: "© Wendland-Archiv, Foto: Torsten Schoepe (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Hochwasser%20im%20Hafen%20von%20Schnackenburg/40128
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15744-1766410733.jpeg
+    path: files/52/7c/527c3d8f59993ee92b11076cdba4735aa38a75a37409fa5884d624f87c72705e/original.jpg
+    sha256: 527c3d8f59993ee92b11076cdba4735aa38a75a37409fa5884d624f87c72705e
+    mime: image/jpeg
+    bytes: 302900
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15744-1766410733.jpeg
+tags:
+  - _futurehistory
+  - _import

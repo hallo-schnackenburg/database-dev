@@ -1,0 +1,20 @@
+id: 01m98x16hzhweh751rf9nk119c
+type: object:image
+title: Schnackenburg
+date: "1754"
+caption: Schnackenburg, 1754
+credit: © Archivinformationssystem Niedersachsen und Bremen (CC BY-NC-SA)
+original:
+  uri: https://www.arcinsys.niedersachsen.de/arcinsys/digitalisatViewer.action?detailid=v4543002&selectId=12754158
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15049-1742711260.jpg
+    path: files/ff/10/ff1064dcc42a0af8bc29e7c25de2ea38219a2198d8a072b6e083cf070bd20b3c/original.jpg
+    sha256: ff1064dcc42a0af8bc29e7c25de2ea38219a2198d8a072b6e083cf070bd20b3c
+    mime: image/jpeg
+    bytes: 945687
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15049-1742711260.jpg
+tags:
+  - _futurehistory
+  - _import

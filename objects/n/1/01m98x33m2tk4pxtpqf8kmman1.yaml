@@ -1,0 +1,16 @@
+id: 01m98x33m2tk4pxtpqf8kmman1
+type: object:audio
+title: Aussichtsturm (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16300-1782391761.mp3
+    path: files/12/fe/12fef1d1c5062a3e7060181e25cf0a47bb597b23cd1d768ef1816956a5caf6dd/original.mp3
+    sha256: 12fef1d1c5062a3e7060181e25cf0a47bb597b23cd1d768ef1816956a5caf6dd
+    mime: audio/mpeg
+    bytes: 1007323
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16300-1782391761.mp3
+tags:
+  - _futurehistory
+  - _import

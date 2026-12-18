@@ -1,0 +1,18 @@
+id: 01m98x30z6vt3jzb7pv9zwt8mx
+type: object:image
+title: Jüdischer Friedhof
+date: "1836"
+caption: Jüdischer Friedhof, 1836
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15738-1766324561.jpg
+    path: files/82/63/8263182f0cdb63500b553e3f65716dcea3cba7e2a3579d95a3a631448b89f77f/original.jpg
+    sha256: 8263182f0cdb63500b553e3f65716dcea3cba7e2a3579d95a3a631448b89f77f
+    mime: image/jpeg
+    bytes: 2859478
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15738-1766324561.jpg
+tags:
+  - _futurehistory
+  - _import

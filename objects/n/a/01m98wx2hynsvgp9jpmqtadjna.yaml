@@ -1,0 +1,20 @@
+id: 01m98wx2hynsvgp9jpmqtadjna
+type: object:image
+title: Apotheke
+date: "1900"
+caption: Apotheke, 1900
+credit: © Wendland-Archiv (Alle Rechte vorbehalten)
+original:
+  uri: https://www.wendlandarchiv.de/details/Schnackenburg%20a.%20d.%20Elbe/12645
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-14433-1733764745.jpg
+    path: files/87/d7/87d7e22275b4639c26f7ccc351038d124ad5477a11a83cc9afdc483285bacec8/original.jpg
+    sha256: 87d7e22275b4639c26f7ccc351038d124ad5477a11a83cc9afdc483285bacec8
+    mime: image/jpeg
+    bytes: 233057
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-14433-1733764745.jpg
+tags:
+  - _futurehistory
+  - _import

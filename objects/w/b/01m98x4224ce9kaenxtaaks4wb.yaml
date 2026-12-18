@@ -1,0 +1,20 @@
+id: 01m98x4224ce9kaenxtaaks4wb
+type: object:image
+title: Reinhard Dahms
+date: "1966"
+caption: Reinhard Dahms, 1966
+credit: "© Wendland-Archiv, Foto: Otto Kiehn (Alle Rechte vorbehalten)"
+original:
+  uri: https://www.wendland-archiv.de/details/Bau%20des%20Doppelzauns%20an%20der%20DDR-Grenze%201971/17103
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15808-1766854186.jpeg
+    path: files/15/55/155512a0ffe8e14b288e7c264f69d1ecea1a4cbf26ec64532c242c789ad73f36/original.jpg
+    sha256: 155512a0ffe8e14b288e7c264f69d1ecea1a4cbf26ec64532c242c789ad73f36
+    mime: image/jpeg
+    bytes: 344988
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15808-1766854186.jpeg
+tags:
+  - _futurehistory
+  - _import

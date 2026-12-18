@@ -1,0 +1,10 @@
+id: 01m98wx2htckbqvt4vd51e1xqc
+type: place:street
+parent: 01m8yrf2vandsmcjacjpqca53b
+name: Alter Postweg
+location:
+  lat: 53.043806
+  lon: 11.521402
+tags:
+  - _futurehistory
+  - _import

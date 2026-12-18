@@ -1,0 +1,16 @@
+id: 01m98wz6y5v6537w3y4gavpvyg
+type: object:audio
+title: Schuster Grömöller (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16224-1782306983.mp3
+    path: files/23/79/23799d91dd444dab24f8848cec0d9c3c9bb424880bd11f4b1b210f6a91bd474a/original.mp3
+    sha256: 23799d91dd444dab24f8848cec0d9c3c9bb424880bd11f4b1b210f6a91bd474a
+    mime: audio/mpeg
+    bytes: 335707
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16224-1782306983.mp3
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,20 @@
+id: 01m98x2fadm71pt3e0axnfpz4m
+type: object:image
+title: "[ˈʃnaːkənˌbʊʁk]"
+date: "1600"
+caption: "[ˈʃnaːkənˌbʊʁk], 1600"
+credit: © Archivinformationssystem Niedersachsen und Bremen (CC BY-ND)
+original:
+  uri: https://www.arcinsys.niedersachsen.de/arcinsys/detailAction.action?detailid=v8171483&icomefrom=search
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15666-1765213503.jpg
+    path: files/69/d1/69d1e464727b494dcd93152fb933670a0fedaaba87c624bb3eb150a36f017932/original.jpg
+    sha256: 69d1e464727b494dcd93152fb933670a0fedaaba87c624bb3eb150a36f017932
+    mime: image/jpeg
+    bytes: 204018
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15666-1765213503.jpg
+tags:
+  - _futurehistory
+  - _import

@@ -1,0 +1,18 @@
+id: 01m98x21jgngrc4awy31j1kpjk
+type: object:image
+title: Schnackenburg
+date: "2025"
+caption: Schnackenburg, 2025
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-15430-1761136209.jpg
+    path: files/c2/c1/c2c1ef1561862760eca044cee085376f51d8061f7e5fd554de9d43e245de750d/original.jpg
+    sha256: c2c1ef1561862760eca044cee085376f51d8061f7e5fd554de9d43e245de750d
+    mime: image/jpeg
+    bytes: 552968
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-15430-1761136209.jpg
+tags:
+  - _futurehistory
+  - _import

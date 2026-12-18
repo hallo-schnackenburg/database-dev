@@ -1,0 +1,16 @@
+id: 01m98x05ypc4wgr7rk9gzj8e3g
+type: object:audio
+title: 300-jährige Baugeschichte (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16239-1782325523.mp3
+    path: files/72/9f/729f9cddb19335091bbed901ceeba34cb3d9bdf0791638a450b98d63939b19b1/original.mp3
+    sha256: 729f9cddb19335091bbed901ceeba34cb3d9bdf0791638a450b98d63939b19b1
+    mime: audio/mpeg
+    bytes: 1024321
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16239-1782325523.mp3
+tags:
+  - _futurehistory
+  - _import

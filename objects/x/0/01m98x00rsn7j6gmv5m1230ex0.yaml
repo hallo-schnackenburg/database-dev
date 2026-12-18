@@ -1,0 +1,18 @@
+id: 01m98x00rsn7j6gmv5m1230ex0
+type: object:image
+title: Grenzsicherungsanlagen
+date: "2024"
+caption: Grenzsicherungsanlagen, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14699-1735493448.jpg
+    path: files/20/de/20de05198fd66ee9850fb634d40cf4460fd097d938b41e77017e5f56e358b997/original.jpg
+    sha256: 20de05198fd66ee9850fb634d40cf4460fd097d938b41e77017e5f56e358b997
+    mime: image/jpeg
+    bytes: 3347619
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14699-1735493448.jpg
+tags:
+  - _futurehistory
+  - _import

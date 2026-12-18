@@ -1,0 +1,18 @@
+id: 01m98x2xb3m61rkh2gx5zrnyvt
+type: object:image
+title: Gütemessstelle
+date: "1978"
+caption: Gütemessstelle, 1978
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-15734-1766236956.jpg
+    path: files/27/20/2720bff131fcca79ebca5f6358bd53efaf59310b45fb54dd48d12dcbafbb8627/original.jpg
+    sha256: 2720bff131fcca79ebca5f6358bd53efaf59310b45fb54dd48d12dcbafbb8627
+    mime: image/jpeg
+    bytes: 3208978
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-15734-1766236956.jpg
+tags:
+  - _futurehistory
+  - _import

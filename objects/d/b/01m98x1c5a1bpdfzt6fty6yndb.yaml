@@ -1,0 +1,16 @@
+id: 01m98x1c5a1bpdfzt6fty6yndb
+type: object:audio
+title: Gewertsweg (Audioguide)
+credit: © Stephan Prieß
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: aa-8354-16262-1782382032.mp3
+    path: files/a6/42/a6423785792f0e8560655ae95e722962673bb0232e30cda075584b6c228ba5f1/original.mp3
+    sha256: a6423785792f0e8560655ae95e722962673bb0232e30cda075584b6c228ba5f1
+    mime: audio/mpeg
+    bytes: 704683
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-audio/aa-8354-16262-1782382032.mp3
+tags:
+  - _futurehistory
+  - _import

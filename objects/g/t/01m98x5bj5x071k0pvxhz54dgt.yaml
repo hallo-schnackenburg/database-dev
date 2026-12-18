@@ -1,0 +1,16 @@
+id: 01m98x5bj5x071k0pvxhz54dgt
+type: object:image
+title: Zeuge der Teilung
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ap-8354-16339-1783938649.jpg
+    path: files/29/72/2972fd91f72828215d40be353491eb54085c5f5fb9291c299ffcbddde32364d2/original.jpg
+    sha256: 2972fd91f72828215d40be353491eb54085c5f5fb9291c299ffcbddde32364d2
+    mime: image/jpeg
+    bytes: 3622066
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures/ap-8354-16339-1783938649.jpg
+tags:
+  - _futurehistory
+  - _import

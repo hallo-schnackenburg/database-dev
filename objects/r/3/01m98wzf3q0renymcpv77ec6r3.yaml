@@ -1,0 +1,18 @@
+id: 01m98wzf3q0renymcpv77ec6r3
+type: object:image
+title: Holtorf
+date: "2024"
+caption: Holtorf, 2024
+credit: "Foto: Stephan Prieß (Alle Rechte vorbehalten)"
+parent: 01m98wx2hq1n9vqjprg9jqj6rf
+files:
+  - role: main
+    original_name: ao-8354-14668-1735469819.jpg
+    path: files/27/f6/27f6161be7cf7661f90d883caad9951cfe8fd117a667d95102c4a7293c4020ac/original.jpg
+    sha256: 27f6161be7cf7661f90d883caad9951cfe8fd117a667d95102c4a7293c4020ac
+    mime: image/jpeg
+    bytes: 834312
+notes: Importiert von https://www.future-history.eu/sites/default/files/ansicht-pictures-overlay/ao-8354-14668-1735469819.jpg
+tags:
+  - _futurehistory
+  - _import
