@@ -1,3 +1,7 @@
 id: 01ma4mh150w4bbqma38ah5sggy
-type: place
-name: "Dorfgemeinschaftshaus"
+type: place:building
+name: Dorfgemeinschaftshaus Kapern
+address: Dorfstraße 24, 29493 Schnackenburg
+location:
+  lat: 53.0175568
+  lon: 11.5344111
