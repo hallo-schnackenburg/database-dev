@@ -1,0 +1,17 @@
+id: 01m9tpmk892h7wq5kj5487zxf1
+type: place:locality:joint_municipality
+name: "Samtgemeinde Gartow"
+parent: 01m9tpmk84sn5d02pgr8fs69dd
+location:
+  lat: 53.02733
+  lon: 11.51028
+links:
+  - label: Wikipedia
+    url: https://de.wikipedia.org/wiki/Samtgemeinde_Gartow
+tags:
+  - Samtgemeinde
+  - Verwaltung
+  - Landkreis Lüchow-Dannenberg
+description: Samtgemeinde im Landkreis Lüchow-Dannenberg in Niedersachsen. In
+  ihr sind fünf Gemeinden zur Erledigung ihrer Verwaltungsgeschäfte
+  zusammengeschlossen. Der Sitz der Verwaltung liegt im Flecken Gartow.

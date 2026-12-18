@@ -1,8 +1,10 @@
 id: 01m8rsew55x6a8vkshp3cy8ktg
-type: object:image
-title: "1"
-alt: Auftritt in den 1980er Jahren
-caption: Auftritt in den 1980er Jahren
+type: object:image:photo
+title: Gemischter Chor beim Auftritt im Freien
+alt: "Schwarz-weiß-Foto: Ein Chor steht in mehreren Reihen vor einem
+  Backsteinhaus mit weißem Fenster, davor ein Dirigent mit dem Rücken zur
+  Kamera. Links sitzen Personen in Uniformmützen."
+caption: Auftritt des Gemischten Chors Schnackenburg in den 1980er Jahren.
 parent: 01m8rsd21tfn8yat8f7w0hcamt
 files:
   - role: main
@@ -14,3 +16,12 @@ files:
 notes: Importiert von https://schnackenburg.de/wp-content/uploads/1.jpg
 tags:
   - _import
+  - Chor
+  - Vereine
+  - Schnackenburg
+  - Kultur und Veranstaltungen
+  - _huebsch
+description: Das Schwarz-weiß-Foto zeigt einen Chor beim Auftritt im Freien vor
+  einem Backsteingebäude mit Fachwerk. Ein Dirigent steht mit dem Rücken zur
+  Kamera vor den Sängerinnen und Sängern. Es illustriert den Artikel über den
+  Gemischten Chor Schnackenburg und stammt aus den 1980er Jahren.
