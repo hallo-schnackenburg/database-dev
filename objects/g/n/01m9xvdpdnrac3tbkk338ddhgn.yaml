@@ -1,0 +1,30 @@
+id: "01m9xvdpdnrac3tbkk338ddhgn"
+type: "object:image"
+title: Bierstand mit Otto und Stephan
+parent: "01m9vewhnhfacrf9wy936zb0ax"
+owner: "01m9xqdttng9a1jjwyc2tqchqk"
+tags:
+  - "_upload"
+  - "_link:wbh6m8pr"
+files:
+  - role: "main"
+    original_name: "WhatsApp Image 2026-11-29 at 17.51.45 (2).jpeg"
+    path: "files/62/6c/626c23ad5af9a850984dad824c0b19d0bcc4972971b03f6a14f95b86a3eb\
+      e2a1/original.jpg"
+    sha256: "626c23ad5af9a850984dad824c0b19d0bcc4972971b03f6a14f95b86a3ebe2a1"
+    mime: "image/jpeg"
+    bytes: 345608
+    width: 1600
+    height: 1066
+    variants:
+      - kind: "preview"
+        path: "files/62/6c/626c23ad5af9a850984dad824c0b19d0bcc4972971b03f6a14f95b86a3eb\
+          e2a1/preview-400.1b04c62ade84.jpg"
+        sha256: "1b04c62ade84658258a984f05b15fae14d64c8a55ab83f58996c3f695e13d1c4"
+        mime: "image/jpeg"
+        bytes: 44998
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "1"
