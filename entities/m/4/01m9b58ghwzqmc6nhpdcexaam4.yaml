@@ -1,0 +1,12 @@
+id: 01m9b58ghwzqmc6nhpdcexaam4
+type: event
+parent: 01m9b0h4t41pxn59axzy9d2w3g
+name: Verkündigung der neuen Majestäten
+tags:
+  - Schützenfest
+description: "Teil des Schützenfests Schnackenburg: Verkündigung der neuen Majestäten."
+within:
+  day: 2
+  start: 17:00
+places:
+  - 01m9b580rhy3cs5gkeddkdmgek
