@@ -1,0 +1,28 @@
+id: "01maavh5s91pa42sget707k9vz"
+type: "object:image"
+title: "Stream-Test"
+license: "cc_by"
+parent: "01maav5z7q5tyq8dep4ws58a5h"
+owner: "01maav5z7qm9d6qwx5kb8mqsm0"
+tags:
+  - "_upload"
+files:
+  - role: "main"
+    original_name: "stream-test.jpg"
+    path: "files/e4/fa/e4fa95575399ca8d27a3f3d06b1ebd6e68972f922d9192b18a5c7d495ea36971/original.jpg"
+    sha256: "e4fa95575399ca8d27a3f3d06b1ebd6e68972f922d9192b18a5c7d495ea36971"
+    mime: "image/jpeg"
+    bytes: 33193
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/e4/fa/e4fa95575399ca8d27a3f3d06b1ebd6e68972f922d9192b18a5c7d495ea36971/preview-400.4fed3c44844d.jpg"
+        sha256: "4fed3c44844d299617d1cd728b367c7d6cf77fc13762e0efa5ac072e44b9a35f"
+        mime: "image/jpeg"
+        bytes: 4039
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "1"
