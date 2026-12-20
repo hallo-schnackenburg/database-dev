@@ -1,3 +1,8 @@
 id: 01m8yrf2vattp60gexpry9ayvq
-type: place
+type: place:square
 name: Marktplatz
+parent: 01maa7nvebdge0y95ds7a0bete
+location:
+  lat: 53.0370404
+  lon: 11.5670553
+address: Am Markt, 29493 Schnackenburg
