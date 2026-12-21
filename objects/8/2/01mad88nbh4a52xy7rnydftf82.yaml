@@ -1,0 +1,29 @@
+id: "01mad88nbh4a52xy7rnydftf82"
+type: "object:image"
+title: "Album"
+license: "cc_by"
+parent: "0000000000000000000000test"
+uploaded:
+  at: "2026-12-21"
+  link: "e2e"
+  batch: "edc92475c5e7963561b219ec66655449"
+files:
+  - role: "main"
+    original_name: "Album.jpg"
+    path: "files/a7/7f/a77fa716c512ded76a64bd6c96864deb2b4da96beecd2ee6d264490e286b5b1b/original.jpg"
+    sha256: "a77fa716c512ded76a64bd6c96864deb2b4da96beecd2ee6d264490e286b5b1b"
+    mime: "image/jpeg"
+    bytes: 28976
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/a7/7f/a77fa716c512ded76a64bd6c96864deb2b4da96beecd2ee6d264490e286b5b1b/preview-400.8002b9b51527.jpg"
+        sha256: "8002b9b51527b5fc60453191b9c1fc803cdced2f8a2a25c6b8de47ca916418f7"
+        mime: "image/jpeg"
+        bytes: 6061
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
