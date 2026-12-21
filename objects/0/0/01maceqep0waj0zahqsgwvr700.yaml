@@ -1,6 +1,6 @@
 id: "01maceqep0waj0zahqsgwvr700"
 type: "object:image"
-title: "Alter Titel"
+title: Neuer Titel
 license: "cc_by"
 parent: "01macbtzj2xgm2xycrzssr7hye"
 owner: "01macbtzj2cz3hcdv7e887p0dx"
@@ -9,7 +9,8 @@ tags:
 files:
   - role: "main"
     original_name: "Alter Titel.jpg"
-    path: "files/01macbtzj2cz3hcdv7e887p0dx/df97ef82809375409d004051770c716934c3fdffe4a69ca4eff2d1ce55ea4950/original.jpg"
+    path: "files/01macbtzj2cz3hcdv7e887p0dx/df97ef82809375409d004051770c716934c3fdf\
+      fe4a69ca4eff2d1ce55ea4950/original.jpg"
     sha256: "df97ef82809375409d004051770c716934c3fdffe4a69ca4eff2d1ce55ea4950"
     mime: "image/jpeg"
     bytes: 31236
@@ -17,7 +18,8 @@ files:
     height: 800
     variants:
       - kind: "preview"
-        path: "files/01macbtzj2cz3hcdv7e887p0dx/df97ef82809375409d004051770c716934c3fdffe4a69ca4eff2d1ce55ea4950/preview-400.5e0ec64c5f33.jpg"
+        path: "files/01macbtzj2cz3hcdv7e887p0dx/df97ef82809375409d004051770c716934c3fdf\
+          fe4a69ca4eff2d1ce55ea4950/preview-400.5e0ec64c5f33.jpg"
         sha256: "5e0ec64c5f33f4cf94402e5845f8501b54c7c09a1a2c12acd0713bba902b71e0"
         mime: "image/jpeg"
         bytes: 7320
