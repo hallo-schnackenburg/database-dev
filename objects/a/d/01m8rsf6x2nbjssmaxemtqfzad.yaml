@@ -11,6 +11,6 @@ files:
     sha256: 0a9b098ea5dfeff3abc57836c573f1de2359fa7948ce239ac1d556f0a2b86093
     mime: image/jpeg
     bytes: 173952
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Trommler-2017.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Trommler-2017.jpg

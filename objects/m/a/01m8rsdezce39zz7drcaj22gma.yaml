@@ -9,6 +9,6 @@ files:
     sha256: 994821b41ad9e1f7fe380aa8a169d18a7c19649dabcb503699bf91d94cd43fb2
     mime: image/jpeg
     bytes: 95235
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/01/Kanu-fahren_005.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Kanu-fahren_005.jpg

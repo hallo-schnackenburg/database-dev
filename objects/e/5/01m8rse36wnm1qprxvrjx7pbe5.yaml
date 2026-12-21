@@ -11,6 +11,6 @@ files:
     sha256: ac05f41fb04030797d452b0dcf7b7cf64bb1ab7513282e8159cdfa62ac18171d
     mime: image/jpeg
     bytes: 832654
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/01/Drohne_03.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/01/Drohne_03.jpg

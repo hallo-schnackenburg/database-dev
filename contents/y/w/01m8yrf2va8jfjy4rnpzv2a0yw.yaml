@@ -28,9 +28,10 @@ tags:
   - Elbe
   - Natur
   - Schnackenburg
-  - _wp-2017
-  - _import
 objects:
   - 01m8rsdg8srjd0q3kqs1fqevrd
   - 01m8rsdgb83my7net6wmrhsg0z
   - 01m8rsdgdz42wyvy3w4akjq06m
+import:
+  from: wordpress
+  id: "2017"

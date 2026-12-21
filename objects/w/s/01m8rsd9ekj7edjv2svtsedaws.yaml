@@ -11,6 +11,6 @@ files:
     sha256: c3e9e08a322ad165c8f1c2411339b2018ee0f32ee2d87de2c81b63fd82338f74
     mime: image/jpeg
     bytes: 404328
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Zoll_003.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Zoll_003.jpeg

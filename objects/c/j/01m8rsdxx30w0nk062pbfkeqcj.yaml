@@ -11,6 +11,6 @@ files:
     sha256: 5489233eeedc7a73e59f99d49e2d5fb80bfff5a1732262089aa74a85e178e465
     mime: image/jpeg
     bytes: 52975
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-oehlmuehle-web-2.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-oehlmuehle-web-2.jpg

@@ -9,6 +9,6 @@ files:
     sha256: 933b0e552121f664c7b324ab5a59f080320c52c6621b98b3b2a9b50fb0400532
     mime: image/png
     bytes: 125106
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Wappen-neu.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wappen-neu.png

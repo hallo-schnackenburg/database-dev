@@ -9,6 +9,6 @@ files:
     sha256: 5ab3763e2c6835ba6d670bf71e9a3d77951367bef76d892cd96cc4cf6bd4338a
     mime: image/jpeg
     bytes: 13850
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Heidehaus-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Heidehaus-1.jpg

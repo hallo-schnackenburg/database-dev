@@ -11,6 +11,6 @@ files:
     sha256: 508ddf563e54c0a73a35c86c104657e76ef1025179c5255ab1949d1b71aeea73
     mime: image/jpeg
     bytes: 604269
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Buergermeister.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Buergermeister.jpg

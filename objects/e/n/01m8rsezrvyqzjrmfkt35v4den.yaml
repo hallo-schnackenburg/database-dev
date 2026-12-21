@@ -9,6 +9,6 @@ files:
     sha256: 8f8e735a3434baf452cd425991c5cecd1116910281f06054f8a66adc6d0ae9d4
     mime: image/png
     bytes: 49710
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/02/Landfrauen_Programm_01-1.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/02/Landfrauen_Programm_01-1.png

@@ -23,9 +23,9 @@ text:
     Trotz kleiner Veränderungen bleibt das Adventsblasen in Schnackenburg eine feste Größe im vorweihnachtlichen Kalender und bringt die Dorfgemeinschaft in stimmungsvoller Weise zusammen.
 
     ![Schmalzstullen](object:01m8rsd2pbfgg26f6jqtcw80cb)
-tags:
-  - _wp-3314
-  - _import
 objects:
   - 01m8rsd2bx9d2p4h50q6vpwdzx
   - 01m8rsd2pbfgg26f6jqtcw80cb
+import:
+  from: wordpress
+  id: "3314"

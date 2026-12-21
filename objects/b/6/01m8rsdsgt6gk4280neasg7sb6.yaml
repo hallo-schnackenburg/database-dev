@@ -9,6 +9,6 @@ files:
     sha256: f5a1692de58963ed13aa7c913afff9f148909d31e6c13b34a0aaee0aa47ec87f
     mime: image/png
     bytes: 874499
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_003_Priess.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_003_Priess.png

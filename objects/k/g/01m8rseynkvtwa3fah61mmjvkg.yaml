@@ -11,6 +11,6 @@ files:
     sha256: 0f74a062492931e15ef77b658f9576e8c4c91713d5233e377d225323c44bfe33
     mime: image/jpeg
     bytes: 161615
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-1.jpg

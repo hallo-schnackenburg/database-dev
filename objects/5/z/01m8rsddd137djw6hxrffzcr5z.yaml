@@ -11,6 +11,6 @@ files:
     sha256: ccb8373c9b099ad87cdf12f5115fb6b097b70c83bfdc669040b898d359f42eb5
     mime: image/jpeg
     bytes: 138669
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-therme-spruehfunke_MG_0190.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-therme-spruehfunke_MG_0190.jpg

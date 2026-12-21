@@ -11,6 +11,6 @@ files:
     sha256: 04f934c6fb0ea864101ed83f2ebf0e6a1bbac7dcdfc80fd3309503489a00ef69
     mime: image/jpeg
     bytes: 604669
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_01.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/03/Virtueller-Stadtrundgang_01.jpg

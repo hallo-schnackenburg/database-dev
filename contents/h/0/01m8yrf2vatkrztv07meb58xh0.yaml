@@ -34,12 +34,12 @@ text:
     #### Nach der Wiedervereinigung
 
     Mit der Wiedervereinigung Deutschlands endete die Zolltätigkeit in Schnackenburg. Die Zollstation wurde 1990 geschlossen, und viele Beamte verließen die Stadt. Die wirtschaftliche Bedeutung, die der Zoll für Schnackenburg hatte, ging damit verloren. Heute erinnert das Grenzlandmuseum an die Rolle des Zolls während der deutschen Teilung. Exponate wie Uniformen, Ausrüstungsgegenstände und Dokumente zeigen die vielfältigen Aufgaben und Herausforderungen der Zollbeamten in dieser Zeit.
-tags:
-  - _wp-3078
-  - _import
 objects:
   - 01m8rsd9614mrx5jtk4bab9366
   - 01m8rsd9ak610rrnjxz6dzs8va
   - 01m8rsd9ekj7edjv2svtsedaws
   - 01m8rsd9jk3zz3bd8vaaps29we
   - 01m8rsd9qyescwkbw6jt1wb9am
+import:
+  from: wordpress
+  id: "3078"

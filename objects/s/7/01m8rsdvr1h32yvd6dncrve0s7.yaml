@@ -9,6 +9,6 @@ files:
     sha256: 3e7b4852defcb1e502e01268fefbea61f726eee2ff3998fcd0e23e03ee92bc27
     mime: image/jpeg
     bytes: 75925
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Bootshaus.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bootshaus.jpg

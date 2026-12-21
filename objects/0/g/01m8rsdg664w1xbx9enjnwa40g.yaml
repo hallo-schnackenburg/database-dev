@@ -11,6 +11,6 @@ files:
     sha256: 08715047da14653a05aa5f454c734c0bae6e97a2095b9d361bf2fa5abe4a0dee
     mime: image/jpeg
     bytes: 178586
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenbur-natur-reiten-03-web.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenbur-natur-reiten-03-web.jpg

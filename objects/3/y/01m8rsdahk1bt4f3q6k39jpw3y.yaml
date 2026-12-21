@@ -11,6 +11,6 @@ files:
     sha256: c0d98daf866ad1ff2d436dd9b73d90034fa242b9780accdc0142b1f4f8aa5c04
     mime: image/jpeg
     bytes: 3119732
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_8726.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_8726.jpg

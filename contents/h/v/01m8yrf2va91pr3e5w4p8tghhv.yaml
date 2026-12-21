@@ -32,9 +32,10 @@ tags:
   - Schnackenburg
   - schubertiaden
   - Vereine
-  - _wp-2793
-  - _import
 objects:
   - 01m8rsetgpj0epk6eh8ycx3mfq
   - 01m8rsev0zbjh95hx2ty05gdrs
   - 01m8rsebzqdhbxmvf21twzmjb7
+import:
+  from: wordpress
+  id: "2793"

@@ -9,6 +9,6 @@ files:
     sha256: cb2ffbec2f957521005b59fb6d4c611d452ecb62ee55aee2b07a878b9ba84ebb
     mime: image/jpeg
     bytes: 156390
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Koepke_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Koepke_001.jpg

@@ -11,6 +11,6 @@ files:
     sha256: 043a960464479a08e74370371db02cc945c0496cd6bdb8bb593ecac527c15726
     mime: image/jpeg
     bytes: 387696
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/St.-Nicolai-Kirche_001_Fischer.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/St.-Nicolai-Kirche_001_Fischer.jpg

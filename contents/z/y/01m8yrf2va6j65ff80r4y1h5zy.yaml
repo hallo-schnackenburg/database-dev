@@ -44,10 +44,11 @@ tags:
   - Landfrauenverein
   - Schnackenburg
   - Vereine
-  - _wp-2701
-  - _import
 objects:
   - 01m8rseznz4reqg1ajhx6xrm5p
   - 01m8rsezrvyqzjrmfkt35v4den
   - 01m8rsezvr4erh60dt1vcbhjm8
   - 01m8rsde28850ctz33k66zg838
+import:
+  from: wordpress
+  id: "2701"

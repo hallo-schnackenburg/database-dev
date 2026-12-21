@@ -43,15 +43,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Luftaufnahme zeigt eine Ortschaft mit dicht stehenden Häusern,
-  Gärten und Baumgruppen. Ringsum liegen weite, schneebedeckte Felder bis zum
-  Horizont. Das Bild entstand am 5. Januar 2026 mit einer Drohne (DJI) und
-  gehört zu einer Serie von 13 Aufnahmen.
-caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder im
-  Winterlicht."
-alt: Luftbild einer Ortschaft mit Häusern und Bäumen, umgeben von
-  schneebedeckten Feldern unter blauem Himmel mit leichten Wolken.
+description: Die Luftaufnahme zeigt eine Ortschaft mit dicht stehenden Häusern, Gärten und Baumgruppen. Ringsum liegen weite, schneebedeckte Felder bis zum Horizont. Das Bild entstand am 5. Januar 2026 mit einer Drohne (DJI) und gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Häuser und verschneite Felder im Winterlicht."
+alt: Luftbild einer Ortschaft mit Häusern und Bäumen, umgeben von schneebedeckten Feldern unter blauem Himmel mit leichten Wolken.
 tags:
   - Natur
   - Leben im Grünen
-  - _huebsch
+checked:
+  at: 2026-12-20

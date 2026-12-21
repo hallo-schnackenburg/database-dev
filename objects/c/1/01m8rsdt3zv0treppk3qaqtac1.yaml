@@ -9,6 +9,6 @@ files:
     sha256: b4e6870a0cd3560d86733c3465e96b808bc5285b8cea8c30293bd89983002509
     mime: image/jpeg
     bytes: 227042
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Poolzimmer.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Poolzimmer.jpg

@@ -11,6 +11,6 @@ files:
     sha256: 3b431366cd62b012a98da493d9c331277c93beb6e666f041f9e32b742a77d38a
     mime: image/jpeg
     bytes: 2605942
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_6683.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_6683.jpg

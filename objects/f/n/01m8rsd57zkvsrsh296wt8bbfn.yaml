@@ -11,6 +11,6 @@ files:
     sha256: aea45877fcea62989bd4581e734a0aa90efe0a6e28f9c557ea72cd3ec594e902
     mime: image/jpeg
     bytes: 874257
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Historie_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Historie_001.jpg

@@ -9,6 +9,6 @@ files:
     sha256: 66d6869b4b58fe1142a00561a89cea67858f98d662b02f038258728772280f3a
     mime: image/jpeg
     bytes: 602343
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Elbe-5_000.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Elbe-5_000.jpg

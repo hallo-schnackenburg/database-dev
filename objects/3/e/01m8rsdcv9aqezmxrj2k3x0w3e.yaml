@@ -11,6 +11,6 @@ files:
     sha256: cd41e80b975764157ee6844b8cc2f0ba57794b8fd492492e1896404190888856
     mime: image/jpeg
     bytes: 108178
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Aussichtsturm-1-web.jpg

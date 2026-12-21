@@ -50,9 +50,10 @@ tags:
   - Slider
   - Stadtführungen
   - Virtuell
-  - _wp-6349
-  - _import
 objects:
   - 01m8rseftgngywgre88xsawrt2
   - 01m8rsefxcwrhj5h8bfbys6s2f
   - 01m8rseg27st3ygg82hgmcks1b
+import:
+  from: wordpress
+  id: "6349"

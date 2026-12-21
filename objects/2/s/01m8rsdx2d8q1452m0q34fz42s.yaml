@@ -11,6 +11,6 @@ files:
     sha256: ec6527d4d228e5aeb33c6c246f623693f7660afc01bcc5647b7bf051e15211d8
     mime: image/png
     bytes: 626715
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Infrastruktur_001-1.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Infrastruktur_001-1.png

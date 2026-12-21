@@ -58,11 +58,12 @@ tags:
   - Schnackenburg
   - schützenfest
   - Veranstaltungen
-  - _wp-1904
-  - _import
 objects:
   - 01m8rsd9ttx35gsm5fx5s52eh4
   - 01m8rsdahk1bt4f3q6k39jpw3y
   - 01m8rsdb0k21kmr77wx1gsmb1e
   - 01m8rsdb3bkt6wkha1gd97zjjw
   - 01m8rsdc74g3rfadm67hbfvg5f
+import:
+  from: wordpress
+  id: "1904"

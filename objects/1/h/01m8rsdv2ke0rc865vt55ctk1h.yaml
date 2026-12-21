@@ -9,6 +9,6 @@ files:
     sha256: 21828a50d45a24a80e1015d04e53d614e08bb7811ff10c59c48ded6cf5bd5b43
     mime: image/jpeg
     bytes: 596513
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Snackautomat.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Snackautomat.jpg

@@ -11,6 +11,6 @@ files:
     sha256: 4b632f31f9346fdf6a25e213c80ae81a12a1246a6e16bdff345936bfe63bacb0
     mime: image/png
     bytes: 318287
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/03/Elbe-Day_01.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/03/Elbe-Day_01.png

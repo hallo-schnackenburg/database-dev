@@ -9,6 +9,6 @@ files:
     sha256: f99e063d85ed10d2ba70cc5a36c8a52f58e087f85e6b755c22d1008f4484839b
     mime: image/jpeg
     bytes: 1227572
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/11/Lichterkettenfest_01.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/11/Lichterkettenfest_01.jpg

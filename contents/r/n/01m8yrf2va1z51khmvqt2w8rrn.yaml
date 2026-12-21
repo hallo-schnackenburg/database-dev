@@ -26,9 +26,10 @@ text:
     Neben der natürlichen Schönheit hat der Höhbeck auch kulturell und historisch einiges zu bieten. In der Region gibt es mehrere archäologische Fundstätten, die auf eine Besiedlung seit der Bronzezeit hinweisen. Besonders bemerkenswert sind die Überreste von Hügelgräbern und die Spuren mittelalterlicher Besiedlung. Das Höhbeck Museum in Vietze, am Fuß des Höhbeck gelegen, und das Woodhenge zwischen Restorf und Gartow, eine Rekonstruktion einer bronzezeitlichen Anlage ursprünglich in Pevestorf, bieten einen informativen Einblick in die Geschichte der Region.
 tags:
   - Höhbeck
-  - _wp-2548
-  - _import
 objects:
   - 01m8rsdy7p6a0fza9j7myek9je
   - 01m8rsdyctr9htk0nggscwvcrj
   - 01m8rsdyjb4bz4ay2nxw33jmg7
+import:
+  from: wordpress
+  id: "2548"

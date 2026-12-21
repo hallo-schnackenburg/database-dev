@@ -9,6 +9,6 @@ files:
     sha256: 9bd17027c5c77fccc8db4b8e6a81eff60fd96ac51e0f8d0eaaf3b36f7f7617ef
     mime: image/jpeg
     bytes: 101724
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Bauernstuben.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bauernstuben.jpg

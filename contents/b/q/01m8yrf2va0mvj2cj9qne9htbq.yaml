@@ -32,10 +32,11 @@ tags:
   - Holtorf
   - Kirche
   - Schnackenburg
-  - _wp-2983
-  - _import
 objects:
   - 01m8rsdp0qcxgmwjtyxvah7tds
   - 01m8rsdp4nsqj2dc18n34z4r2r
   - 01m8rsdp7470r680n0qz3dcn0w
   - 01m8rsdpf50x4k7q24t8cfz470
+import:
+  from: wordpress
+  id: "2983"

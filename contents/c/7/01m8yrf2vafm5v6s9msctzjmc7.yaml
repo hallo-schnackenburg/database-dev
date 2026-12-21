@@ -29,7 +29,8 @@ tags:
   - schützenfest
   - Schützengilde
   - Vereine
-  - _wp-8311
-  - _import
 objects:
   - 01m8rse4ynbk6spc5d3rrgh8rb
+import:
+  from: wordpress
+  id: "8311"

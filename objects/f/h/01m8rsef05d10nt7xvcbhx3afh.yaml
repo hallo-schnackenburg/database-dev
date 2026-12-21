@@ -9,6 +9,6 @@ files:
     sha256: 293841ef5de01b748a1ef4476cfff0bb0afdd42faaa551475eaf8f02a3534995
     mime: image/png
     bytes: 214004
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/11/Veranstaltungen-Kapern_02.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/11/Veranstaltungen-Kapern_02.png

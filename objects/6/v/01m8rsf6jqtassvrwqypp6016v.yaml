@@ -11,6 +11,6 @@ files:
     sha256: 5f5ec548c8ab061f9b34d97365d542d23f77dc696f18ed8c82c98977f01536d4
     mime: image/jpeg
     bytes: 404304
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Gilde-1900.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gilde-1900.jpg

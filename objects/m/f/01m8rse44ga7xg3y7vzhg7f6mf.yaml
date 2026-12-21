@@ -11,6 +11,6 @@ files:
     sha256: 35796a3e820b4a7ae28f3405f822fbaf8f7cd3bc1d197cd047be9072bf3309a2
     mime: image/jpeg
     bytes: 235892
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/05/Adventskaffee_01.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Adventskaffee_01.jpg

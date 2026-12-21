@@ -24,8 +24,9 @@ text:
     ![Nachbauten der Grenzbestigungsanlagen ©Jan Slomka](object:01m8rse2p6hgkw5dqtbpspd7rm)
 tags:
   - stresow
-  - _wp-2520
-  - _import
 objects:
   - 01m8rse2ccs54eqqxm3q2wwam0
   - 01m8rse2p6hgkw5dqtbpspd7rm
+import:
+  from: wordpress
+  id: "2520"

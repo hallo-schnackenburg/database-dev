@@ -11,6 +11,6 @@ files:
     sha256: 5d2261a03e8a271f29eda92c0234317de1f2844470eee63b6d57d628469c8551
     mime: image/jpeg
     bytes: 1025376
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess-2.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hoehbeck_001_Priess-2.jpg

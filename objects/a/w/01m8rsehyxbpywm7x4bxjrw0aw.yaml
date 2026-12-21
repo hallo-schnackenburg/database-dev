@@ -9,6 +9,6 @@ files:
     sha256: 1641f9e8c1de1ffe836be5d721d60a2f799f2c05a583011cc64c2147a4290460
     mime: image/jpeg
     bytes: 20820
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/DGH_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/DGH_001.jpg

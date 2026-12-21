@@ -71,11 +71,12 @@ tags:
   - Restorf
   - Schnackenburg
   - Vereine
-  - _wp-2652
-  - _import
 objects:
   - 01m8rsf1mbpnfmpxfyh0wnmjpk
   - 01m8rsf20xekfd5wrvrhpdfr7h
   - 01m8rsf2nte00z88e9q41k201h
   - 01m8rsf3azyfee8zb4zthr0pjs
   - 01m8rsf55ms3pp5dws8wqxpzmv
+import:
+  from: wordpress
+  id: "2652"

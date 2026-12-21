@@ -36,11 +36,11 @@ text:
     **Grenzerfahrungen**
 
     Das Vierländereck lädt mit ausgeschilderten Rad- und Wanderwegen zu einer Reise durch die Natur- und Kulturgeschichte der Region ein. Entlang des etwa 190 Kilometer langen Vier-Länder-Grenzradwegs werden Besucherinnen und Besucher an sogenannten „Grenzerfahrungspunkten“ auf Besonderheiten hingewiesen – von Relikten der deutschen Teilung wie Grenztürmen bis hin zu historischen Siedlungsspuren und seltenen Lebensräumen.
-tags:
-  - _wp-2497
-  - _import
 objects:
   - 01m8rse36wnm1qprxvrjx7pbe5
   - 01m8rse3eetm5nsa4p2n7ybea9
   - 01m8rse3jn7mch1cfgdshn85wa
   - 01m8rse3qtg6xyq5wc53rp1zw5
+import:
+  from: wordpress
+  id: "2497"

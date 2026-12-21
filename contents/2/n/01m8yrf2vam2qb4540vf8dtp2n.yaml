@@ -33,9 +33,10 @@ text:
 tags:
   - Kultur und Veranstaltungen
   - Veranstaltungen
-  - _wp-6992
-  - _import
 objects:
   - 01m8rse3y9m133ystnm7q39des
   - 01m8rsd2bx9d2p4h50q6vpwdzx
   - 01m8rsd2pbfgg26f6jqtcw80cb
+import:
+  from: wordpress
+  id: "6992"

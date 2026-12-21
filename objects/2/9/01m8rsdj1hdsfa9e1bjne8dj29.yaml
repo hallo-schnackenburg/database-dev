@@ -11,6 +11,6 @@ files:
     sha256: 290431bd58964467d30bcbe3589fc5c0cff3dd96c5b259041aaf68cf2cc99b82
     mime: image/jpeg
     bytes: 557397
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_003_Kayser.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_003_Kayser.jpg

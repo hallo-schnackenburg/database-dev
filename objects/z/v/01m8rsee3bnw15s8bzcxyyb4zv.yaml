@@ -11,6 +11,6 @@ files:
     sha256: 5623a2a04e2abe42cbfa1b6d2c4ace68dfc28186ae087f8692f330d34c6f8995
     mime: image/jpeg
     bytes: 603633
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stadtfest_003_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadtfest_003_Priess.jpg

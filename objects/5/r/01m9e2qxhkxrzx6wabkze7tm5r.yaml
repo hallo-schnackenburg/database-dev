@@ -39,18 +39,14 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Ausstellung zur Schifferbrüderschaft bei der gemeinsamen Adventsfeier
-  der Vereine am 5.12.2026 in Schnackenburg.
-alt: Mehrere Stellwände im Raum, bedeckt mit alten Fotos und Texten. Rechts
-  hinten lehnt eine Gitarre an der Wand.
+caption: Ausstellung zur Schifferbrüderschaft bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+alt: Mehrere Stellwände im Raum, bedeckt mit alten Fotos und Texten. Rechts hinten lehnt eine Gitarre an der Wand.
 tags:
   - Schifferbrüderschaft
   - Geschichte
   - Vereine
   - Veranstaltungen
   - Schnackenburg
-  - _huebsch
-description: Im Raum stehen Stellwände mit historischen Fotos und Texten. Sie
-  gehören zur Ausstellung über die Schifferbrüderschaft und ihre historische
-  Bedeutung. Das Foto entstand bei der gemeinsamen Adventsfeier der Vereine am
-  5.12.2026 in Schnackenburg.
+description: Im Raum stehen Stellwände mit historischen Fotos und Texten. Sie gehören zur Ausstellung über die Schifferbrüderschaft und ihre historische Bedeutung. Das Foto entstand bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+checked:
+  at: 2026-12-18

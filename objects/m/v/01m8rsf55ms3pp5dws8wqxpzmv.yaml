@@ -9,6 +9,6 @@ files:
     sha256: 1ed987559c084745e57ab796d6ff35cc0b2ea2bc23e309b3a5955a6e8dcdf5c0
     mime: image/jpeg
     bytes: 1774856
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_5282-Kopie-2.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_5282-Kopie-2.jpeg

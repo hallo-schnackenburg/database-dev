@@ -11,6 +11,6 @@ files:
     sha256: 992dfe2d130740ccc1341d9277b06019f910d78465d689bd92319d96be2207f6
     mime: image/jpeg
     bytes: 264860
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/03/Raddampfer-Schnackenburg_1900.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/03/Raddampfer-Schnackenburg_1900.jpg

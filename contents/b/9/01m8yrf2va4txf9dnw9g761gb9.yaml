@@ -31,9 +31,10 @@ tags:
   - Angeln
   - Natur
   - Schnackenburg
-  - _wp-1921
-  - _import
 objects:
   - 01m8rsdcbhn4fztwjhcyzg4dpm
   - 01m8rsdcg6hzdm2mq2p7z8cza2
   - 01m8rsdcmwjhn353ef9mc4s4r6
+import:
+  from: wordpress
+  id: "1921"

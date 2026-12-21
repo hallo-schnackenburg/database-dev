@@ -9,6 +9,6 @@ files:
     sha256: 694d4941b612772ab9b1bd57a5050b7de2b8d4c539c6e038baafd346b2100637
     mime: image/jpeg
     bytes: 12521
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/07/Somogyfajsz_003.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Somogyfajsz_003.jpg

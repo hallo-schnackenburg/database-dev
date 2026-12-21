@@ -9,6 +9,6 @@ files:
     sha256: 9a24fa63aecc89683277e8e3e0f92f25c9b3a200dcc9a4e9f2bf16f2262ab930
     mime: image/png
     bytes: 962
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/dots.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/dots.png

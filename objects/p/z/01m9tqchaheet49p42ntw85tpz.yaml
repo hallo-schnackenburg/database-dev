@@ -43,17 +43,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Drohnenaufnahme zeigt eine Ansammlung von Häusern und Bäumen,
-  die von schneebedeckten Feldern umgeben ist. Rechts im Bild liegt ein dunkler
-  Waldstreifen, am Horizont ist der Himmel leicht bewölkt. Das Foto entstand am
-  5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie von 13
-  Luftaufnahmen.
-caption: Luftaufnahme einer verschneiten Ortschaft mit Feldern und Wald,
-  aufgenommen am 5. Januar 2026 mit einer Drohne.
-alt: Blick aus der Luft auf viele Häuser zwischen Bäumen, umgeben von
-  schneebedeckten Feldern und einem Waldstück unter leicht bewölktem Himmel.
+description: Die Drohnenaufnahme zeigt eine Ansammlung von Häusern und Bäumen, die von schneebedeckten Feldern umgeben ist. Rechts im Bild liegt ein dunkler Waldstreifen, am Horizont ist der Himmel leicht bewölkt. Das Foto entstand am 5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie von 13 Luftaufnahmen.
+caption: Luftaufnahme einer verschneiten Ortschaft mit Feldern und Wald, aufgenommen am 5. Januar 2026 mit einer Drohne.
+alt: Blick aus der Luft auf viele Häuser zwischen Bäumen, umgeben von schneebedeckten Feldern und einem Waldstück unter leicht bewölktem Himmel.
 tags:
   - Natur
   - Leben im Grünen
   - Winter
-  - _huebsch
+checked:
+  at: 2026-12-20

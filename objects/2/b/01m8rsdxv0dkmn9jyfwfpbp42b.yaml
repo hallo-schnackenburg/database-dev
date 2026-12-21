@@ -9,6 +9,6 @@ files:
     sha256: 56797eca06a16ef172cbbdedfb798dd3115a3f0e5d795c8d126883626aef2449
     mime: image/jpeg
     bytes: 611574
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Strassenverkaeufe.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Strassenverkaeufe.jpg

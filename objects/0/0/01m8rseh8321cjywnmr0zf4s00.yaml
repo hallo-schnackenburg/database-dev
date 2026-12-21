@@ -9,6 +9,6 @@ files:
     sha256: 2612a462329f39ca248e031f52594277f724c07396761526e5a3b6e23df895eb
     mime: image/jpeg
     bytes: 96349
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/WhatsApp-Bild-2025-04-03-um-17.43.18_cdef3623.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/WhatsApp-Bild-2025-04-03-um-17.43.18_cdef3623.jpg

@@ -43,17 +43,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Drohnenaufnahme (DJI) vom 5. Januar 2026 zeigt die Elbe im
-  Winter. Das Ufer und die weiten Flächen dahinter sind schneebedeckt, am Ufer
-  liegen Buhnen. Links am Bildrand sind Bäume und Gebäude zu erkennen. Das Bild
-  gehört zu einer Serie von Winteraufnahmen.
-caption: "Drohnenaufnahme vom 5. Januar 2026: Die Elbe mit Buhnen am
-  verschneiten Ufer unter bewölktem Himmel."
-alt: Luftbild eines Flusses, der sich durch eine verschneite Landschaft zieht.
-  Am Ufer ragen Buhnen ins Wasser, links stehen Bäume und einige Häuser, darüber
-  ein Himmel mit Wolken.
+description: Die Drohnenaufnahme (DJI) vom 5. Januar 2026 zeigt die Elbe im Winter. Das Ufer und die weiten Flächen dahinter sind schneebedeckt, am Ufer liegen Buhnen. Links am Bildrand sind Bäume und Gebäude zu erkennen. Das Bild gehört zu einer Serie von Winteraufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Die Elbe mit Buhnen am verschneiten Ufer unter bewölktem Himmel."
+alt: Luftbild eines Flusses, der sich durch eine verschneite Landschaft zieht. Am Ufer ragen Buhnen ins Wasser, links stehen Bäume und einige Häuser, darüber ein Himmel mit Wolken.
 tags:
   - Elbe
   - Natur
   - Buhnen
-  - _huebsch
+checked:
+  at: 2026-12-20

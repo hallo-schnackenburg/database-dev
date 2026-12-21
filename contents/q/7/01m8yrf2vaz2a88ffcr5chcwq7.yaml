@@ -3,13 +3,7 @@ type: content
 title: Historie
 parent: 01m9d85mtf256r6p1behw2r5dh
 published_at: 2024-05-30T00:00:00+02:00
-about:
-  [
-    01m8yrf2vaamnzbwgg7qd9dxkd,
-    01m8yrf2vaa1394b5mqdy7fbd4,
-    01m8yrf2vattp60gexpry9ayvq,
-    01m8yrf2va2erfnccp52dzah8z
-  ]
+about: [ 01m8yrf2vaamnzbwgg7qd9dxkd, 01m8yrf2vaa1394b5mqdy7fbd4, 01m8yrf2vattp60gexpry9ayvq, 01m8yrf2va2erfnccp52dzah8z ]
 text:
   body: |
     ## Schnackenburger Geschichte
@@ -60,11 +54,11 @@ text:
     ## Stadtbild im Wandel
 
     ### Eine visuelle Reise durch die Geschichte der Stadt Schnackenburg
-tags:
-  - _wp-396
-  - _import
 objects:
   - 01m8rsd57zkvsrsh296wt8bbfn
   - 01m8rsd5ecwa8qsvycg8jzdzps
   - 01m8rsd5kemx791eg7mjm9mb5k
   - 01m8rsd5rnjrp3941hn7m48k87
+import:
+  from: wordpress
+  id: "396"

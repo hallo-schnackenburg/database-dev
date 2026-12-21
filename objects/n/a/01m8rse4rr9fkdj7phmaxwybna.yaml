@@ -9,6 +9,6 @@ files:
     sha256: 8ff10c576f5d866d66abeb12c9d31efc4bb427cd461df3900f6dea9a1feed7cf
     mime: image/jpeg
     bytes: 291462
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/05/Mittagessen_03.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Mittagessen_03.jpg

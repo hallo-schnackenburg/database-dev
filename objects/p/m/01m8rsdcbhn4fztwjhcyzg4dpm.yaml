@@ -9,6 +9,6 @@ files:
     sha256: ec7ce4b21f48b7e8598fbf491af2d6c1412a4ee37ba061ff8d666f4766221bde
     mime: image/jpeg
     bytes: 494396
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Auenlandschaft-47.jpg

@@ -62,11 +62,12 @@ tags:
   - Historie
   - Ritter
   - Schloss
-  - _wp-9284
-  - _import
 objects:
   - 01m8rsd8g5esspc5kcjv1h0q05
   - 01m8rsd8j674nbyfy6644mjvjj
   - 01m8rsd8mkp9nwkg94bxahz8dj
   - 01m8rsd8wp5at2p6fha4n958j3
   - 01m8rsd925gtrfk1m8cccamw8t
+import:
+  from: wordpress
+  id: "9284"

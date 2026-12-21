@@ -11,6 +11,6 @@ files:
     sha256: 5eb1056106b05f321b4d43c67d907f920357f764e79ab7087c1034fa74f626e7
     mime: image/jpeg
     bytes: 242909
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg_©JSlomka_badesee.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg_©JSlomka_badesee.jpg

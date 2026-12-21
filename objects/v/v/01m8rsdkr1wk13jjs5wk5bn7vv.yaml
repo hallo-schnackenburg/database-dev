@@ -11,6 +11,6 @@ files:
     sha256: 672f85a59c10c2410eab91a7dd0aa7ee27d74d0f7e7f5070d299a23e28c09247
     mime: image/png
     bytes: 3393016
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-12-um-17.29.56.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Bildschirmfoto-2025-01-12-um-17.29.56.png

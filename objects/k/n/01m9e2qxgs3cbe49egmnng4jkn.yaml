@@ -39,13 +39,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Gäste sitzen bei der gemeinsamen Adventsfeier der Vereine am 5.
-  Dezember 2026 in Schnackenburg an festlich gedeckten Tischen.
-alt: Blick in einen vollen Saal mit weiß und rot eingedeckten Tischen, an denen
-  viele Personen sitzen. Im Hintergrund hängt ein roter Vorhang, daneben steht
-  eine Leinwand.
+caption: Gäste sitzen bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg an festlich gedeckten Tischen.
+alt: Blick in einen vollen Saal mit weiß und rot eingedeckten Tischen, an denen viele Personen sitzen. Im Hintergrund hängt ein roter Vorhang, daneben steht eine Leinwand.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - _huebsch
+checked:
+  at: 2026-12-18

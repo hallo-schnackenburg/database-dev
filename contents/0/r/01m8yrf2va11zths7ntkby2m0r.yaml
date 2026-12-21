@@ -81,8 +81,6 @@ tags:
   - Holtorf
   - Kapern
   - Schnackenburg
-  - _wp-2189
-  - _import
 objects:
   - 01m8rsdsp084z12mx0nw78ydrr
   - 01m8rsdsy7stnqh3jz8x9ywngf
@@ -92,3 +90,6 @@ objects:
   - 01m8rsdtm7x4swb9yhbpddyp4r
   - 01m8rsdtrsmtw82262n4qgpsd0
   - 01m8rsdtxxm475h2pse87pwnqr
+import:
+  from: wordpress
+  id: "2189"

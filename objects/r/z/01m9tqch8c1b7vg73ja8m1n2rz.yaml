@@ -43,18 +43,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Luftaufnahme zeigt eine Ansammlung von Häusern im Winter, alle
-  Dächer und Felder sind von Schnee bedeckt. Eine Straße verläuft in einem Bogen
-  um die Bebauung, links daneben fließt ein Fluss. Das Bild wurde am 5. Januar
-  2026 mit einer Drohne (DJI) aufgenommen und gehört zu einer Serie von 13
-  Aufnahmen.
-caption: "Drohnenaufnahme vom 5. Januar 2026: Dicht stehende Häuser unter
-  Schnee, daneben ein Fluss."
-alt: Luftbild von dicht stehenden Häusern mit schneebedeckten Dächern. Eine
-  Straße führt in einem Bogen um die Häuser, links liegt ein Fluss, die
-  Landschaft ringsum ist verschneit.
+description: Die Luftaufnahme zeigt eine Ansammlung von Häusern im Winter, alle Dächer und Felder sind von Schnee bedeckt. Eine Straße verläuft in einem Bogen um die Bebauung, links daneben fließt ein Fluss. Das Bild wurde am 5. Januar 2026 mit einer Drohne (DJI) aufgenommen und gehört zu einer Serie von 13 Aufnahmen.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Dicht stehende Häuser unter Schnee, daneben ein Fluss."
+alt: Luftbild von dicht stehenden Häusern mit schneebedeckten Dächern. Eine Straße führt in einem Bogen um die Häuser, links liegt ein Fluss, die Landschaft ringsum ist verschneit.
 tags:
   - Schnackenburg
   - Elbe
   - Natur
-  - _huebsch
+checked:
+  at: 2026-12-20

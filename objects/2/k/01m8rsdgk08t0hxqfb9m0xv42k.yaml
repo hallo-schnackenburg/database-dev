@@ -11,6 +11,6 @@ files:
     sha256: 0b72548762c998aed7b76ce4558976cbca623fb76122b46c42a194cb3e5e5460
     mime: image/jpeg
     bytes: 23862
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-neowise_MG_4072-©jslomka-web.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-neowise_MG_4072-©jslomka-web.jpg

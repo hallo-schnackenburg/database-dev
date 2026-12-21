@@ -9,6 +9,6 @@ files:
     sha256: 0eb3cba7548f13f55c4606b2fb333095afd26b10a9bbaf048a77a4295b563193
     mime: image/jpeg
     bytes: 112882
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/01/Fitnesspark_004.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Fitnesspark_004.jpg

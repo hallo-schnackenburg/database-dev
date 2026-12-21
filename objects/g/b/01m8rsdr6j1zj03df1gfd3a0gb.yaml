@@ -9,6 +9,6 @@ files:
     sha256: ee3335d33e57b50a4b12dd11eec086853697844b3e12a7556d5c4f8367318fd3
     mime: image/jpeg
     bytes: 309433
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/07/Gartenstrasse.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Gartenstrasse.jpeg

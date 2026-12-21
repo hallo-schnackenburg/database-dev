@@ -9,6 +9,6 @@ files:
     sha256: 0af80603500487c2c1e3fe6d5c512489a4af261fe2b3f409cd82aa9d4129e7ed
     mime: image/png
     bytes: 14521
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Gartow_003.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_003.png

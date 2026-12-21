@@ -9,6 +9,6 @@ files:
     sha256: 3a8d84449f27e5ade1fc91756b15b9582ab7376680e1101e04c5ab55296ccf68
     mime: image/jpeg
     bytes: 605866
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Eisvogel.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Eisvogel.jpg

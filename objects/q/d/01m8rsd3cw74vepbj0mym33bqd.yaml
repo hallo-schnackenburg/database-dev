@@ -11,6 +11,6 @@ files:
     sha256: 9b99297f4e2a201ea3e704032ac6e70311edee41edeff94ecc74bd81030e02af
     mime: image/jpeg
     bytes: 667214
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/10/Einheitsfeier_001.jpg

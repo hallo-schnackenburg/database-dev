@@ -9,6 +9,6 @@ files:
     sha256: 1e0b21b6d9d875873c8cf22c46758b1166d4b6391b2cfa34cf4330c9e7859797
     mime: image/png
     bytes: 1428003
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stadterkundung_001.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadterkundung_001.png

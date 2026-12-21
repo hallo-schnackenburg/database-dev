@@ -11,6 +11,6 @@ files:
     sha256: 4242de45e3b0cb1bf65f2053ada1c3af6c10bc1c1ca58bde817fdff56fcec8c1
     mime: image/jpeg
     bytes: 168675
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Holtorfer-Kirche_004_Mattner.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorfer-Kirche_004_Mattner.jpg

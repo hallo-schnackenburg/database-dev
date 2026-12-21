@@ -9,6 +9,6 @@ files:
     sha256: 17fdff08e79e93f1a6f032a946098176dc94dcda81136e7628fa7b82e39fb32c
     mime: image/png
     bytes: 65041
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-favicon.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-favicon.png

@@ -48,8 +48,9 @@ tags:
   - Kultur und Veranstaltungen
   - Schnackenburg
   - Stadtführungen
-  - _wp-2646
-  - _import
 objects:
   - 01m8rseej7k7srk8mmfmrdxa54
   - 01m8rseetk0a391hkeen73s3cq
+import:
+  from: wordpress
+  id: "2646"

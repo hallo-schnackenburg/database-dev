@@ -9,6 +9,6 @@ files:
     sha256: 4d912368758c6e8a76430effa5a038ac09df3debff96ed32987867f0d22f07f2
     mime: image/jpeg
     bytes: 182215
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/07/Faehranleger_01.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Faehranleger_01.jpeg

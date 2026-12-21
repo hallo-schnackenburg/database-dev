@@ -11,6 +11,6 @@ files:
     sha256: 5bebc270088f45ea58d9a5ab34e899299dcd61011edf2d935d4ce95a094d5f85
     mime: image/png
     bytes: 367669
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_002.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Faehre-Ilka_002.png

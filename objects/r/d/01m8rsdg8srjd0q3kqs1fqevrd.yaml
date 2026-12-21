@@ -11,6 +11,6 @@ files:
     sha256: 84111a50fa796a39beea032aae65ab67338066c1c5638b503f96f57448727510
     mime: image/jpeg
     bytes: 105826
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hafen-17-web.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen-17-web.jpg

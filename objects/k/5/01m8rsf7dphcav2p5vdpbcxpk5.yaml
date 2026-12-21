@@ -9,6 +9,6 @@ files:
     sha256: 210efe8a03a37fd0a1cd6fc892001b01b2c08c952bd33775343177223d767912
     mime: image/png
     bytes: 33896
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/TuS_Logo.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/TuS_Logo.png

@@ -24,9 +24,9 @@ text:
     ![](object:01m8rsdwvgn8k8rmygj4t95evn)
 
     ![Stadt Schnackenburg Baugebiet schematische Abbildung](object:01m8rsdwxah4mjd51wtrw6xtjr)
-tags:
-  - _wp-3132
-  - _import
 objects:
   - 01m8rsdwvgn8k8rmygj4t95evn
   - 01m8rsdwxah4mjd51wtrw6xtjr
+import:
+  from: wordpress
+  id: "3132"

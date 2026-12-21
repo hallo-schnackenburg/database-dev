@@ -11,6 +11,6 @@ files:
     sha256: 336fe99d66bdf4b8ae85174e60170490e28f7a38a602b786df026a42670de3b6
     mime: image/jpeg
     bytes: 1537587
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stresow_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stresow_001.jpg

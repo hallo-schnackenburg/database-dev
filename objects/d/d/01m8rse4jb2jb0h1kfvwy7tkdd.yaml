@@ -9,6 +9,6 @@ files:
     sha256: 4ea77865904dec569c1f1d0d16b16116af91567bf27a3657618ec9741078c7b4
     mime: image/jpeg
     bytes: 253304
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/01/DRK_01.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/01/DRK_01.jpg

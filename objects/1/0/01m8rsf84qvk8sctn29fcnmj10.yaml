@@ -11,6 +11,6 @@ files:
     sha256: c0334f773017788b1fbe10f5683b4b56c973d01e2d227bdd1adbb313d906af59
     mime: image/jpeg
     bytes: 1154141
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/TuS_002-2.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/TuS_002-2.jpg

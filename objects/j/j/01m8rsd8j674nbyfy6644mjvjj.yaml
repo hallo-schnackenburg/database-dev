@@ -11,6 +11,6 @@ files:
     sha256: 2e158f608e3da9fa1e4f062c92ee443a23770dad535d3dec3bdb34a186cc85d2
     mime: image/jpeg
     bytes: 71277
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/09/Burg_003.jpg

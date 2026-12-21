@@ -11,6 +11,6 @@ files:
     sha256: 783bef079db03781c16589409f8af8e1dfd64a31683a6eac869118186de929ba
     mime: image/jpeg
     bytes: 611210
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/01/Vogelbeobachtung_001_Krauss.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Vogelbeobachtung_001_Krauss.jpg

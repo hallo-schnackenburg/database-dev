@@ -11,6 +11,6 @@ files:
     sha256: ac5c2bed243007d12f97e40f5af246f529908af91b042af5a75b1a73e9fb485c
     mime: image/jpeg
     bytes: 388027
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/threema-20221006-154006736.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/threema-20221006-154006736.jpg

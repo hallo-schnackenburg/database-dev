@@ -11,6 +11,6 @@ files:
     sha256: d13f4065a394162909ac6ecd0b4172f235a37b0c569b9e2b39eb883da4531549
     mime: image/jpeg
     bytes: 424136
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Kapern-1754.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Kapern-1754.jpg

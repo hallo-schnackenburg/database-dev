@@ -9,6 +9,6 @@ files:
     sha256: 2c79ad8a7549adba66ddb05f41bc2cba70cf553c8e08af74105f03683025e1f6
     mime: image/jpeg
     bytes: 570445
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/02/Posaunenchor_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/02/Posaunenchor_001.jpg

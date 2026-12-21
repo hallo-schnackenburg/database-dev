@@ -34,10 +34,10 @@ text:
     -   Marktstände: Von regionalen Lebensmitteln über handgemachte Produkte, wie z.B. frisch gebackenes Brot aus dem Backhaus, bis zu Dekorationsartikeln gibt es eine breite Palette an Angeboten.
     -   Kulturelles Programm: Vorführungen, Live-Musik und Tanzdarbietungen tragen zur Feststimmung bei.
     -   Familienangebote: Aktivitäten wie Bastelstände und Kinderspiele sorgen für Unterhaltung für die jüngsten Besucher.
-tags:
-  - _wp-3246
-  - _import
 objects:
   - 01m8rsef508dg83yzeac8tjysj
   - 01m8rsef9pcm275p4nbdbf7agz
   - 01m8rsefehytwfxsym4jsx82nf
+import:
+  from: wordpress
+  id: "3246"

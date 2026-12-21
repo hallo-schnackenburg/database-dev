@@ -11,6 +11,6 @@ files:
     sha256: fb75da6972041876c6b0749312eb4cd867d11e398b85140d78c204def925dbe8
     mime: image/jpeg
     bytes: 129848
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Wanzer_001_Buck.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wanzer_001_Buck.jpg

@@ -30,9 +30,10 @@ tags:
   - Kapern
   - Kirche
   - Schnackenburg
-  - _wp-2961
-  - _import
 objects:
   - 01m8rsdhvh1dxzh5raxst4yjap
   - 01m8rsdhx7cm516ne7d8c75q87
   - 01m8rsdj1hdsfa9e1bjne8dj29
+import:
+  from: wordpress
+  id: "2961"

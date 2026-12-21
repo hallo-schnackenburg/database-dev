@@ -42,11 +42,11 @@ text:
     ![](object:01m8rsd89a89sdyk1w7hvrde9a)
 
     ![](object:01m8rsd8dkbtvyj9aajwes20bv)
-tags:
-  - _wp-2595
-  - _import
 objects:
   - 01m8rsd7tnncz25h2jkxqc7j5d
   - 01m8rsd813fak0g0g46vc447e7
   - 01m8rsd89a89sdyk1w7hvrde9a
   - 01m8rsd8dkbtvyj9aajwes20bv
+import:
+  from: wordpress
+  id: "2595"

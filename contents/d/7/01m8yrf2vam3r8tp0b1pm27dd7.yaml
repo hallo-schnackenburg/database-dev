@@ -44,9 +44,10 @@ tags:
   - Läden
   - Leben im Grünen
   - Schnackenburg
-  - _wp-3594
-  - _import
 objects:
   - 01m8rsdxd42y9nk896pjwkrx9z
   - 01m8rsdxgaxdvsp2szx2n65bjt
   - 01m8rsdxk3y674dhxf04tn3bjn
+import:
+  from: wordpress
+  id: "3594"

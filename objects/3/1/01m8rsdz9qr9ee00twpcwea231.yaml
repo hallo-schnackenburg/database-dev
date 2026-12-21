@@ -11,6 +11,6 @@ files:
     sha256: 1b7f60e1661f4b4c48610d1e05a5d66e72b380d6ff47cdf5678b591ff0a02461
     mime: image/jpeg
     bytes: 1720835
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Gartow_002_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gartow_002_Priess.jpg

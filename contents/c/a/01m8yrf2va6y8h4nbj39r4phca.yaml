@@ -26,8 +26,8 @@ text:
     Die elbe fünfler
 
     [Webseite](https://xn--kunsthaus-elbefnf-h3b.de/)
-tags:
-  - _wp-3639
-  - _import
 objects:
   - 01m8rsd5yppftnyshdqyv39e8e
+import:
+  from: wordpress
+  id: "3639"

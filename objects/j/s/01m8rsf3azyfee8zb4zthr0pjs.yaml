@@ -11,6 +11,6 @@ files:
     sha256: ae37a3d174eebcb82861bd1220bb289aa4d4bbdea2238b54b9a816c47662ec0a
     mime: image/jpeg
     bytes: 1152328
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/IMG_5484-Posaunenchor-Nachwuchs.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/IMG_5484-Posaunenchor-Nachwuchs.jpeg

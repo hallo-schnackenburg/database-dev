@@ -9,6 +9,6 @@ files:
     sha256: e4c1e816f34f5100784d20291db16429610477b37481cc31b616f4cf123d282e
     mime: image/png
     bytes: 93153
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/circles.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/circles.png

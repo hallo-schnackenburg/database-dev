@@ -47,10 +47,11 @@ tags:
   - Schnackenburg
   - Tradition
   - Vereine
-  - _wp-8031
-  - _import
 objects:
   - 01m8rsf5dtqzcaqpfyn6m0bpda
   - 01m8rsf5mn0xrxfved2zdn71jy
   - 01m8rsf5x3ejs60ppb5k89ata6
   - 01m8rsf69st3bsfty8ht21n0wx
+import:
+  from: wordpress
+  id: "8031"

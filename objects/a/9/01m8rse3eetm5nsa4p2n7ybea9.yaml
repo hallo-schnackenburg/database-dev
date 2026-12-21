@@ -11,6 +11,6 @@ files:
     sha256: 7ff80d6194945fa44ef2ae3ee9f7fe6ad9d3ad22584b24f2c604964915c9f974
     mime: image/jpeg
     bytes: 215455
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-lage-_0001_Radfahren-5.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-lage-_0001_Radfahren-5.jpg

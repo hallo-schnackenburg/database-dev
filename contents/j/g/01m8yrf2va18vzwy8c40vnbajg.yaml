@@ -40,11 +40,12 @@ tags:
   - Kapern
   - Ortsteile
   - Schnackenburg
-  - _wp-2836
-  - _import
 objects:
   - 01m8rsdpknxwn5xz3tkw332jwg
   - 01m8rsdpsf10rvycscz2afy43k
   - 01m8rsdpz8k4b5148qqvnmkbv7
   - 01m8rsdq4a09w4twb5atybyhna
   - 01m8rsdq8sj8kze8efm7wgt2sa
+import:
+  from: wordpress
+  id: "2836"

@@ -9,6 +9,6 @@ files:
     sha256: 32359bf3d0b59adad0cf1b7f88ceee5705355a1b1ef255d5693912a68c5bd0c1
     mime: image/png
     bytes: 21527
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/ovspende.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/ovspende.png

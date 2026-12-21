@@ -39,13 +39,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Das Büfett bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in
-  Schnackenburg.
-alt: "Ein Tisch mit Weihnachtsdecke voller Speisen: vorne eine Platte mit grünem
-  Salat und eine Auflaufform, dahinter weitere Schalen und Teller. Gäste nehmen
-  sich Essen."
+caption: Das Büfett bei der gemeinsamen Adventsfeier der Vereine am 5.12.2026 in Schnackenburg.
+alt: "Ein Tisch mit Weihnachtsdecke voller Speisen: vorne eine Platte mit grünem Salat und eine Auflaufform, dahinter weitere Schalen und Teller. Gäste nehmen sich Essen."
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - _huebsch
+checked:
+  at: 2026-12-18

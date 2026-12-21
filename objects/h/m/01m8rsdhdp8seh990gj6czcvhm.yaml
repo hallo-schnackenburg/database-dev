@@ -11,6 +11,6 @@ files:
     sha256: 9b630cad1ed030ef352d564e33a30b2fffccc88d70771b0c0e4c4d76daac1bde
     mime: image/jpeg
     bytes: 482882
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Wandern-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Wandern-1.jpg

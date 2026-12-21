@@ -29,9 +29,10 @@ text:
 tags:
   - Natur
   - Schnackenburg
-  - _wp-1956
-  - _import
 objects:
   - 01m8rsdd10qj2knr6k1fb4vh1k
   - 01m8rsdd9x791bgf563rxbzxsb
   - 01m8rsddd137djw6hxrffzcr5z
+import:
+  from: wordpress
+  id: "1956"

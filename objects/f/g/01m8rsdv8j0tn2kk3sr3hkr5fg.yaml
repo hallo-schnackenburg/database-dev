@@ -9,6 +9,6 @@ files:
     sha256: e00d5ac7290e11894d6e75cb6112b3def5c4bef442ffbc18b58ff2ace2741e3f
     mime: image/png
     bytes: 197699
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/06/ImbissamSee.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/06/ImbissamSee.png

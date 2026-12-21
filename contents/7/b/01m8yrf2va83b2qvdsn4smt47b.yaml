@@ -26,10 +26,10 @@ text:
     Mit einer Länge von 28 m und einer Breite von 9,5 m kann die Elbfähre bis zu 6 PKW befördern. Für die anspruchsvolle Manövrierfähigkeit auf der strömungsstarken Elbe sorgen zwei Schottel-Ruderpropeller. Um den so wichtigen Fährbetrieb dauerhaft zu sichern, ist die Ilka seit 2017 im Besitz der Stadt Schnackenburg. Betrieben wird die Fähre vom Amt Lenzen im Landkreis Prignitz im Rahmen des Öffentlichen Personennahverkehrs, was eine direkte Busanbindung am Fähranleger Lütkenwisch ermöglicht. 2022 wurde die mittlerweile über 80-jährige Fähre mit Unterstützung einer Spendenaktion in einer Werft umfassend aufgearbeitet. In neuem Glanz erstrahlt stellt Ilka weiterhin für viele Pendler und Touristen ganzjährig von morgens bis abends die Elbüberquerung sicher.
   teaser: |
     Mit einer Länge von 28 m und einer Breite von 9,5 m kann die Elbfähre bis zu 6 PKW befördern
-tags:
-  - _wp-1699
-  - _import
 objects:
   - 01m8rsds6pzj01njgps7dtfrtr
   - 01m8rsdsafd6rtws782aywhgby
   - 01m8rsdsgt6gk4280neasg7sb6
+import:
+  from: wordpress
+  id: "1699"

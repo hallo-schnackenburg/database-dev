@@ -11,6 +11,6 @@ files:
     sha256: 67ef72a7533d846d08ee9b4bad42f6da66f9dbf8e68f7d27a0f7503a92d95414
     mime: image/jpeg
     bytes: 398806
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/default.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/default.jpg

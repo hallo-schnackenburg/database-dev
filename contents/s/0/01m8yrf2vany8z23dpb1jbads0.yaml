@@ -32,10 +32,11 @@ tags:
   - Gummern
   - Ortsteile
   - Schnackenburg
-  - _wp-2898
-  - _import
 objects:
   - 01m8rsdmd19qf3qa5z9n755dd1
   - 01m8rsdmn92sqpwqvbkf7azrjq
   - 01m8rsdmya4d24cdwbxchrrmzw
   - 01m8rsdn40e3g8h9xw0qwhm4rk
+import:
+  from: wordpress
+  id: "2898"

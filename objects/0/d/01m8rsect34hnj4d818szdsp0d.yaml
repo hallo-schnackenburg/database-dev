@@ -11,6 +11,6 @@ files:
     sha256: e0af81e43cf94a33e4594f325357cdaa431af2660123e085dabb9590f7f31903
     mime: image/jpeg
     bytes: 609465
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Schubertiaden_003_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schubertiaden_003_Priess.jpg

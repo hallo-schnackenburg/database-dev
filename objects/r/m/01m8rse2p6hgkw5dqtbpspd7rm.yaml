@@ -11,6 +11,6 @@ files:
     sha256: 9216855ee59b5f7c945faef6d70ee49b71a352defe03108be620814dbb5b0d1e
     mime: image/jpeg
     bytes: 410845
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stresow_003_Slomka.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stresow_003_Slomka.jpg

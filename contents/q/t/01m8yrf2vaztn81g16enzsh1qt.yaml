@@ -50,8 +50,6 @@ tags:
   - Schnackenburg
   - Trekking
   - Vierländer-Grenzradweg
-  - _wp-1822
-  - _import
 objects:
   - 01m8rsdf4g72z97pmxkj39z4f5
   - 01m8rsdf9ste8nbj8z2jkggx22
@@ -62,3 +60,6 @@ objects:
   - 01m8rsdfpt0604ys2c0gygw5we
   - 01m8rsdfswr0cjqjdb4pgyw46n
   - 01m8rsdfwcbfpgp39qjh1y0qc5
+import:
+  from: wordpress
+  id: "1822"

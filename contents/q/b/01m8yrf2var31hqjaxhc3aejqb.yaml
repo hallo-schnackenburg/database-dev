@@ -32,10 +32,11 @@ tags:
   - Natur
   - Schnackenburg
   - Wandern
-  - _wp-1836
-  - _import
 objects:
   - 01m8rsdh8xn1jnkzxqvma2e6t9
   - 01m8rsdhdp8seh990gj6czcvhm
   - 01m8rsdhj6mammwv8t9jcn018m
   - 01m8rsdhm79zqqdfvgs8d042xc
+import:
+  from: wordpress
+  id: "1836"

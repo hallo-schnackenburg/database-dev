@@ -9,6 +9,6 @@ files:
     sha256: b333fa5852d8b445a860ad51efba505479ec254b504efb5b4ab7ce4ca853f6f5
     mime: image/jpeg
     bytes: 129665
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Symbol-FFw.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Symbol-FFw.jpg

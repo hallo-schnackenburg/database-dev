@@ -11,6 +11,6 @@ files:
     sha256: 34f96c54926f03f41172c2ca8183a116ea409532478ca0bdf814e6313824105e
     mime: image/jpeg
     bytes: 589841
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Gummern_004.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Gummern_004.jpeg

@@ -48,10 +48,11 @@ text:
     Der Gartower See ist ein beliebter Badesee, der fast ganzjährig zugänglich ist. Zwei Badestellen, eine Liegewiese sowie spezielle Badebereiche für Hunde und Pferde zeichnen ihn aus. Tretbootfahren, Stand-up-Paddling, Segeln und Surfen bieten Besuchern die Möglichkeit, sich aktiv zu betätigen.
 tags:
   - Gartow
-  - _wp-2554
-  - _import
 objects:
   - 01m8rsdyvp7ks136z8zf223q43
   - 01m8rsdz9qr9ee00twpcwea231
   - 01m8rsdzbej0vxn79vphkabvt5
   - 01m8rsdzmmscn0ha2anw5bnvf2
+import:
+  from: wordpress
+  id: "2554"

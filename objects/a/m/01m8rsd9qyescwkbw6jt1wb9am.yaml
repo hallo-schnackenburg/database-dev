@@ -11,6 +11,6 @@ files:
     sha256: 95db4c5e37dd574c214e5060dc50d933a7766ca1434ecfcc098a84bcc8bc3045
     mime: image/jpeg
     bytes: 564978
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/20240520_105141.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/20240520_105141.jpg

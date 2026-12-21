@@ -9,6 +9,6 @@ files:
     sha256: 2f4717d6de3739bcfdfe7a50f0a61c321fb5d983f90ae8625c1d0c356609051e
     mime: image/jpeg
     bytes: 611150
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/MGV_001-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MGV_001-1.jpg

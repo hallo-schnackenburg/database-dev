@@ -11,6 +11,6 @@ files:
     sha256: 9bb60fc6180bec82ee521f5aaf03b239bd511a5540bce77d58fa05211eb4c011
     mime: image/jpeg
     bytes: 741323
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Holtorff_003.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Holtorff_003.jpeg

@@ -3,24 +3,7 @@ type: content
 title: Bürgerservice
 parent: 01m9d85mtf256r6p1behw2r5dh
 published_at: 2025-04-29T00:00:00+02:00
-about:
-  [
-    01m8yrf2vaamnzbwgg7qd9dxkd,
-    01m8yrf2vandsmcjacjpqca53b,
-    01m8yrf2va5z1fhzmns3s938qz,
-    01m8yrf2va1qbvgkeqv3heb5jv,
-    01m8yrf2v9b5vnq98dmzqzntf5,
-    01m8yrf2va0dvb0m8jvnzykd8t,
-    01m8yrf2v90y5hbbbnsc51ygfz,
-    01m8yrf2vajskqe7jdxya3yaqq,
-    01m8yrf2va1tkzv7mgaqrzyssz,
-    01m8yrf2v982k4z0v7ec91g2ns,
-    01m8yrf2vax1ehpv71bwmbjny1,
-    01m8yrf2vah5me24kbxb9kse2q,
-    01m8yrf2va2g12zk70mh22jmvq,
-    01m8yrf2va9eqpghr34n3khdtz,
-    01m8yrf2va4sqjw5scst4vpnvy
-  ]
+about: [ 01m8yrf2vaamnzbwgg7qd9dxkd, 01m8yrf2vandsmcjacjpqca53b, 01m8yrf2va5z1fhzmns3s938qz, 01m8yrf2va1qbvgkeqv3heb5jv, 01m8yrf2v9b5vnq98dmzqzntf5, 01m8yrf2va0dvb0m8jvnzykd8t, 01m8yrf2v90y5hbbbnsc51ygfz, 01m8yrf2vajskqe7jdxya3yaqq, 01m8yrf2va1tkzv7mgaqrzyssz, 01m8yrf2v982k4z0v7ec91g2ns, 01m8yrf2vax1ehpv71bwmbjny1, 01m8yrf2vah5me24kbxb9kse2q, 01m8yrf2va2g12zk70mh22jmvq, 01m8yrf2va9eqpghr34n3khdtz, 01m8yrf2va4sqjw5scst4vpnvy ]
 text:
   body: |
     ## Stadt Schnackenburg
@@ -100,9 +83,6 @@ text:
     Die Sitzungen werden in der Regel über das Gremien­informations­system der Samtgemeinde Gartow bekanntgegeben.
 
     [Link zum Gremien­informations­system](https://ratsinfo.gartow.de/bi/info.asp)
-tags:
-  - _wp-3923
-  - _import
 objects:
   - 01m8rsd2wpfdcds6twxg2sn64w
   - 01m8rsd2yqqs1e0vnf941v005q
@@ -110,3 +90,6 @@ objects:
   - 01m8rsd32dtf9xr3e19zb59mdd
   - 01m8rsd34bqd2r2s23myq8w4hc
   - 01m8rsd36j1b2cspmt83kwcgzt
+import:
+  from: wordpress
+  id: "3923"

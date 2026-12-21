@@ -11,6 +11,6 @@ files:
     sha256: 325f756c3eb61aa37b0f6ff9beacc0e01bef5ffceb30d0f9a38f1d3cfd2d57b6
     mime: image/jpeg
     bytes: 475461
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Adventsblasen_002_Priess.jpg

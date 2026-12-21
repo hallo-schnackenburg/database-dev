@@ -11,6 +11,6 @@ files:
     sha256: a492a8967b0139d35fcb7de6f1a56ee4cefa7cf852c1e8c591c80dacda9f5156
     mime: image/jpeg
     bytes: 356311
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/MGV_002_Priess-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/MGV_002_Priess-1.jpg

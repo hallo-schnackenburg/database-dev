@@ -9,6 +9,6 @@ files:
     sha256: 23ce9b5e278c9a0ad175afe518e84929b278c4392c5f1bc5f91c5e26a4c061ff
     mime: image/png
     bytes: 40303
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/06/Seeterrassen-1.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/06/Seeterrassen-1.png

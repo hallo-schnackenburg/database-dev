@@ -9,6 +9,6 @@ files:
     sha256: 2a730fff67e7dcadf23ce63f2b5e6093cfe3cfc06c9fefc0320bce5f8b562a87
     mime: image/jpeg
     bytes: 583471
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Regionale-Lebensmittel_002.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Regionale-Lebensmittel_002.jpg

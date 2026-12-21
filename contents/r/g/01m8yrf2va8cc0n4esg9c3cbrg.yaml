@@ -80,12 +80,12 @@ text:
     ## Jeder kann mitmachen
 
     [Los geht es](#)
-tags:
-  - _wp-1863
-  - _import
 objects:
   - 01m8rsdj3zgvm7zk8ft3xsy5bz
   - 01m8rsdj6e62j76mfzmr43dcqv
   - 01m8rsdk311fdcwkr8sy83qrhr
   - 01m8rsdkr1wk13jjs5wk5bn7vv
   - 01m8rsdm237kaex971y8ea36tx
+import:
+  from: wordpress
+  id: "1863"

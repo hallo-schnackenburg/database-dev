@@ -27,10 +27,10 @@ text:
     #### So bist du dabei
 
     Die Anmeldung zum Frühstück erfolgt jedes Mal unkompliziert über die Internetseite der Stadt Schnackenburg oder über den Abschnitt auf dem Flyer, der an alle Haushalte verteilt wird. Kommt vorbei, erlebt immer am letzten Samstag im August einen Vormittag voller guter Gespräche und startet gemeinsam in der idyllischen Kulisse des Schnackenburger Hafens in den Tag!
-tags:
-  - _wp-8839
-  - _import
 objects:
   - 01m8rsd6rbrdyh7rryax1a1n0y
   - 01m8rsd6ydqysytq88wdv0cy7y
   - 01m8rsd731zbd6j2q5gkm2vgnp
+import:
+  from: wordpress
+  id: "8839"

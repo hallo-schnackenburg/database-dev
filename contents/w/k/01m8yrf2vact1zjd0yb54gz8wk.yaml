@@ -46,8 +46,6 @@ tags:
   - Schnackenburg
   - Verein Schnackenburger Bootsfreunde e.V.
   - Vereine
-  - _wp-2668
-  - _import
 objects:
   - 01m8rse36wnm1qprxvrjx7pbe5
   - 01m8rsegymr02hwgxy0cd0ca4j
@@ -55,3 +53,6 @@ objects:
   - 01m8rseh8321cjywnmr0zf4s00
   - 01m8rsehnrt67gwe4ywh7rje39
   - 01m8rsehw1bxyh3e6pm40d2dww
+import:
+  from: wordpress
+  id: "2668"

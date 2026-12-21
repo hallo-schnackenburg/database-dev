@@ -11,6 +11,6 @@ files:
     sha256: e5a515572f831aee89b7eb2be9022cd2c424399005f9ca6ade44f1d58e434788
     mime: image/jpeg
     bytes: 85956
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_002.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Dorfkirche-Kapern_002.jpeg

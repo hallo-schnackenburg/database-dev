@@ -9,6 +9,6 @@ files:
     sha256: a427391318aa4239eff199422dc99f94c0c42c708fc53c44984e6fd42a6ccc54
     mime: image/jpeg
     bytes: 35140
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/schnackenburg-osterfeuer-holtorf-3-jslomka.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/schnackenburg-osterfeuer-holtorf-3-jslomka.jpg

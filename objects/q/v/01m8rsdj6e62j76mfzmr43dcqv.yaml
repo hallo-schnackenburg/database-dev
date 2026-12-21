@@ -9,6 +9,6 @@ files:
     sha256: 0c17447f545e35759ac8925d4033d4b7604046efaa722ff00bb1e3cf90423891
     mime: image/jpeg
     bytes: 130438
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Feuerwehr-Emblem.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Feuerwehr-Emblem.jpg

@@ -11,6 +11,6 @@ files:
     sha256: cceb4e5157e78ca2eed6ef08dc39904a5bfd6e65443552087215170b80f6738b
     mime: image/png
     bytes: 594980
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Schuetzenhaus.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Schuetzenhaus.png

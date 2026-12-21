@@ -39,13 +39,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Der Gemischte Chor singt bei der gemeinsamen Adventsfeier der Vereine
-  am 5. Dezember 2026 in Schnackenburg.
-alt: Eine Gruppe steht im Halbkreis und singt mit Notenmappen in den Händen.
-  Rechts steht eine Person vor der Gruppe, an der Wand hängen Fotowände.
+caption: Der Gemischte Chor singt bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Eine Gruppe steht im Halbkreis und singt mit Notenmappen in den Händen. Rechts steht eine Person vor der Gruppe, an der Wand hängen Fotowände.
 tags:
   - Chor
   - Vereine
   - Veranstaltungen
   - Schnackenburg
-  - _huebsch
+checked:
+  at: 2026-12-18

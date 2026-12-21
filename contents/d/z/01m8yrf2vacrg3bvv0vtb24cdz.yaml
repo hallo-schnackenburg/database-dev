@@ -28,9 +28,10 @@ tags:
   - Natur
   - Reiten
   - Schnackenburg
-  - _wp-2056
-  - _import
 objects:
   - 01m8rsdfyx04dan7a0m1eze01x
   - 01m8rsdg3cbhpac275r8sqk4bg
   - 01m8rsdg664w1xbx9enjnwa40g
+import:
+  from: wordpress
+  id: "2056"

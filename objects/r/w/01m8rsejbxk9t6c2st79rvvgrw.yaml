@@ -11,6 +11,6 @@ files:
     sha256: fd8dbd764c0e03827507aa5184e9b1d956adcb9d3bf6a328a1ef3e23514dca61
     mime: image/jpeg
     bytes: 613162
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/DGH_002_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/DGH_002_Priess.jpg

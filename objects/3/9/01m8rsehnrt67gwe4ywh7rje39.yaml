@@ -9,6 +9,6 @@ files:
     sha256: 9f8ca4485da40eaee73ad414ceb2fc547dc2fff7b282ed3ce2923a809d4cc9bd
     mime: image/jpeg
     bytes: 596343
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/VSB_005-1.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/VSB_005-1.jpg

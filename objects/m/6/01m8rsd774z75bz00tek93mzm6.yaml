@@ -11,6 +11,6 @@ files:
     sha256: 1ea1429cb0b7f49bacc5252314f6a72c5b0cea8a77513e1094953bd7ba71ba46
     mime: image/jpeg
     bytes: 379368
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Hafen_001.jpeg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Hafen_001.jpeg

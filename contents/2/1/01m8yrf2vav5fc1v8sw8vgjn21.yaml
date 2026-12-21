@@ -24,10 +24,10 @@ text:
     #### Gegenseitige Unterstützung
 
     In den Folgejahren entstanden konkrete Projekte: Mit Spenden half man in Somogyfajsz, die traditionelle Weidewirtschaft mit Steppenrindern und Wasserbüffeln wiederzubeleben, um die Feuchtgebiete als Lebensraum für seltene Vögel offen zu halten. Zudem bauten beide Regionen den sanften Tourismus aus. Schnackenburg setzte dabei vor allem auf den Radtourismus am Grünen Band. Im Jahr 2004, anlässlich des ungarischen EU-Beitritts, reiste nochmals eine Schnackenburger Delegation nach Ungarn. Die Partnerschaft ist ein wichtiges historisches Zeugnis für den europäischen Zusammenhalt und die grenzüberschreitende Pionierarbeit im Naturschutz nach dem Ende des Kalten Krieges.
-tags:
-  - _wp-8593
-  - _import
 objects:
   - 01m8rsdm3tm4wd3qds8mfanvaj
   - 01m8rsdm6hrrwv55yjma45mhtc
   - 01m8rsdm9hbrcbh69hr3fm89ra
+import:
+  from: wordpress
+  id: "8593"

@@ -9,6 +9,6 @@ files:
     sha256: 657c90511f5421f8200ff04c15a854a61431f37d5facbd6899f741d3d5cda23d
     mime: image/png
     bytes: 232438
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Cafe-Diele.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Cafe-Diele.png

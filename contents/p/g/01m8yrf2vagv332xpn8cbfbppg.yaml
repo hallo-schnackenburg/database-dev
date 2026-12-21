@@ -116,9 +116,6 @@ text:
     Ein weiteres Highlight in der Heidelandschaft, das für seine gemütliche Atmosphäre und leckeren Torten geschätzt wird.
 
     ![](object:01m8rsdwfvjfs64zbancw2wr62)
-tags:
-  - _wp-2715
-  - _import
 objects:
   - 01m8rsdv2ke0rc865vt55ctk1h
   - 01m8rsdv5p766nq2mmjpv1ty2n
@@ -136,3 +133,6 @@ objects:
   - 01m8rsdwar8wzzyxe8jyzbser5
   - 01m8rsdwcj2x685thea0wzk83g
   - 01m8rsdwfvjfs64zbancw2wr62
+import:
+  from: wordpress
+  id: "2715"

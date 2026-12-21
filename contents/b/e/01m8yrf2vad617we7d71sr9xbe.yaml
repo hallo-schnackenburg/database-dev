@@ -80,11 +80,12 @@ tags:
   - schützenfest
   - Schützengilde
   - Vereine
-  - _wp-1855
-  - _import
 objects:
   - 01m8rsd9ttx35gsm5fx5s52eh4
   - 01m8rsf6jqtassvrwqypp6016v
   - 01m8rsf6r4cw14rhyctffc0qjr
   - 01m8rsf6x2nbjssmaxemtqfzad
   - 01m8rsf7ah2g1nnem5q009b044
+import:
+  from: wordpress
+  id: "1855"

@@ -31,8 +31,9 @@ tags:
   - Leben im Grünen
   - Ölmanufaktur
   - Schnackenburg
-  - _wp-2707
-  - _import
 objects:
   - 01m8rsdxx30w0nk062pbfkeqcj
   - 01m8rsdxz97z0jccavw87myxf6
+import:
+  from: wordpress
+  id: "2707"

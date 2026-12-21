@@ -11,6 +11,6 @@ files:
     sha256: 7c4155b1c82aa525e4b0047a5dded8e1bbf41e0bf3569a4b70378ea5119f8eb5
     mime: image/webp
     bytes: 336700
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/04/Fahnenweihe_1961_04-scaled-1.webp
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/04/Fahnenweihe_1961_04-scaled-1.webp

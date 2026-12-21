@@ -9,6 +9,6 @@ files:
     sha256: 04082546bdd268c132ef9ef59c57c8baacdc79db035f421f555c00e797f63717
     mime: image/jpeg
     bytes: 87671
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Landfrauen_Logo.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Landfrauen_Logo.jpg

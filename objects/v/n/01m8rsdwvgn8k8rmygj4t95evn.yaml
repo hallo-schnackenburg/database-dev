@@ -9,6 +9,6 @@ files:
     sha256: 8151116c14b8e3085f2c28213696487953c6008711f22eb7f9ef3a24f6584d3d
     mime: image/jpeg
     bytes: 419087
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Immobilien_001.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Immobilien_001.jpg

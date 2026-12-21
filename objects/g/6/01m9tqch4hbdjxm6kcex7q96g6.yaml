@@ -43,15 +43,10 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Das Foto zeigt eine verschneite Landschaft mit einer breiten
-  Wasserfläche und Baumgruppen am gegenüberliegenden Ufer. Im Schnee im
-  Vordergrund sind Spuren zu sehen. Die Aufnahme stammt von einer Drohne (DJI)
-  und entstand am 5. Januar 2026.
-caption: "Drohnenaufnahme vom 5. Januar 2026: Schneebedeckte Fläche am Wasser
-  unter weiten Wolken."
-alt: Eine weite, schneebedeckte Fläche mit Spuren im Schnee reicht bis zu einer
-  Wasserfläche. Am anderen Ufer stehen Bäume, darüber ein blauer Himmel mit
-  Wolken.
+description: Das Foto zeigt eine verschneite Landschaft mit einer breiten Wasserfläche und Baumgruppen am gegenüberliegenden Ufer. Im Schnee im Vordergrund sind Spuren zu sehen. Die Aufnahme stammt von einer Drohne (DJI) und entstand am 5. Januar 2026.
+caption: "Drohnenaufnahme vom 5. Januar 2026: Schneebedeckte Fläche am Wasser unter weiten Wolken."
+alt: Eine weite, schneebedeckte Fläche mit Spuren im Schnee reicht bis zu einer Wasserfläche. Am anderen Ufer stehen Bäume, darüber ein blauer Himmel mit Wolken.
 tags:
   - Natur
-  - _huebsch
+checked:
+  at: 2026-12-20

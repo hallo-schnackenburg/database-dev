@@ -9,6 +9,6 @@ files:
     sha256: 67490615559359087b85f7ff666aac75cc030aa2f2d0175f5dd7d6f88f8453ac
     mime: image/jpeg
     bytes: 413021
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Osterfeuer-Schnackenburg-3.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Osterfeuer-Schnackenburg-3.jpg

@@ -87,12 +87,12 @@ text:
     -   Frische Eier, die sich perfekt für ein ausgiebiges Frühstück eignen.
 
     Diese Verkaufsstellen überzeugen durch kurze Transportwege und die Möglichkeit, Produkte direkt vom Erzeuger zu beziehen.
-tags:
-  - _wp-3370
-  - _import
 objects:
   - 01m8rsd64m5dk1k01d5s3yfz3q
   - 01m8rsd66nxpj284dxex70cq1r
   - 01m8rsd68xbjphgepx1dtts64e
   - 01m8rsd6b5rejqj18jpksqkpfr
   - 01m8rsd6k3s6bf1mbkpqtg6hmq
+import:
+  from: wordpress
+  id: "3370"

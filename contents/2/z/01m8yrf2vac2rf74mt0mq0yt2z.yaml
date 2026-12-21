@@ -48,11 +48,12 @@ tags:
   - Chor
   - Schnackenburg
   - Vereine
-  - _wp-4463
-  - _import
 objects:
   - 01m8rsevadkfxxhp0x56qcya8g
   - 01m8rsevqd46fpcz9jj8ac63x5
   - 01m8rsew55x6a8vkshp3cy8ktg
   - 01m8rsewhvkanykz06k666kyq6
   - 01m8rsexpk1x555cdfpjhefe6a
+import:
+  from: wordpress
+  id: "4463"

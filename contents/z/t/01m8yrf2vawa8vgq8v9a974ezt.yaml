@@ -22,9 +22,10 @@ text:
     ![Idyllische Rastplätze](object:01m8rse1gmw9me527rzskcg60e)
 tags:
   - Nemitzer Heide
-  - _wp-2533
-  - _import
 objects:
   - 01m8rse0pj627wv22tmqt7mxj8
   - 01m8rse14ca8r6e1x7b1tyrjyr
   - 01m8rse1gmw9me527rzskcg60e
+import:
+  from: wordpress
+  id: "2533"

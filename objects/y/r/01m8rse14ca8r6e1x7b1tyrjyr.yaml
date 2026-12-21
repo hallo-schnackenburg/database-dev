@@ -11,6 +11,6 @@ files:
     sha256: fd5608d214774e5dee697a46429dff16d1185cbf7eb7733961dcf5a36905cefa
     mime: image/jpeg
     bytes: 610231
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Nemitzer-Heide_002_Priess-2.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Nemitzer-Heide_002_Priess-2.jpg

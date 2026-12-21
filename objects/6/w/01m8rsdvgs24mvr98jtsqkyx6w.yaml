@@ -9,6 +9,6 @@ files:
     sha256: 14a05e84b4c6114a591852d00fa0880cfed679cacd269beb4f1f94feafce12b6
     mime: image/jpeg
     bytes: 907187
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Lindenkrug.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Lindenkrug.jpg

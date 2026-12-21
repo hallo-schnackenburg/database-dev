@@ -49,11 +49,12 @@ text:
 tags:
   - Kirche
   - Schnackenburg
-  - _wp-2933
-  - _import
 objects:
   - 01m8rsdqc4km7z6c8wzjjceeyh
   - 01m8rsdqg49phypefz7hfn29v0
   - 01m8rsdqq9pr52ev3da4t5g8dz
   - 01m8rsdqwj43kbyf1jsj9dq5ky
   - 01m8rsdr2s2zjjsmj9vf5fg9r5
+import:
+  from: wordpress
+  id: "2933"

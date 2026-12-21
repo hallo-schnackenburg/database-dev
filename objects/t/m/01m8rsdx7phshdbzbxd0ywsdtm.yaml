@@ -11,6 +11,6 @@ files:
     sha256: 18a45c391304ffc9b76b697edcf13040f15ca9468f10ee8ab29ebafcc0f168f5
     mime: image/jpeg
     bytes: 613490
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Infrastruktur_003_Priess.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Infrastruktur_003_Priess.jpg

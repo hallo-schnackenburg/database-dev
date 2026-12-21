@@ -18,10 +18,10 @@ text:
     #### Vielfältige Versorgung und Glasfaser
 
     Waren und Dienstleistungen des täglichen Bedarfs können im rund 10 km entfernten Gartow oder in den rund 30 km entfernten Mittelzentren Lüchow, Dannenberg und Wittenberge erworben werden. Der regionale Landfleischer und Deichbäcker besuchen Schnackenburg wöchentlich mit ihren Verkaufswagen. Zusätzlich bieten Hofläden örtlicher Landwirte und der Arche-Region Flusslandschaft Elbe selbst hergestellte Produkte an. Seit 2020 ist Schnackenburg vollständig an das Glasfasernetz angeschlossen und ermöglicht flexibles Arbeiten im Homeoffice.
-tags:
-  - _wp-3141
-  - _import
 objects:
   - 01m8rsdx2d8q1452m0q34fz42s
   - 01m8rsdx7phshdbzbxd0ywsdtm
   - 01m8rsdxa9jzd2pdxehhxa8hhc
+import:
+  from: wordpress
+  id: "3141"

@@ -9,6 +9,6 @@ files:
     sha256: 222076e239f9838dc0ae0576584e5c06c42edfc304ba06e3eab95c6b46fab473
     mime: image/jpeg
     bytes: 460897
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Alte-Schule.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Alte-Schule.jpg

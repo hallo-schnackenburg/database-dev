@@ -15,8 +15,9 @@ text:
 tags:
   - Kultur und Veranstaltungen
   - Veranstaltungen
-  - _wp-6031
-  - _import
 objects:
   - 01m8rse4jb2jb0h1kfvwy7tkdd
   - 01m8rse4rr9fkdj7phmaxwybna
+import:
+  from: wordpress
+  id: "6031"

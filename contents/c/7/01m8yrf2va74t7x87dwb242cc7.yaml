@@ -58,8 +58,6 @@ tags:
   - DRK
   - Schnackenburg
   - Vereine
-  - _wp-2638
-  - _import
 objects:
   - 01m8rsejew8479x6mk141tf4n4
   - 01m8rsejttheqhz21dcre8htap
@@ -67,3 +65,6 @@ objects:
   - 01m8rset2m4f0y1crr9pamcc1z
   - 01m8rset8m4p08vzqwfb8hgyaw
   - 01m8rsetbk7g0mkfszp760pm0v
+import:
+  from: wordpress
+  id: "2638"

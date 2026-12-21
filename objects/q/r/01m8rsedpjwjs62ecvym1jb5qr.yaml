@@ -11,6 +11,6 @@ files:
     sha256: 5faf44c920fef496189dfd957631025ef95cacacd2df4fd3fd5b844ced26887e
     mime: image/jpeg
     bytes: 610984
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Stadtfest_004.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Stadtfest_004.jpg

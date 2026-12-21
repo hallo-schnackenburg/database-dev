@@ -30,11 +30,11 @@ text:
     Weitere Informationen: [https://www.schubertiaden-schnackenburg.de/](https://www.schubertiaden-schnackenburg.de/)
 
     ![Taufengel in der St. Nicolai Kirche](object:01m8rsect34hnj4d818szdsp0d)
-tags:
-  - _wp-2773
-  - _import
 objects:
   - 01m8rseaaf0h8mq1tfkya73kef
   - 01m8rsebzqdhbxmvf21twzmjb7
   - 01m8rsecdt2wfvxwm1wnf1x1ph
   - 01m8rsect34hnj4d818szdsp0d
+import:
+  from: wordpress
+  id: "2773"

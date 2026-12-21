@@ -40,8 +40,9 @@ tags:
   - Leben im Grünen
   - Mützen
   - Schnackenburg
-  - _wp-5832
-  - _import
 objects:
   - 01m8rsdwn8gj7m3wae75qewp43
   - 01m8rsdwqm81zhy43rnchcb2pe
+import:
+  from: wordpress
+  id: "5832"

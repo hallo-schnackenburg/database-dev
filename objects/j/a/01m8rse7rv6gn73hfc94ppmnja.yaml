@@ -9,6 +9,6 @@ files:
     sha256: 69b090c4049e245b809619210f171d1d50121e2ef08277eab098b26ad626edb8
     mime: image/jpeg
     bytes: 85966
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/05/Lichterfest_01.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/05/Lichterfest_01.jpg

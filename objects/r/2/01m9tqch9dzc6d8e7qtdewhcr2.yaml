@@ -43,18 +43,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Drohnenaufnahme zeigt die Elbe im Winter. Am verschneiten Ufer
-  ragen mehrere Buhnen in den Fluss, links liegen Häuser und Baumgruppen. Das
-  Bild entstand am 5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie
-  von 13 Aufnahmen.
-caption: Die Elbe mit Buhnen und verschneiter Uferlandschaft, Drohnenaufnahme
-  vom 5. Januar 2026.
-alt: "Luftbild einer verschneiten Flusslandschaft: Ein breiter Fluss mit
-  mehreren Buhnen am Ufer, links Häuser und Baumgruppen, darüber ein bewölkter
-  Himmel."
+description: Die Drohnenaufnahme zeigt die Elbe im Winter. Am verschneiten Ufer ragen mehrere Buhnen in den Fluss, links liegen Häuser und Baumgruppen. Das Bild entstand am 5. Januar 2026 mit einer DJI-Drohne und gehört zu einer Serie von 13 Aufnahmen.
+caption: Die Elbe mit Buhnen und verschneiter Uferlandschaft, Drohnenaufnahme vom 5. Januar 2026.
+alt: "Luftbild einer verschneiten Flusslandschaft: Ein breiter Fluss mit mehreren Buhnen am Ufer, links Häuser und Baumgruppen, darüber ein bewölkter Himmel."
 tags:
   - Elbe
   - Natur
   - Schnackenburg
   - Leben im Grünen
-  - _huebsch
+checked:
+  at: 2026-12-20

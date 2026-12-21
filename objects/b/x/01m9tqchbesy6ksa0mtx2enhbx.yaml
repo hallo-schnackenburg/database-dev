@@ -43,15 +43,12 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Luftaufnahme zeigt weite, verschneite Felder und Wiesen mit
-  Baumgruppen und einzelnen Gebäuden bis zum Horizont. Die Sonne steht tief am
-  Himmel. Das Foto wurde am 5. Januar 2026 mit einer Drohne (DJI) aufgenommen.
-caption: Drohnenaufnahme einer verschneiten Landschaft mit tiefstehender Sonne,
-  aufgenommen am 5. Januar 2026.
-alt: Blick aus der Luft auf weite, schneebedeckte Felder mit einzelnen
-  Baumgruppen und Gebäuden. Links am Himmel steht die tiefe Sonne.
+description: Die Luftaufnahme zeigt weite, verschneite Felder und Wiesen mit Baumgruppen und einzelnen Gebäuden bis zum Horizont. Die Sonne steht tief am Himmel. Das Foto wurde am 5. Januar 2026 mit einer Drohne (DJI) aufgenommen.
+caption: Drohnenaufnahme einer verschneiten Landschaft mit tiefstehender Sonne, aufgenommen am 5. Januar 2026.
+alt: Blick aus der Luft auf weite, schneebedeckte Felder mit einzelnen Baumgruppen und Gebäuden. Links am Himmel steht die tiefe Sonne.
 tags:
   - Natur
   - Leben im Grünen
   - Schnackenburg
-  - _huebsch
+checked:
+  at: 2026-12-20

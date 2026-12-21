@@ -30,8 +30,9 @@ tags:
   - Kapern
   - Schnackenburg
   - Vereine
-  - _wp-3238
-  - _import
 objects:
   - 01m8rsehyxbpywm7x4bxjrw0aw
   - 01m8rsejbxk9t6c2st79rvvgrw
+import:
+  from: wordpress
+  id: "3238"

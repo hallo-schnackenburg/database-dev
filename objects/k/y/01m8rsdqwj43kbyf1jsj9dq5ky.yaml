@@ -11,6 +11,6 @@ files:
     sha256: 950d82b9c4dc4ff30eade1da0b854772c66e6650febb66e93faa6aff620a0604
     mime: image/jpeg
     bytes: 608435
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/03/Turmuhr-von-C.-Heuser-Elberfeld-1902.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/03/Turmuhr-von-C.-Heuser-Elberfeld-1902.jpg

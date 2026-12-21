@@ -9,6 +9,6 @@ files:
     sha256: c7454eb1968c8beb9a35456977791bbb66b11519872d203c2064e0fc8dc79ba4
     mime: image/jpeg
     bytes: 103617
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_008.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2025/01/Radfahren_008.jpg

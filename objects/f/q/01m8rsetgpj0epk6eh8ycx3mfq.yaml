@@ -9,6 +9,6 @@ files:
     sha256: 3c3f41b79da325d9f9731497933da0b2ca1a2ea32efd183c93567444eccd409f
     mime: image/png
     bytes: 148145
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/verein-logo.png
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/verein-logo.png

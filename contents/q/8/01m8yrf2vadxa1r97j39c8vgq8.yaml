@@ -66,12 +66,12 @@ text:
     ###### 1. Vorsitzende des Fördervereins: Karin Teschner, Tel.:  0151-22670549
 
     ###### 2\. Vorsitzender des Fördervereins: Kai Bethge, Tel.: 0171 1263 196
-tags:
-  - _wp-3915
-  - _import
 objects:
   - 01m8rsd3svtd9k8ch2qpgd9bgb
   - 01m8rsd4cdq11p6dz7t35wag9g
   - 01m8rsd4f66y7gjs5g2t062sc6
   - 01m8rsd4ht3hyqjmx1cwa67g2m
   - 01m8rsd50cxe6bh19svpnan34x
+import:
+  from: wordpress
+  id: "3915"

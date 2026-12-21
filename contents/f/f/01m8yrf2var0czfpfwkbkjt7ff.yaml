@@ -43,11 +43,12 @@ tags:
   - Fitness
   - Schnackenburg
   - Sport
-  - _wp-2080
-  - _import
 objects:
   - 01m8rsddp6bpeye7ydysx5ka5q
   - 01m8rsddvsmer9jse9wx7hr1t4
   - 01m8rsde28850ctz33k66zg838
   - 01m8rsde4rvx9hg5qsvnkeaxzc
   - 01m8rsdeahrsandyvywpkj8kq3
+import:
+  from: wordpress
+  id: "2080"

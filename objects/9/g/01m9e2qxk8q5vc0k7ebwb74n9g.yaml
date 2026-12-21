@@ -40,10 +40,10 @@ files:
           name: browser-canvas
           version: "1"
 caption: Gemeinsame Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
-alt: "Blick in einen abgedunkelten Saal: Viele Personen sitzen an Tischen und
-  schauen zu einer beleuchteten Leinwand an der Stirnseite."
+alt: "Blick in einen abgedunkelten Saal: Viele Personen sitzen an Tischen und schauen zu einer beleuchteten Leinwand an der Stirnseite."
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - _huebsch
+checked:
+  at: 2026-12-18

@@ -53,10 +53,11 @@ text:
 tags:
   - Schnackenburg
   - Vereine
-  - _wp-2684
-  - _import
 objects:
   - 01m8rsd3svtd9k8ch2qpgd9bgb
   - 01m8rsextwrtawamq4z2vgt7cc
   - 01m8rsd4ht3hyqjmx1cwa67g2m
   - 01m8rsd50cxe6bh19svpnan34x
+import:
+  from: wordpress
+  id: "2684"

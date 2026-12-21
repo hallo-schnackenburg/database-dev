@@ -34,10 +34,11 @@ tags:
   - Holtorf
   - Ortsteile
   - Schnackenburg
-  - _wp-2862
-  - _import
 objects:
   - 01m8rsdnavvfz81z6yqkdt0jm4
   - 01m8rsdnfgaayg84y4pe5hqdry
   - 01m8rsdnnww6zhkr1ahb6krvkm
   - 01m8rsdnvf2pm6st42ba66ga7b
+import:
+  from: wordpress
+  id: "2862"

@@ -9,6 +9,6 @@ files:
     sha256: 826f5e4fef7e0f333f9cb7fa86829bce48af1a33f0b84f0c98f9783ea9534af4
     mime: image/jpeg
     bytes: 113194
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Elbblick.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Elbblick.jpg

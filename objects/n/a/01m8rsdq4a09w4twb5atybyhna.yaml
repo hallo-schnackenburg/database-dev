@@ -11,6 +11,6 @@ files:
     sha256: 9ec27523451fc2f85e9e938b91050a0e86048006a1050a3cafe2cd7cfa266ac9
     mime: image/jpeg
     bytes: 445625
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Kapern_004_Kayser.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Kapern_004_Kayser.jpg

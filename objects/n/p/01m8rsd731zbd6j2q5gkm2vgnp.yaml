@@ -9,6 +9,6 @@ files:
     sha256: 0bf775ccd03fb037d95c0079659e387d6ba141745bb22a9571bc484b54cb6c1e
     mime: image/jpeg
     bytes: 462910
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/2026/07/Schnackenburg-fruehstueckt_003.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/2026/07/Schnackenburg-fruehstueckt_003.jpg

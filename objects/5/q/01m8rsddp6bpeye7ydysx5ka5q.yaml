@@ -11,6 +11,6 @@ files:
     sha256: 4bf304fb6f87e8eb9c00e49c4ab8f367e780955e857005562c7b35f00718de3d
     mime: image/jpeg
     bytes: 866256
-notes: Importiert von https://schnackenburg.de/wp-content/uploads/Fitnesspark_001_Schaefer.jpg
-tags:
-  - _import
+import:
+  from: images
+  url: https://schnackenburg.de/wp-content/uploads/Fitnesspark_001_Schaefer.jpg

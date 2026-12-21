@@ -39,12 +39,11 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Gitarrenspiel bei der gemeinsamen Adventsfeier der Vereine am 5.
-  Dezember 2026 in Schnackenburg.
-alt: Eine Person steht in einem Raum und spielt Gitarre. Im Vordergrund sitzen
-  Gäste, rechts steht ein Tisch mit Dekoration.
+caption: Gitarrenspiel bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Eine Person steht in einem Raum und spielt Gitarre. Im Vordergrund sitzen Gäste, rechts steht ein Tisch mit Dekoration.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-  - _huebsch
+checked:
+  at: 2026-12-18
