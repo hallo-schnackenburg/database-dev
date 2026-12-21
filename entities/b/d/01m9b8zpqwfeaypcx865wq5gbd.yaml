@@ -3,10 +3,9 @@ type: event
 parent: 01m9b2qc69t38vv68b1w2ptrny
 name: Lichterkettenfest
 recurring: true
-schedule: Am Samstag vor dem ersten Advent, ab 15:00
 rule:
   rrule: FREQ=YEARLY;BYADVENT=-1
-  start: 2026-12-08
+  start: 2026-12-08T15:00
 tags:
   - Lichterkettenfest
 places:

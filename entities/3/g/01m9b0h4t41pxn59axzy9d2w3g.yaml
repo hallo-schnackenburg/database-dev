@@ -6,7 +6,6 @@ rule:
   rrule: FREQ=YEARLY;BYMONTH=7;BYDAY=FR;BYSETPOS=3
   start: 2026-07-17
   days: 3
-schedule: jährlich am dritten vollen Wochenende im Juli, von Freitag bis Sonntag
 description: Jährliches Schützenfest in Schnackenburg an der Elbe, das über drei
   Tage (Freitag bis Sonntag) im Juli stattfindet.
 parent: 01m9b2qc69t38vv68b1w2ptrny

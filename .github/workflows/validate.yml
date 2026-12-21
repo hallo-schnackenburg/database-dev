@@ -31,5 +31,5 @@ concurrency:
 
 jobs:
   validate:
-    uses: hallo-schnackenburg/editor/.github/workflows/validate.yml@main
+    uses: hallo-schnackenburg/editor/.github/workflows/validate.yml@dev
     secrets: inherit

@@ -5,5 +5,5 @@ gender: male
 relations:
   - kind: office
     with: 01m8yrf2v9b5vnq98dmzqzntf5
-    period: 2025/
+    period: 2025/..
     name: Vorsitzender
