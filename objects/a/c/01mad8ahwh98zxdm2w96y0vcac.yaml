@@ -1,0 +1,28 @@
+id: "01mad8ahwh98zxdm2w96y0vcac"
+type: "object:image"
+title: "Alter Titel"
+license: "cc_by"
+parent: "01macbtzj2xgm2xycrzssr7hye"
+owner: "01macbtzj2cz3hcdv7e887p0dx"
+uploaded:
+  at: "2026-12-21"
+files:
+  - role: "main"
+    original_name: "Alter Titel.jpg"
+    path: "files/01macbtzj2cz3hcdv7e887p0dx/b1ac5ad54603e02fbf5b4e72f617d4f4efef37a65a5d39db5c37ffd4d022f9cc/original.jpg"
+    sha256: "b1ac5ad54603e02fbf5b4e72f617d4f4efef37a65a5d39db5c37ffd4d022f9cc"
+    mime: "image/jpeg"
+    bytes: 33002
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01macbtzj2cz3hcdv7e887p0dx/b1ac5ad54603e02fbf5b4e72f617d4f4efef37a65a5d39db5c37ffd4d022f9cc/preview-400.6529ee5c224a.jpg"
+        sha256: "6529ee5c224a8f40d99953646d8b3609ab38226587ed19678fe0385a2182b703"
+        mime: "image/jpeg"
+        bytes: 6802
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
