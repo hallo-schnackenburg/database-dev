@@ -1,3 +1,9 @@
 id: 01m8yrf2vafbwzpsg8c6jks1mn
 type: person
 name: Kai Bethge
+gender: male
+relations:
+  - kind: office
+    with: 01m9ayvbex4pfnpnvrcbyhmjej
+    period: "2026"
+    name: Stadtrat
