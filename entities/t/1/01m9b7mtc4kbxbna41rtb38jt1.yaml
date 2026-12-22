@@ -3,7 +3,7 @@ type: event
 parent: 01m9b0h4t41pxn59axzy9d2w3g
 name:
   - value: Großer Festball zu Ehren der neuen Majestäten im Festzelt
-within:
+position:
   day: 2
   start: 20:00
 place:

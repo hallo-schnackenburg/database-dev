@@ -6,7 +6,7 @@ name:
 tags:
   - Schützenfest
 description: "Teil des Schützenfests Schnackenburg: Verkündigung der neuen Majestäten."
-within:
+position:
   day: 2
   start: 17:00
 place:
