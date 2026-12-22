@@ -2,7 +2,8 @@ id: 01m9e2qxmpn7j0rtzffqrp1y6w
 type: object:image:photo
 title: Andrea Rosowski
 parent: 01m9e2qxdsp2s87ev2146s4n1s
-date: 2026-12-05
+date:
+  - value: 2026-12-05
 files:
   - role: main
     original_name: IMG_0806.jpeg

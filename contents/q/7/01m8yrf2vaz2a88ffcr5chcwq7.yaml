@@ -3,7 +3,11 @@ type: content
 title: Historie
 parent: 01m9d85mtf256r6p1behw2r5dh
 published_at: 2024-05-30T00:00:00+02:00
-about: [ 01m8yrf2vaamnzbwgg7qd9dxkd, 01m8yrf2vaa1394b5mqdy7fbd4, 01m8yrf2vattp60gexpry9ayvq, 01m8yrf2va2erfnccp52dzah8z ]
+about:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd
+  - value: 01m8yrf2vaa1394b5mqdy7fbd4
+  - value: 01m8yrf2vattp60gexpry9ayvq
+  - value: 01m8yrf2va2erfnccp52dzah8z
 text:
   body: |
     ## Schnackenburger Geschichte

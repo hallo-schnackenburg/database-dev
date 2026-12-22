@@ -1,6 +1,7 @@
 id: 01m8yrf2v982k4z0v7ec91g2ns
 type: person
-name: Andrea Rosowski
+name:
+  - value: Andrea Rosowski
 gender: female
 relations:
   - kind: office

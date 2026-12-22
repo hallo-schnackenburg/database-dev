@@ -1,7 +1,9 @@
 id: 01maa7q9xkzqdme764ew2npx00
 type: place:locality:county
-name: "Landkreis Prignitz"
-parent: 01maa7q9xh4t55bb7fyj7b08yr
+name:
+  - value: "Landkreis Prignitz"
+parent:
+  - value: 01maa7q9xh4t55bb7fyj7b08yr
 description: Landkreis im äußersten Nordwesten des Landes Brandenburg, benannt
   nach der historischen Landschaft Prignitz.
 links:

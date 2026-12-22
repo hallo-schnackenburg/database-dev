@@ -1,8 +1,9 @@
 id: 01m9b1ykbp19pfkvrf4pr9wjx7
 type: event
-name: Antreten, Abholung der Majestäten, Ummarsch
-places:
-  - 01m8yrf2vattp60gexpry9ayvq
+name:
+  - value: Antreten, Abholung der Majestäten, Ummarsch
+place:
+  - value: 01m8yrf2vattp60gexpry9ayvq
 description: "Programmpunkt des Schützenfests: Antreten auf dem Marktplatz am
   Nachmittag, Abholung der Majestäten und Ummarsch mit Blasmusik durch den Ort."
 tags:
@@ -13,5 +14,5 @@ parent: 01m9b0h4t41pxn59axzy9d2w3g
 within:
   day: 1
   start: 15:30
-organizers:
-  - 01m9b570sj3qaakt093bxjtb1x
+organizer:
+  - value: 01m9b570sj3qaakt093bxjtb1x

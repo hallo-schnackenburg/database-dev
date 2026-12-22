@@ -1,7 +1,9 @@
 id: 01m8yrf2vattp60gexpry9ayvq
 type: place:square
-name: Marktplatz
-parent: 01m9ttk5d8p0x0vw3dycmg85m2
+name:
+  - value: Marktplatz
+parent:
+  - value: 01m9ttk5d8p0x0vw3dycmg85m2
 location:
   lat: 53.0370404
   lon: 11.5670553

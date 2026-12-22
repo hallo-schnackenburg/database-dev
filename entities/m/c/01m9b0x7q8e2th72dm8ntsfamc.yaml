@@ -1,9 +1,10 @@
 id: 01m9b0x7q8e2th72dm8ntsfamc
 type: event
-name: Stadtfrühstück
+name:
+  - value: Stadtfrühstück
 recurring: true
-organizers:
-  - 01m9ayvbex4pfnpnvrcbyhmjej
+organizer:
+  - value: 01m9ayvbex4pfnpnvrcbyhmjej
 tags:
   - Stadtfrühstück
 description: Wiederkehrende Veranstaltung der Stadt Schnackenburg an der Elbe,

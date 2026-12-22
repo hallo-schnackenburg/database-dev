@@ -1,6 +1,7 @@
 id: 01m9e2sar57rqg35h3507frbct
 type: person
-name: "Stephan Prieß"
+name:
+  - value: "Stephan Prieß"
 gender: male
 relations:
   - kind: office

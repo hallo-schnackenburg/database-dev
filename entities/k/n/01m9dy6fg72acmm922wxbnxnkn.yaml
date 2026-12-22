@@ -1,6 +1,7 @@
 id: 01m9dy6fg72acmm922wxbnxnkn
 type: person
-name: "Christian Järnecke"
+name:
+  - value: "Christian Järnecke"
 gender: male
 relations:
   - kind: office

@@ -2,7 +2,8 @@ id: 01m9e2qxhkxrzx6wabkze7tm5r
 type: object:image:photo
 title: Ausstellung zur Schifferbrüderschaft
 parent: 01m9e2qxdsp2s87ev2146s4n1s
-date: 2026-12-05
+date:
+  - value: 2026-12-05
 files:
   - role: main
     original_name: IMG_0787.jpeg

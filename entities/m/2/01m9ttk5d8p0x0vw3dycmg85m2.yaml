@@ -1,7 +1,9 @@
 id: 01m9ttk5d8p0x0vw3dycmg85m2
 type: place:street
-name: "Am Markt"
-parent: 01maa7nvebdge0y95ds7a0bete
+name:
+  - value: "Am Markt"
+parent:
+  - value: 01maa7nvebdge0y95ds7a0bete
 location:
   lat: 53.03704
   lon: 11.56706

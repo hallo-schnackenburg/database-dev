@@ -2,7 +2,8 @@ id: 01m9e2qxk8q5vc0k7ebwb74n9g
 type: object:image:photo
 title: Gäste im abgedunkelten Saal vor der Leinwand
 parent: 01m9e2qxdsp2s87ev2146s4n1s
-date: 2026-12-05
+date:
+  - value: 2026-12-05
 files:
   - role: main
     original_name: IMG_0799.jpeg

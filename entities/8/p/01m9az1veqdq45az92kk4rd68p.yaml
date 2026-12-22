@@ -1,14 +1,15 @@
 id: 01m9az1veqdq45az92kk4rd68p
 type: event
-name: Osterfeuer Schnackenburg
+name:
+  - value: Osterfeuer Schnackenburg
 tags:
   - Osterfeuer
   - Brauchtum
 description: Osterfeuer in Schnackenburg an der Elbe.
-places:
-  - 01m9az2s1a598r49hph9ndrr9c
-organizers:
-  - 01m9ayvbex4pfnpnvrcbyhmjej
+place:
+  - value: 01m9az2s1a598r49hph9ndrr9c
+organizer:
+  - value: 01m9ayvbex4pfnpnvrcbyhmjej
 recurring: true
 rule:
   rrule: FREQ=YEARLY;BYEASTER=-1

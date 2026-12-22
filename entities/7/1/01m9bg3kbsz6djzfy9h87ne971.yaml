@@ -1,7 +1,8 @@
 id: 01m9bg3kbsz6djzfy9h87ne971
 type: event
 parent: 01m9b2qc69t38vv68b1w2ptrny
-name: Adventsgarage
+name:
+  - value: Adventsgarage
 recurring: true
 rule:
   rrule: FREQ=YEARLY;BYADVENT=-8

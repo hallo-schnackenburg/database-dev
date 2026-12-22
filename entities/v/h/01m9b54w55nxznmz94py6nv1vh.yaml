@@ -1,9 +1,10 @@
 id: 01m9b54w55nxznmz94py6nv1vh
 type: event
 parent: 01m9b0h4t41pxn59axzy9d2w3g
-name: Fahnenausmarsch, Abholung der Majestäten, Ummarsch
-places:
-  - 01m8yrf2vattp60gexpry9ayvq
+name:
+  - value: Fahnenausmarsch, Abholung der Majestäten, Ummarsch
+place:
+  - value: 01m8yrf2vattp60gexpry9ayvq
 description: Programmpunkt des Schützenfests in Schnackenburg an der Elbe, auf
   dem Marktplatz.
 within:
@@ -13,5 +14,5 @@ tags:
   - Schützenfest
   - Fahnenausmarsch
   - Marktplatz
-organizers:
-  - 01m9ayvbex4pfnpnvrcbyhmjej
+organizer:
+  - value: 01m9ayvbex4pfnpnvrcbyhmjej

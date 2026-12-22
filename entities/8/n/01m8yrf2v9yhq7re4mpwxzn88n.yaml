@@ -1,12 +1,13 @@
 id: 01m8yrf2v9yhq7re4mpwxzn88n
 type: event
-name: Einheitsfeuer
+name:
+  - value: Einheitsfeuer
 recurring: true
-places:
-  - 01m8yrf2vaamnzbwgg7qd9dxkd
-organizers:
-  - 01m8yrf2v9tfeajm2k97nnznr6
-  - 01m9ayvbex4pfnpnvrcbyhmjej
+place:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd
+organizer:
+  - value: 01m8yrf2v9tfeajm2k97nnznr6
+  - value: 01m9ayvbex4pfnpnvrcbyhmjej
 description: Jährlich am 3. Oktober (Tag der Deutschen Einheit) veranstaltetes
   Feuer, wechselweise in Schnackenburg und in Lanz an der Elbe.
 tags:

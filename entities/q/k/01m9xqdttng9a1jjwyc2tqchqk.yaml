@@ -1,3 +1,4 @@
 id: "01m9xqdttng9a1jjwyc2tqchqk"
 type: "person"
-name: "Sven Fuchs"
+name:
+  - value: "Sven Fuchs"

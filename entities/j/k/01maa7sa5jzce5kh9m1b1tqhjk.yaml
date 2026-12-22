@@ -1,7 +1,9 @@
 id: 01maa7sa5jzce5kh9m1b1tqhjk
 type: place:locality:city
-name: "Aland"
-parent: 01maa7sa5e9kc0jxr889zsydjd
+name:
+  - value: "Aland"
+parent:
+  - value: 01maa7sa5e9kc0jxr889zsydjd
 location:
   lat: 52.97606
   lon: 11.6525

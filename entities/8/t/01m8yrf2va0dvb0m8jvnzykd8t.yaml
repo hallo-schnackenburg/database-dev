@@ -1,7 +1,11 @@
 id: 01m8yrf2va0dvb0m8jvnzykd8t
-type: place:building:town_hall
-name: Stadtbüro
-parent: 01macwj2abfm09gsbm1mxqpcwg
+type: place:building
+use:
+  - value: town_hall
+name:
+  - value: Stadtbüro
+parent:
+  - value: 01macwj2abfm09gsbm1mxqpcwg
 location:
   lat: 53.03808
   lon: 11.56533

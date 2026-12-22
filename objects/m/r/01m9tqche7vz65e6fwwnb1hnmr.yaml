@@ -2,7 +2,8 @@ id: 01m9tqche7vz65e6fwwnb1hnmr
 type: object:image:photo
 title: Elbe im Schnee von oben
 parent: 01m9tqbs7hqh460hnmvte75z5a
-date: 2026-01-05
+date:
+  - value: 2026-01-05
 files:
   - role: main
     original_name: DJI_20260105142232_0006_D.JPG
