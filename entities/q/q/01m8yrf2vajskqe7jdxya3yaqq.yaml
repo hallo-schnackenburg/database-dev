@@ -5,5 +5,5 @@ gender: male
 relations:
   - kind: office
     with: 01m9ayvbex4pfnpnvrcbyhmjej
-    period: 2021/2026
+    period: 2021/..
     name: Bürgermeister
