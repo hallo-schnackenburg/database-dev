@@ -1,0 +1,28 @@
+id: "01maept7ds5xpb93k88cqmt98a"
+type: "object:image"
+title: "Nach dem Build"
+license: "cc_by"
+parent: "01macbtzj2xgm2xycrzssr7hye"
+owner: "01macbtzj2cz3hcdv7e887p0dx"
+uploaded:
+  at: "2026-12-22"
+files:
+  - role: "main"
+    original_name: "Nach dem Build.jpg"
+    path: "files/01macbtzj2cz3hcdv7e887p0dx/e856da944f27d3676f307433d86f5481356b6f6c931971f55d870009ab901586/original.jpg"
+    sha256: "e856da944f27d3676f307433d86f5481356b6f6c931971f55d870009ab901586"
+    mime: "image/jpeg"
+    bytes: 30484
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01macbtzj2cz3hcdv7e887p0dx/e856da944f27d3676f307433d86f5481356b6f6c931971f55d870009ab901586/preview-400.8c17ed157c2e.jpg"
+        sha256: "8c17ed157c2e791687805043eb1bbaf02e097a4380e289cff2f162bc03d02cb8"
+        mime: "image/jpeg"
+        bytes: 6439
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
