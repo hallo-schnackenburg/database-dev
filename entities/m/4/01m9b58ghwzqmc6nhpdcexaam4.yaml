@@ -6,8 +6,7 @@ name:
 tags:
   - Schützenfest
 description: "Teil des Schützenfests Schnackenburg: Verkündigung der neuen Majestäten."
-position:
-  day: 2
-  start: 17:00
+dates:
+  - start: 2026-07-18T17:00
 place:
   - value: 01m9b580rhy3cs5gkeddkdmgek
