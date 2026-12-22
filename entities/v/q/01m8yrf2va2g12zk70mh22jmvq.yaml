@@ -4,7 +4,7 @@ name:
   - value: Inga Burmeister
 gender: female
 relations:
-  - kind: office
+  - kind: function
+    name: council_member
     with: 01m9ayvbex4pfnpnvrcbyhmjej
     period: 2021/2026
-    name: Stadträtin

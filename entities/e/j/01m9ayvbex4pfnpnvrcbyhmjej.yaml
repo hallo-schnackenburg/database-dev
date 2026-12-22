@@ -2,6 +2,5 @@ id: 01m9ayvbex4pfnpnvrcbyhmjej
 type: organization
 name:
   - value: "Stadt Schnackenburg"
-relations:
-  - kind: seat
-    with: 01m8yrf2vaamnzbwgg7qd9dxkd
+seat:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd

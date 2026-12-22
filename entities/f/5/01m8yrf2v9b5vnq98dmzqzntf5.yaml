@@ -5,8 +5,7 @@ name:
   - value: Hallo Schnackenburg
     kind: other
     label: Kurzname
-relations:
-  - kind: seat
-    with: 01m8yrf2vaamnzbwgg7qd9dxkd
 description: Verein für Medien und Kommunikation in Schnackenburg an der Elbe.
 parent: 01mad6heppc162zbpqafyv936h
+seat:
+  - value: 01m8yrf2vaamnzbwgg7qd9dxkd
