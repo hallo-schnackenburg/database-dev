@@ -9,3 +9,7 @@ description: Bundesland im Nordwesten Deutschlands. Schnackenburg an der Elbe
   gehört zu diesem Bundesland.
 tags:
   - Bundesland
+location:
+  lat: 53.09867
+  lon: 11.09525
+postal_code: "29451"
