@@ -9,7 +9,7 @@ relations:
     with: 01m9ayvbex4pfnpnvrcbyhmjej
     period: 2021/2026
   - kind: function
-    name: Stellvertretende Bürgermeisterin
+    name: deputy_mayor
     with: 01m9ayvbex4pfnpnvrcbyhmjej
     period: 2021/2026
 tags:

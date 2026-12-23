@@ -3,7 +3,3 @@ type: place:locality:state
 name:
   - value: "Brandenburg"
 description: Bundesland im Nordosten Deutschlands; Hauptstadt ist Potsdam.
-location:
-  lat: 53.10726
-  lon: 11.83153
-postal_code: "19348"
