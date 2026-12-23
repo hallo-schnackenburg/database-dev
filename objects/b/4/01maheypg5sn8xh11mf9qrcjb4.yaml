@@ -1,6 +1,6 @@
 id: 01maheypg5sn8xh11mf9qrcjb4
 type: object:image:photo
-title: "Foto"
+title: Prospekt Universal-Ofen, Innenseiten
 parent: 01maheypdst39zhwhywsq072j6
 files:
   - role: main
@@ -32,3 +32,16 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: Das Bild zeigt zwei aufgeschlagene Seiten eines alten Prospekts für
+  einen Universal-Ofen. Zu sehen sind mehrere Fotos von Ofenanlagen in Räumen
+  sowie dazugehörige Textfelder und kleine Abbildungen von Geräten. Der Prospekt
+  ist die zweite von zwei Aufnahmen.
+caption: Aufgeschlagene Seiten eines Prospekts für einen Universal-Ofen.
+alt: Aufgeschlagener alter Prospekt mit mehreren Schwarzweißfotos von großen
+  Ofenanlagen und kurzen Textblöcken auf beiden Seiten.
+tags:
+  - Geschichte
+  - Historie
+checked:
+  at: 2026-12-23
+  by: svenfuchs

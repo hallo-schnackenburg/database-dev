@@ -1,6 +1,6 @@
 id: 01maheypetjh7f30sx6pt6bxsk
 type: object:image:photo
-title: "Foto"
+title: Prospekt Universalofen, Außenseiten
 parent: 01maheypdst39zhwhywsq072j6
 files:
   - role: main
@@ -32,3 +32,21 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: Zu sehen ist ein Prospekt für einen Universalofen, einen
+  kombinierten Altdeutschen und Dampfofen für alle Zwecke. Herausgeber ist Max
+  Ketterer in Leipzig, der Firmenzeile nach Backofen-Maschinen-Einrichtungen
+  seit 36 Jahren. Die rechte Seite zeigt ein Foto einer Backstube mit dem Ofen,
+  die linke Seite zeigt mehrere kleinere Abbildungen von Öfen mit Werbetext. Es
+  ist eine von zwei Aufnahmen des Prospekts.
+caption: Prospekt der Firma Max Ketterer aus Leipzig für den Universalofen,
+  einen kombinierten Altdeutschen und Dampfofen.
+alt: "Aufgeklapptes Werbeblatt. Rechts steht „Universalofen – Kombinierter
+  Altdeutscher und Dampfofen für alle Zwecke“ und „Max Ketterer, Leipzig W 31“.
+  Links stehen kleine Fotos von Öfen und die Überschrift „Meine Spezialität:
+  Altdeutsche Öfen“."
+tags:
+  - Geschichte
+  - Historie
+checked:
+  at: 2026-12-23
+  by: svenfuchs
