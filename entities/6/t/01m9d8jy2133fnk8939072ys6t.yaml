@@ -1,10 +1,7 @@
 id: 01m9d8jy2133fnk8939072ys6t
 type: place:locality:county
 name:
-  - value: "Landkreis Lüchow-Dannenberg"
-  - value: Lüchow-Dannenberg
-    kind: other
-    label: Kurzname
+  - value: Landkreis Lüchow-Dannenberg
 parent:
   - value: 01m9d8jy1xkrxywwc38pynv525
 tags:
