@@ -3,8 +3,7 @@ type: place:locality:joint_municipality
 name:
   - value: "Verbandsgemeinde Seehausen"
   - value: Verbandsgemeinde Seehausen (Altmark)
-    kind: other
-    label: Langname
+    kind: long_name
 parent:
   - value: 01maa7sa5bg8q77vd6p00y9rfp
 description: Verbandsgemeinde im Landkreis Stendal, Sachsen-Anhalt, mit Sitz in

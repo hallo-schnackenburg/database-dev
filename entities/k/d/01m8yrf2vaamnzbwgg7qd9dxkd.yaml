@@ -3,8 +3,7 @@ type: place:locality:city
 name:
   - value: Stadt Schnackenburg
   - value: Schnackenburg an der Elbe
-    kind: other
-    label: Langname
+    kind: long_name
 description: Stadt im Landkreis Lüchow-Dannenberg, Niedersachsen.
   Mitgliedsgemeinde der Samtgemeinde Gartow und östlichste Gemeinde in
   Niedersachsen. Kleinste Gemeinde mit Stadtrecht in Niedersachsen; während der

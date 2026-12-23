@@ -5,6 +5,6 @@ name:
 gender: male
 relations:
   - kind: function
-    name: Samtgemeindebürgermeister
+    name: joint_mayor
     with: 01m8yrf2v90y5hbbbnsc51ygfz
     period: 2014/..

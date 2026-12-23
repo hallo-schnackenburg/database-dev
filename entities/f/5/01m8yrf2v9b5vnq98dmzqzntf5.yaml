@@ -3,8 +3,7 @@ type: organization
 name:
   - value: Hallo Schnackenburg – Verein für Medien und Kommunikation e.V.
   - value: Hallo Schnackenburg
-    kind: other
-    label: Kurzname
+    kind: short_name
 description: Verein für Medien und Kommunikation in Schnackenburg an der Elbe.
 parent: 01mad6heppc162zbpqafyv936h
 seat:

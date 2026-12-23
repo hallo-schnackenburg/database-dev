@@ -3,8 +3,7 @@ type: place:locality:state
 name:
   - value: Niedersachsen
   - value: Land Niedersachsen
-    kind: other
-    label: Langname
+    kind: long_name
 description: Bundesland im Nordwesten Deutschlands. Schnackenburg an der Elbe
   gehört zu diesem Bundesland.
 tags:
