@@ -1,0 +1,34 @@
+id: 01maheypetjh7f30sx6pt6bxsk
+type: object:image:photo
+title: "Foto"
+parent: 01maheypdst39zhwhywsq072j6
+files:
+  - role: main
+    original_name: prospekt-universal-ofen-1.jpeg
+    path: files/12/e8/12e8453a85d8fb1329a0146a3ff050fc430ca3547172d9dddee8c722095f0bdf/original.jpeg
+    sha256: 12e8453a85d8fb1329a0146a3ff050fc430ca3547172d9dddee8c722095f0bdf
+    mime: image/jpeg
+    bytes: 821689
+    width: 2048
+    height: 1339
+    variants:
+      - kind: preview
+        path: files/12/e8/12e8453a85d8fb1329a0146a3ff050fc430ca3547172d9dddee8c722095f0bdf/preview-400.4e4263441707.jpg
+        sha256: 4e4263441707444fc6079f2502f0693e78572a4f65ac9dbc49b15ae3ef25d778
+        mime: image/jpeg
+        bytes: 42732
+        width: 400
+        height: 262
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/12/e8/12e8453a85d8fb1329a0146a3ff050fc430ca3547172d9dddee8c722095f0bdf/web-2000.ef3c6d59a1c6.jpg
+        sha256: ef3c6d59a1c658644a2322b018657d4413e45cf07a494b3c43947c5405b6a7b4
+        mime: image/jpeg
+        bytes: 629220
+        width: 2000
+        height: 1308
+        generator:
+          name: browser-canvas
+          version: "2"
